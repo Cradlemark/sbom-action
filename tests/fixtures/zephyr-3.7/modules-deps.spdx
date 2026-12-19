@@ -1,0 +1,8 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: modules-deps
+DocumentNamespace: http://spdx.org/spdxdocs/zephyr-6954f410-525a-4e80-80a7-9ba603d9475b/modules-deps
+Creator: Tool: Zephyr SPDX builder
+Created: 2026-12-19T10:12:22Z
+

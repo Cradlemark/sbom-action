@@ -1,0 +1,10 @@
+# Tooling configuration only; the action itself needs nothing but Python 3.8+.
+[tool.ruff]
+line-length = 130
+target-version = "py38"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

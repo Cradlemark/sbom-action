@@ -1,0 +1,1055 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: zephyr-sources
+DocumentNamespace: http://spdx.org/spdxdocs/zephyr-4cc8246f-3a8c-4fab-8b35-63e6a8b2b9c9/zephyr
+ExternalDocumentRef: DocumentRef-modules-deps http://spdx.org/spdxdocs/zephyr-4cc8246f-3a8c-4fab-8b35-63e6a8b2b9c9/modules-deps SHA1: f11a9984b860e4f08cb3522726427f31b8a2cb62
+Creator: Organization: The Zephyr Project
+Creator: Tool: Zephyr SPDX builder-4.5.99
+Created: 2026-12-19T10:15:49Z
+
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-zephyr-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-littlefs-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-mbedtls-sources
+
+##### Package: zephyr-sources
+
+PackageName: zephyr-sources
+SPDXID: SPDXRef-zephyr-sources
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/zephyr.git@1aed94fb0676f316351a84bf274de35344855546
+PackageVersion: 4.5.99
+PackageSupplier: Organization: The Zephyr Project
+ExternalRef: PACKAGE-MANAGER purl pkg:github/zephyrproject-rtos/zephyr@1aed94fb0676f316351a84bf274de35344855546
+ExternalRef: SECURITY cpe23Type cpe:2.3:o:zephyrproject:zephyr:4.5.99:-:*:*:*:*:*:*
+PackageComment: <text>Source package: this component's source tree as checked out in the west workspace. Files that were compiled into the build are listed here; a component contributing no compiled files appears with no files.</text>
+PackageLicenseInfoFromFiles: Apache-2.0
+PackageLicenseInfoFromFiles: BSD-3-Clause
+FilesAnalyzed: true
+PackageVerificationCode: 94af9f03439d8936b9c04fc24130801c69cc64d9
+
+Relationship: SPDXRef-zephyr-sources VARIANT_OF DocumentRef-modules-deps:SPDXRef-zephyr-deps
+FileName: ./zephyr/arch/common/init.c
+SPDXID: SPDXRef-File-init.c
+FileChecksum: SHA1: 689bcf6196d8ee06e082bf78627ad4134d330c60
+FileChecksum: SHA256: 27fa275c8c0acefaac708a99d65656d319893f6251c50842650c4667d84fc0b0
+FileChecksum: SHA512: 5300e78e0692a2831e322f02ebc1135673dedd5d2c44ad6bb2987d48a6f1497e204dfef173d949a6b9139ed6a3954d1bbe6706f80f030081867d15b1064d848c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright The Zephyr Project Contributors
+</text>
+
+FileName: ./zephyr/arch/common/instr_mem.c
+SPDXID: SPDXRef-File-instr-mem.c
+FileChecksum: SHA1: ddf49027ce5e866f2ef5238b4206c17598a4e0f5
+FileChecksum: SHA256: 8292b84b95d08c36359eb87ecf01140a0295d561570183f31ed1d81a560205e9
+FileChecksum: SHA512: 646969a720414eeee605c751f766a2bd872020e1ee3bc0d261d0bdbf0a9cdffbd05440110702a626c18002c4280aa4cbdfb93d528d62b2f3ce369ded4f32e803
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2026 Intel Corporation
+</text>
+
+FileName: ./zephyr/arch/posix/core/cpuhalt.c
+SPDXID: SPDXRef-File-cpuhalt.c
+FileChecksum: SHA1: 5025e89adce124a49c7dc87d583370aa3c33cb38
+FileChecksum: SHA256: 589e067b8965ddddadbfaf71902886dbbeb75b9170917327edcb9e6749889b54
+FileChecksum: SHA512: cfc18077bdc3e5d902d72effc3a6ed1b9bf145ad98a647d5fdf98c09cedce2c3b07f96310a6ad7a2fdd998665d518d2332b091e7f4cad59c4cc9c98bddc59b56
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2011-2015 Wind River Systems, Inc.
+Copyright (c) 2017 Oticon A/S
+</text>
+
+FileName: ./zephyr/arch/posix/core/fatal.c
+SPDXID: SPDXRef-File-fatal.c
+FileChecksum: SHA1: 59e1986dba0c1c23d9aa6d28eb417a9efb089ed1
+FileChecksum: SHA256: 590b06f21c22830e8d32432bd202927670495066fa13de56eb6bc65dadbcba7c
+FileChecksum: SHA512: 503c0f5dbb28a75a13ed9beff62f1177eeb1258e76f0b80d34b01adefeb787c5f0ea59c5479097a2f8a94f3e4221a3d9f418bc01186eb588642f40fb42f99421
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Intel Corporation
+Copyright (c) 2017 Oticon A/S
+</text>
+
+FileName: ./zephyr/arch/posix/core/irq.c
+SPDXID: SPDXRef-File-irq.c
+FileChecksum: SHA1: 80e3770f667c7c028830a8d394ca5b1ec5d233a7
+FileChecksum: SHA256: 347c4bccb0d8c14a8d3ca17ec3663f08d7adb7f997a29750f3c57cc2b38b50bd
+FileChecksum: SHA512: c00222b0ac89e7ae877dcd6f15ac5c882385794205079eccf688982c89cb511275f7e28fc02eda1d7fc4da07e55d3954b7e09ce92e5d0545d6647369218ecb5c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Oticon A/S
+</text>
+
+FileName: ./zephyr/arch/posix/core/offsets/offsets.c
+SPDXID: SPDXRef-File-offsets.c
+FileChecksum: SHA1: 94cae17dea360342ca6ca458ae3c57e7d843b3a5
+FileChecksum: SHA256: 0a982f5ae9ae6b9eb82751555485e35776e6a5b8c7852ff49621685cfaac3a02
+FileChecksum: SHA512: 25d7871df5a062fa50b858d0ad48daf7aaaae7c11901da4e125111a9ceacdb5e2525c86afa47420a809ccd98ea5ac2535ab53747c37c24d2bb748612f55d2a60
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2014 Wind River Systems, Inc.
+Copyright (c) 2017 Intel Corporation
+</text>
+
+FileName: ./zephyr/arch/posix/core/posix_core_nsi.c
+SPDXID: SPDXRef-File-posix-core-nsi.c
+FileChecksum: SHA1: e6eea675b300c47169fc7b0b85a3dc76a955fad2
+FileChecksum: SHA256: d2e5ead1b24586ea033d1940a89f3642120c8246f9b9b6b68b25c70bad28a952
+FileChecksum: SHA512: ba77be0003b5634c80fad223c951529ba148302b56f96811212ff812b34948831a321c20cecc802b9dd5c9d412c571955c0a0ba7dc1388af042361a410171867
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/arch/posix/core/swap.c
+SPDXID: SPDXRef-File-swap.c
+FileChecksum: SHA1: 2026949a7dfdb7e452df5be19c8ef0719ad2e06b
+FileChecksum: SHA256: a5bfec8061a3ebc58a2a5067024a957c0e6ff0647dad72f173e82fab124c23a9
+FileChecksum: SHA512: 85cc0a4eb71674c88c35457ee9910fae0d4ca7363ef3889f69653fb11762112bcf7020eb6b18bf870c76e98920489db914b7163f7f88ad71afab1e2027bcdbd5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2015 Wind River Systems, Inc.
+Copyright (c) 2017 Oticon A/S
+</text>
+
+FileName: ./zephyr/arch/posix/core/thread.c
+SPDXID: SPDXRef-File-thread.c
+FileChecksum: SHA1: 6521ef85c94789d226275b0e5d8706c86b326125
+FileChecksum: SHA256: b51f0a160a67d9a74d1b887cde894eb67088b3388e2853263b7c1e93e84cd73e
+FileChecksum: SHA512: b27850f059843efb4b5b5075aeb7a17e145d1aeae96034d31b86d741a8a4a5c514f5be25802ded946c8ca10633d06ae7727d7a5967eec8d3baf6c44a357dcfcb
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2015 Wind River Systems, Inc.
+Copyright (c) 2017 Oticon A/S
+</text>
+
+FileName: ./zephyr/boards/native/native_sim/cmdline.c
+SPDXID: SPDXRef-File-cmdline.c
+FileChecksum: SHA1: f2b1baa9dcdcc8086d2b57e80ae3c282cbf77ca7
+FileChecksum: SHA256: 325dd7ad9cd3ff578212757113cd891c31ad9f6ed3f25a78b9598a8c761b9df5
+FileChecksum: SHA512: e00a4f1289ba3338d2deb88da77cca912318bd743c42da7f589d1bb5da9055fc8e5dd3312df35949036fd38b2fa73d2bfe18c1b7e3cf484d6fd0da570b1de4c1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/boards/native/native_sim/cpu_wait.c
+SPDXID: SPDXRef-File-cpu-wait.c
+FileChecksum: SHA1: 7d543a7140e4485d5372f8bf60478c8f0e499ce4
+FileChecksum: SHA256: 78ceb19d3705c9b9c07e96d7306a6e8215ce6eac3293e327cebe4eeca5df0ac3
+FileChecksum: SHA512: 1d2e856c14031dbbbf7481579ea3049bfb6cc4385867e187c5350c74816fed07ec41d6adc3b3ba52ec2fbd93339e0e36c20a3c4f3bf120e8999cca09876e4e75
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2020 Oticon A/S
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/boards/native/native_sim/irq_handler.c
+SPDXID: SPDXRef-File-irq-handler.c
+FileChecksum: SHA1: 30048196cee2756177ec587f67bc6e9be71e0ed2
+FileChecksum: SHA256: 36d3f5c534600777fa3bfddfc9b75d77c6322a48ee51f75f56bd6224ac6e9876
+FileChecksum: SHA512: dff1f116fe0862d1543cf4acb80c0b7f82f0e6efb83b753a193e7d123ef19ef32e4b814be6ab48d23ea1d61667f8bd54830028ac88f495fc18e7c14a5c4e49c0
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2014 Wind River Systems, Inc.
+Copyright (c) 2017 Oticon A/S
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/boards/native/native_sim/misc.c
+SPDXID: SPDXRef-File-misc.c
+FileChecksum: SHA1: 1658e0e474827e0737cb1161c1a1b47b08d363df
+FileChecksum: SHA256: 921383758105684f9b503201b356c5135092f69a78fd94bd9c7b179d2c02a7fb
+FileChecksum: SHA512: fb08338824b2ee7ffe0c6273287568c24591a05e300e68ee87910acef4fcd38740ffc2bac4c02b7a3da5c0ab4415ca37bd05c42c5a5f2d4a171687e6b9b4e910
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/boards/native/native_sim/nsi_if.c
+SPDXID: SPDXRef-File-nsi-if.c
+FileChecksum: SHA1: d0287fbad6fe6842a4dcf4add9ee6d4cea882912
+FileChecksum: SHA256: a09778f6fb830a785db33f74213718764da573170759855b7889f9d1635cb649
+FileChecksum: SHA512: f3d045e14ab642b078bd5ec9e09fcbb4fd24bf3842b7cdb402d2ba467dce45ad4f03a540f25ed0e48fb2a5902995ab7c47b70c260a56d20199ae355238f2e804
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/boards/native/native_sim/posix_arch_if.c
+SPDXID: SPDXRef-File-posix-arch-if.c
+FileChecksum: SHA1: 6c75fe5277c3aa7de28815c2e527cd5bfb7647b6
+FileChecksum: SHA256: cd73ec67260a5c8837052cfe615ee8280e3fe2186413a984a6af0ade7166b0ac
+FileChecksum: SHA512: ee5f7f38e84b8e6681ccc34738047a2f5598bc8374e01864e1a7af9ea91b8145472a97e7ac44e7f2f458c09070be17e65e55f10091e29e34d6b800bb6b484462
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/console/posix_arch_console.c
+SPDXID: SPDXRef-File-posix-arch-console.c
+FileChecksum: SHA1: 6224dccd72afd3274ac6fbe5a64698a8322d648d
+FileChecksum: SHA256: 33bc4339f21d6fcd4e1ddf3edea91a355f1338a0899a5f4e7611124f11cfbe1f
+FileChecksum: SHA512: 178145d4107e6ae65d1d150f75c8e4a67c79dde2d07afdada3cfaf8802f38d2a8b5b21542d655511880143c4697f9326d709a10caf5d30960cc92568d85bb960
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Oticon A/S
+Copyright (c) 2023 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/flash/flash_page_layout.c
+SPDXID: SPDXRef-File-flash-page-layout.c
+FileChecksum: SHA1: 55df2f1c4afb82074e8e7021c420ff766f56f271
+FileChecksum: SHA256: 815dbca2665e0dfca4bcf13dd3de7049ce19e3a3e1b136239b60648fc1e0cb06
+FileChecksum: SHA512: 31bc5556bee08935109d1fbc69982476ba6a6abfadca7243f3eaa70ae5f27725da95b5cf40b6a3b10976f5cde367f19830f36eb2adac62f71f405bbae93c1978
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2017 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/flash/flash_simulator.c
+SPDXID: SPDXRef-File-flash-simulator.c
+FileChecksum: SHA1: cb4f0abaf8c3d5f938741d025d862dcd7492beca
+FileChecksum: SHA256: 267827f5e1fb9cdc38385b41a51b8dc2bf451fea8a325e93c9a119bdd54de419
+FileChecksum: SHA512: 66ca9e92466d2cc5bb3611b771071e904a853dfef105fe3ec707fa057f145c7b69ad3b8950564fb545d05ef32fab23bbeebac39bf3c8fd18b248aa577ab83eeb
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2023-2024 Nordic Semiconductor ASA
+Copyright (c) 2026 CodeWrights GmbH
+</text>
+
+FileName: ./zephyr/drivers/flash/flash_util.c
+SPDXID: SPDXRef-File-flash-util.c
+FileChecksum: SHA1: c6fb4be93d313d4341197c94c71f7359c51d33ae
+FileChecksum: SHA256: 1b8a0ee541fe64abc7eee4395f127e27383c9862ce87162dcbbe363a7dce84ec
+FileChecksum: SHA512: 81e36e4be78f2312f00c2eadf4eb2087a8bb2287e2b15a1fc1ae9d0ef9e4f0125a38b26ffdd0f46f40cc4f9f5ed52c7a86603206dc4ddcb36a21c2b1db7c23ff
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2024 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/timer/native_sim_timer.c
+SPDXID: SPDXRef-File-native-sim-timer.c
+FileChecksum: SHA1: 0112cb8eee473e6285fed3329fe235f54ac59839
+FileChecksum: SHA256: 39f2c7d535e2dc5d6ab2b21beff207c39c6b948dadf84e74911cd9fd03fc1de8
+FileChecksum: SHA512: 26691f4a1e8e1cf9a3140837ef688eaeb70f45a09a7bae0fca098adae05d944a38e1b8abb4a44ab5e9704505a7843d8730f559907515878b7cc672b3062f9cc6
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2017-2019 Oticon A/S
+</text>
+
+FileName: ./zephyr/drivers/timer/sys_clock_init.c
+SPDXID: SPDXRef-File-sys-clock-init.c
+FileChecksum: SHA1: 5876a2f88b1277b55dae0897c024c274cab1088e
+FileChecksum: SHA256: 4cd2a12688dcef7abd3aeb038b57b71fb8e3755786b3bf1538caf0216133b69c
+FileChecksum: SHA512: 924b152af1d532e341588b448f190bf947134078f3f8f5ddaf28a7003abfc245be57769d4dc44ca9df09069c000f7d8a43af883bb5bc98b8ffc0f76e5a1a88d4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2015 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/drivers/timer/sys_lpm_hooks_stubs.c
+SPDXID: SPDXRef-File-sys-lpm-hooks-stubs.c
+FileChecksum: SHA1: 8c3ffaa3a6b4300c53066003c4ef93386ac44236
+FileChecksum: SHA256: 20910acd2da3dde89b3bcb6284ca27ada33d0b4aa611f80585eec54476da26fb
+FileChecksum: SHA512: d1ff0dd1d9c57eea0d416259d688b5452bea9fda34e022a0ce31a5e8269b780687eb47a82d9c02b11fd1a5656e12aaf1f53a7a21a266393bcaf6415382754cd9
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+SPDX-FileCopyrightText: Copyright The Zephyr Project Contributors
+</text>
+
+FileName: ./zephyr/kernel/busy_wait.c
+SPDXID: SPDXRef-File-busy-wait.c
+FileChecksum: SHA1: a4138cbed2c4c173d04c0485a2db2bcacfcb9367
+FileChecksum: SHA256: cfafeca5a7e151bf7b07224234a4f62486dadf2eb7c6f64fc618a630ba1325ea
+FileChecksum: SHA512: 5f15604fa67e6e5f87a17c21f46ee0fa93e17508e04767fa5daf28b378492944d4d2056b32c6aab85c95056c9c3a557ffabaae5229aa97e0309d69ac11f555b5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/condvar.c
+SPDXID: SPDXRef-File-condvar.c
+FileChecksum: SHA1: 1c170d4842a558f51938d8c6317ac72bd8d28abe
+FileChecksum: SHA256: c8c43cf31e887fa7b5851383bec0ca1c2ad25e01e6664bed9795b93c747a7ad2
+FileChecksum: SHA512: 954ca57ee50eea0c1f1ea302be9d1ccd31e7e3fd6a47b92c9ae31dd90f052d5520fba38e5c70fe5294dc0539465f9323f514256618f2c80cc2dbd9b232289e43
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2020 Intel Corporation.
+</text>
+
+FileName: ./zephyr/kernel/device.c
+SPDXID: SPDXRef-File-device.c
+FileChecksum: SHA1: 99204027bdd38a6ae60070fbbc76de7b4f6282a1
+FileChecksum: SHA256: fa0f9963b920cb4f0ed49b830e4dd46e7df329c458628eb8aa9652f9ba012d19
+FileChecksum: SHA512: 304a016689065a3a4f68385521b651d1546068676af365d89bb039f6a9cf5fcd23ed4ffc5947d3a4f1294cc3bc1b1b334b314ab9d51615ab903fbfa4d62a8d14
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2015-2016 Intel Corporation.
+</text>
+
+FileName: ./zephyr/kernel/dynamic_disabled.c
+SPDXID: SPDXRef-File-dynamic-disabled.c
+FileChecksum: SHA1: f665bfe773ac72e972ad41fdd9e163dbbf41f28e
+FileChecksum: SHA256: 2c674863a689aa7ec318b18bf6e99551116cbc82af184c2db10eaf94f8df6f67
+FileChecksum: SHA512: 903a43379fb9c9118e8b8d3c097daa4d5f84fd8e9b957f187dcf3da969e740120886d6cd1dd92973ddf904bbaa3f115872eea935706b030ddd2038dfd2d92a80
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2022 Meta
+</text>
+
+FileName: ./zephyr/kernel/fatal.c
+SPDXID: SPDXRef-File-fatal.c-2
+FileChecksum: SHA1: 36d46fa8464bacbe7f0a1a38f2bf9c72917d0872
+FileChecksum: SHA256: 704ec4d0c17e2d6a450adfb79c05ded30a91ae196255cd3624b2ccd6cb0b4855
+FileChecksum: SHA512: f8e38aee334ab82b2b6aac67b46bff492e6a832a8722e907ef04eed64ead352ecead22bc355522f038ee09610c69944dd8884d77d520a5c22e1166e8f53bfe58
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Intel Corporation.
+</text>
+
+FileName: ./zephyr/kernel/float.c
+SPDXID: SPDXRef-File-float.c
+FileChecksum: SHA1: e879f53dbe0b5bc9e1412e5d0078c85110e1e8d9
+FileChecksum: SHA256: 81d352f3d5b6231ee66301375cb8ac38b77cb4638f0592212151ede00f58b51a
+FileChecksum: SHA512: 92be7e4eb759b0a6dbcbb431893e82bef7d36322f80b6ba89fca7bcc6ea7e825f747f24de932dcfc0d19f9078b6be0413d125ed243502cc7cdca9fb25d9b6e97
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2014 Wind River Systems, Inc.
+Copyright (c) 2024 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/idle.c
+SPDXID: SPDXRef-File-idle.c
+FileChecksum: SHA1: 53625960e5086a33643693e99fbdcd708abf6d73
+FileChecksum: SHA256: 09f87a88e84152eafcfe19de1a4d8d1dc5a7ffe69a0c2358a3862c3b97a4df2e
+FileChecksum: SHA512: 69c18396942e62446b2ac3b38ae8e43e8c2bdc61e4ee7089d56c7ae0e265c3f373f932856542df30bccc5516017a454f05b44b49eded6b55cfc2246ecd410e90
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/init.c
+SPDXID: SPDXRef-File-init.c-2
+FileChecksum: SHA1: 2d15afcf568e594c458b016967b68b7b0467f27c
+FileChecksum: SHA256: dd5f65aa1bf6c4aad4fc10912baa7465ec7ecc270b21f6c898cb9fae19cf3d84
+FileChecksum: SHA512: a4b32158e64e3f3d2741f822e1376d337e3b51e2d4f4deb9da8840ddac9ebdf4f2b62738c12bae43661f90ec4f7b0ecf8f34ce713e0f25083b17049c98421a2a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/kheap.c
+SPDXID: SPDXRef-File-kheap.c
+FileChecksum: SHA1: 68819f9a9a6ca2c73cb4f86d747f2f375fda290e
+FileChecksum: SHA256: e2ef6f94ff1980383321b22e08a7386cc3ef0dca9d3a7e2efd6b78f8b04b41cd
+FileChecksum: SHA512: 00fdd417d4030604c2bca90ba0875f8dd3e0da8a2dd88f16f12355184e1c5886bbbd661d9120a0fd99cd3b848435da41a71b72ed550db03b308453ed7f889573
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2020 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/mailbox.c
+SPDXID: SPDXRef-File-mailbox.c
+FileChecksum: SHA1: b2374515559d767e5a350f5320e705469f9516a6
+FileChecksum: SHA256: df0a3bf89d386f240b8a545ef764bc8162e82328e9842d486f007995f80a7d90
+FileChecksum: SHA512: 6225d43d7c3ed9f12410915fa36c68f74938294377d745dac21a425d93021dfc856d878853811586da525d8210ebb05eacd0f0c7904b6579e662b20c96d1c3a1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/main_weak.c
+SPDXID: SPDXRef-File-main-weak.c
+FileChecksum: SHA1: be7604e0fd0a8168af9a8e89b7e29a666d00e9f7
+FileChecksum: SHA256: 42fbf6062eaaf4e3787134f71327eb48ca5b263dda8e32e3e264d625595e91ae
+FileChecksum: SHA512: dc741bd381f9106a7ada3dcfe1cf18f61823421de980fcc712c2fcf8eb753abdc3e8ad110312554f56bf59d9ff816d98307ad954ce6e262226c18212dc428f2f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2014 Wind River Systems, Inc.
+Copyright (c) 2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/kernel/mem_slab.c
+SPDXID: SPDXRef-File-mem-slab.c
+FileChecksum: SHA1: beae4fa955376339e1dd167c27fd4a05576b0a65
+FileChecksum: SHA256: 70cb4de9b878feed1c9f67d2214c327a60a1d08b6148244fe818adeb63794f79
+FileChecksum: SHA512: f48b269bb97662260e61a2fd01071f45017ca9d820627423af9eed4d77b74f70ca8ae129d3573200e7797009b7d8dec2cfcc4bc9e25202de0e2968af380be49f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/mempool.c
+SPDXID: SPDXRef-File-mempool.c
+FileChecksum: SHA1: 4eba091fb17b875bd859854293ba3bbf6dcd7795
+FileChecksum: SHA256: 844241a870514645158a5827a94fee0835a1b45a562ce79ab7c96d3f7162abb5
+FileChecksum: SHA512: 9f93edd8acb2bb7ab51c3670740d825844a5b00fb9cd9c7466b543e9a399e32d29c13ddedc25170a6de754002f721e1915f7ed74d1754b12978c3c8203c5eb45
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2017 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/msg_q.c
+SPDXID: SPDXRef-File-msg-q.c
+FileChecksum: SHA1: 7977e96675ae31f9ffc7423b38976930831ac9bf
+FileChecksum: SHA256: 9fd96403cef03a39d6dce6e8580bed556587f44c600b7c12669a78817675b037
+FileChecksum: SHA512: 035e65bf2cee58c7979dd9255e213d8a960c4c30fc9344edebd4356258bec2adf236db9b5b32e9c1d328aed4f8b7b49f62b18d716692f7085622a17542f91c24
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/mutex.c
+SPDXID: SPDXRef-File-mutex.c
+FileChecksum: SHA1: 4f0cfae2abdf2f59779bffe8bfccc5a75622da3b
+FileChecksum: SHA256: c8f0635c51cbd6b2ac4350c8bcfbdd86f019cb9b151cb000fb5c28b293898601
+FileChecksum: SHA512: aeb93f8814156b6bc0d7aa1d5e7c840feb12e396195ff27a9bb063874f05ab8ff38cda9e2567dbccc47848a68820f098ad77f7e7bbc5ac281e782e781f3c4906
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Wind River Systems, Inc.
+Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+</text>
+
+FileName: ./zephyr/kernel/pipe.c
+SPDXID: SPDXRef-File-pipe.c
+FileChecksum: SHA1: d689cd7986419b22bca81d04bcfcc923d5f18fde
+FileChecksum: SHA256: f5e4f16a1856a1d56e9ee39b463f7cf7cf28b144b6c188caffdcffead2a23d04
+FileChecksum: SHA512: 016bdd5a1cbfcaead034ff3a40c37d45de0c53fbaea7a3974f6b1c319c4a6bd218ee359d03b1f4d8d5f7a58a1a15d7bb69a8975973fa2c06747afa7254c1edc0
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2024 Måns Ansgariusson <mansgariusson@gmail.com>
+</text>
+
+FileName: ./zephyr/kernel/queue.c
+SPDXID: SPDXRef-File-queue.c
+FileChecksum: SHA1: 4235b06c310b68decfec26bc6167597a44454f08
+FileChecksum: SHA256: e7d19ce5767b78c80f91058870c42a8f56640c8d448f7c3d7099210d502f577f
+FileChecksum: SHA512: 0f27a62e5f68c189bb5e1ce652c615b1237dd0181f8ceef2da9ce03e56e035f863b2f49f42c6b11c9e6533dd8905c8e70a434a78b027afcf6633b3e6c5babd37
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/sched.c
+SPDXID: SPDXRef-File-sched.c
+FileChecksum: SHA1: 26550cb0b144fbdef4afb45c53c13a3b360a8d43
+FileChecksum: SHA256: cc748beb81bb4d85e6217d702ca8f7acb6534a4dd8321586690bf94c98514e7d
+FileChecksum: SHA512: 804f3e462f4d29b162884e81b1b57cd783c9782cf32bd6b3392ecfb38ab525868994a71e52248bad15fde6ce6ec765212b2c299a67caabd60e98bd4d764c16fb
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/scheduler.c
+SPDXID: SPDXRef-File-scheduler.c
+FileChecksum: SHA1: be5d483eba91baf3fe555c154744befeba773777
+FileChecksum: SHA256: fb20ae06dc29414c1527c59406396f3fffe8de03859ac6f6ffb430472cae7ca5
+FileChecksum: SHA512: 5a24a31c246c7386d876a0cbb96b84149c40c6faf8941c8ca755dde4f200ea70da774e9a48c511e259482db64a489c9e7c6422114711d7f550991a638280c114
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright The Zephyr Project Contributors
+</text>
+
+FileName: ./zephyr/kernel/sem.c
+SPDXID: SPDXRef-File-sem.c
+FileChecksum: SHA1: 607ed987d90453289fb8adb473d684e73095785b
+FileChecksum: SHA256: ca23ab888201b00d23008c24d2ad6ba00d93a81235fcc99c57695fb28e4fb89e
+FileChecksum: SHA512: dffc52cf64c03935cee53aee55eee85c8c9a9c5075e0facfdfb9c7413737d56a5d15c73d1678842d2db255dec7e67889657128acb84ef4a92bcc6222aa7778e1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/sleep.c
+SPDXID: SPDXRef-File-sleep.c
+FileChecksum: SHA1: 210399deb2ebdf7ea30f1d995d7664f2cd4ef3a1
+FileChecksum: SHA256: 2fb9a7040d088dd34b654c03f371e731c4a39e6b8194d824bc02283b28b14002
+FileChecksum: SHA512: 852330451f1e7703d1644618d2e192db80ebe905ab24482ab96526f1e94b89b409c376cc71463b7ed258c3fe919e493078a533c990719be965512c6d1696269e
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/stack.c
+SPDXID: SPDXRef-File-stack.c
+FileChecksum: SHA1: 2f5ffd1e425c52c53af9d9b5aadaff3c627415f2
+FileChecksum: SHA256: 89c4d89599cceb8ebb1e58a6aff021d7ca6f1b208be94e05bbfabebd604d40b5
+FileChecksum: SHA512: 32d694c7a54d5b30c2b3c0fa6c5820f05bc805c80a0c8af61680a8c78a6b50b48b2a4fcffee9d4020679c85216182208ad20c7265d9b9b120056c15f15a17638
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/sys/sem.c
+SPDXID: SPDXRef-File-sem.c-2
+FileChecksum: SHA1: ddcedaf214150e3f448e13842872d4efdca35e00
+FileChecksum: SHA256: eaeb26a072567e01396ae4c69f73d44783ae5a2a51cd9e3aeadd47b92ac5957a
+FileChecksum: SHA512: a7c264ed5636fe109a3b269af4ea3edf922d11246da2fb073c49b5d00dddc7bf0008000640fa55c19f1ed505c9641d92810c9c8bb6e2484de938920e2bd7c265
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) Zephy Project Contributors
+</text>
+
+FileName: ./zephyr/kernel/sys/thread_entry.c
+SPDXID: SPDXRef-File-thread-entry.c
+FileChecksum: SHA1: dbac3cb2c2b1d62feb0364d69a0a0f248c3d5788
+FileChecksum: SHA256: 493b922521392eb1ca706495bdd3905b8f99b29f7a3d39c6a764b05294062ae0
+FileChecksum: SHA512: 78ae1a9176d9402a2ee10d7043747472c89b16c5f28db368bb11541d084bb4cfb7b618856d24ca44c8a7d0718d399aa06c66149138bbe31181aed89f4bed9a8d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/system_work_q.c
+SPDXID: SPDXRef-File-system-work-q.c
+FileChecksum: SHA1: 6e80604b48424a493faabe6009c7e1634e4b2a00
+FileChecksum: SHA256: 321579ed6b7f560919589838f9613ed40b78574802ca135c0e6a28225ab81947
+FileChecksum: SHA512: 920053acd6f13f8c6c3aee01e5023578cd2a4dde8e2dfce565da9feab7386ec3d792cba2982908b9366dba768c5f77835571d85e20fc67406b2844a0b3479819
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2016 Intel Corporation
+Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/thread.c
+SPDXID: SPDXRef-File-thread.c-2
+FileChecksum: SHA1: f3df28499b865dab40ed9e687078d43875f1a058
+FileChecksum: SHA256: f798605cb5492249283d0e56ff51d4a113c0ddff63a2476072c5bd85e108620f
+FileChecksum: SHA512: bb1ed65706dcc69eff6a6a5cac631230339c4dcc1510f28f3f1ea0e84fa15cdd92cb9981667621b2bdbfaf4360a0210b75e48d2508791777485311117543e0da
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/timeout.c
+SPDXID: SPDXRef-File-timeout.c
+FileChecksum: SHA1: 70d4bd39da18fb66799e61ce3567d754508b3384
+FileChecksum: SHA256: 8c49e566204ca78d7f786186ccab2404c1d49688debd4b1d85ce43bbb0759ffe
+FileChecksum: SHA512: e65488220b3de07a4e20f488825a4ef493d57ff1c9d4a4623b68eaa5ba1c100bcf85a7e6d994427d7e7884c8888689df38c2fc077eae70aa06f69c66b5986005
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/timer.c
+SPDXID: SPDXRef-File-timer.c
+FileChecksum: SHA1: 7c815cdef601e39b23a9ea78286e1ab9ffb5211d
+FileChecksum: SHA256: cb4d8f64f1dce52845c3bad4c040e22e15deb526d616674bca23ffef92d27d29
+FileChecksum: SHA512: 00fb09ad31676a2911aee77ca0a888574a1385226d59954eacf76c90fbaa9a22f26a10f63735466f6a109ff86fa59311a1ac6ac46a924d3819ef0d61c753552e
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 1997-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/timeslicing.c
+SPDXID: SPDXRef-File-timeslicing.c
+FileChecksum: SHA1: 83bfccd728a48c13fb4040dc9d934a4aa89bfc86
+FileChecksum: SHA256: 27037bbbe720f0dadbdc731753c1f75c4620e6361efebd71fb6fae61b97e0b2d
+FileChecksum: SHA512: 34efb2c5af1f5501a18ba0ec0609adbb4108b4ef7cbf71478d523aacca79be57fdbc9ddefbae282928a71dbf2ef6bf7a245e056c502353ed0385961565328213
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018, 2024 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/version.c
+SPDXID: SPDXRef-File-version.c
+FileChecksum: SHA1: f0b30d0242c671614ca7d3608e84266360f5b1db
+FileChecksum: SHA256: 7ebcbc128b3e8ee94331bb4bc2cc5da2337fce5597033a04167ba9c86b2650ac
+FileChecksum: SHA512: 6deb273584d96d2e6967c17787a5b0b75be890f7abc49d221f0b82c133371433eb67b74a92d1c6620aa8cc389f217feab059cafde07d1de11d6c14b4d035ef6b
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 1997-2010, 2012-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/work.c
+SPDXID: SPDXRef-File-work.c
+FileChecksum: SHA1: c2619aa1014d269633d62f2274db4dd0a15d3754
+FileChecksum: SHA256: 64c82b82edd69659944b7ec8ded2ad7600901286ac4867ef2941e38d12adf0ae
+FileChecksum: SHA512: a11ea686b1b4e7abaf511833f0987effc9fdf0e5bc229550e366bee5918b8798b2be30a257da38ed763963359f21bcac61b706b726d283f4bc8fb544876a98e6
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/heap/heap.c
+SPDXID: SPDXRef-File-heap.c
+FileChecksum: SHA1: 3d47e292bc234c165af90e969715d03f37ad43eb
+FileChecksum: SHA256: 3a0b3624f5030faf3bc71e855476c0e3cd8022403c499477803b151c46672244
+FileChecksum: SHA512: d4b8f3398ebad800336d794d9da03aff6aeacca1ea442bbccc13e0c63aff1698cfabe12698c70f15b9e731adb7c7e083c5108e6f38b94368cb6d3d9501965126
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Intel Corporation
+Copyright (c) 2026 Qualcomm Technologies, Inc.
+</text>
+
+FileName: ./zephyr/lib/heap/heap_constants.c
+SPDXID: SPDXRef-File-heap-constants.c
+FileChecksum: SHA1: 81ad35b3ff8546a47e3dfc2e41dd816839cee132
+FileChecksum: SHA256: 8e5e203ee568eff470f71a1050c98b1f7bd66c5436eff0a98272a16fbf77cb93
+FileChecksum: SHA512: 40e79424320a31fa0e91fe654cdbf42837e1d3e7a43a1e74345f208842edd160822906f7d3f67f818fccdc75fb62c29f0708348d3447497addbb782a550193e8
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2026 BayLibre SAS
+</text>
+
+FileName: ./zephyr/lib/libc/validate_libc.c
+SPDXID: SPDXRef-File-validate-libc.c
+FileChecksum: SHA1: ccb2103191ed5ae8dfea21ab107936c48a4534a2
+FileChecksum: SHA256: 6bc651f7181d4906d48531af5904dd305fe69fc13d1bf021bb6a6f068224e2b9
+FileChecksum: SHA512: 3de1788b75098becf7ee8ddd39f63bc628f65fb19e6c9eedcc7983ce98285f940757df5c6b00d6a6219dbb7810ec567b19cdcfaed6201dfa69b204a04786ca7a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright © 2025 Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/os/boot_banner.c
+SPDXID: SPDXRef-File-boot-banner.c
+FileChecksum: SHA1: 75af02214b9cb74cc43e995f0ff592bf96ff2cac
+FileChecksum: SHA256: bf112136def9c2d982ddc8a00baac41c538bcfb59315dc2ebcf6247023b02de7
+FileChecksum: SHA512: 3fbe0e7a2c7534462e895c97b6107f2959c876f5661ef09dc303f4b8fa68d095bb282254421d55e9a1bc3e1b121e0f3cb63ccc608527a74ffab8046a19160b0f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2020 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/os/cbprintf.c
+SPDXID: SPDXRef-File-cbprintf.c
+FileChecksum: SHA1: c7ee803bd1fe4da3a45bca8eea43256d0093ac96
+FileChecksum: SHA256: 80656bfbe42ce6b9661dbc00f90f8372580d5c887ebe8d16a08d64e3e0c82cb3
+FileChecksum: SHA512: 265265fe62ceb20615f36a0de60ce9a24f6c2957f11e7c0e1989f5ccc72a99a1e12ee08f224304b62bc1cfbe932811983be0ec0b13ca9e55e422aa7714da0d71
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/os/cbprintf_complete.c
+SPDXID: SPDXRef-File-cbprintf-complete.c
+FileChecksum: SHA1: 972bb6d5a6e1cf7a83a342cbf90eb5bbad51aea7
+FileChecksum: SHA256: 0d4f5359cfa755fc2797664e3bf98c4444856650bd5f30550959ffad88e9c9a7
+FileChecksum: SHA512: 9714e7b6c1cf1206c81c51194cd65ba597f1150415c9e986ee247b45f6b7499640ffc3892d2ce9f2bf091dbb2623e0a6f81083739e35b2cfc6d11b372b5ab1c5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 1997-2010, 2012-2015 Wind River Systems, Inc.
+Copyright (c) 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/os/cbprintf_packaged.c
+SPDXID: SPDXRef-File-cbprintf-packaged.c
+FileChecksum: SHA1: 4e5c1246b1dc670db252b5555aedceb29a7b6e02
+FileChecksum: SHA256: 35a7e67979b6fb180fd5283e6da6801c71c2f2af27c32820d8308ab9cfe10d7a
+FileChecksum: SHA512: 4497cc49e81378cc6860acd4ba5dacca87ff32fe941dee6ac03cf677d6caed465dde346297f0fc554e321c94f93b6820ea768063469ffb8709781103f36e13d5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2021 BayLibre, SAS
+</text>
+
+FileName: ./zephyr/lib/os/clock.c
+SPDXID: SPDXRef-File-clock.c
+FileChecksum: SHA1: 8fcfa2389cb25c4901d44664aed304dfe14f454a
+FileChecksum: SHA256: 83d1d3cdecee3ccd76f83db7552430ef0eda693703f87a2321b9f92f37ce35a3
+FileChecksum: SHA512: a36684d790021255796a7c6dea3ba9cbb686d8047046abc2eb174db3dc63d0ddcb912c5f4ce65e717e6ca89daa0e78e57f018b9b5df165e9cfbbf9d357b63dfa
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Friedt Professional Engineering Services, Inc
+Copyright (c) 2018 Intel Corporation
+Copyright (c) 2025 Tenstorrent AI ULC
+</text>
+
+FileName: ./zephyr/lib/os/printk.c
+SPDXID: SPDXRef-File-printk.c
+FileChecksum: SHA1: 78dfbb0483a45b9b15b42a15d6b989b01e455433
+FileChecksum: SHA256: 538380a35b2ba113b9f92db25ff77f497b4d1ebe44dfdfc340b39f7cb91ae3c9
+FileChecksum: SHA512: 7fea7a58e87141edfada5cea57cc83cb2135b99a4531cb0080f671588de3f4e1d08cfc866c4872d9a9f02e7c589a1aa4bf46fb55f21a85bed5b31ca17722c5da
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2010, 2013-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/lib/utils/bitarray.c
+SPDXID: SPDXRef-File-bitarray.c
+FileChecksum: SHA1: 501418ac80d6408f0ce7c12f0d4b46f49d58ae1b
+FileChecksum: SHA256: 1ddf23dd6ad8ce91091879166731ed4f98355098fda8f1a121976d5f479e5893
+FileChecksum: SHA512: 82ee88d78d72f4ff6b06fd66222078290ba4cdfe10614c6e967c700cf546643a42469ec2e85d5a6916dc925dc1ce72a1c63af5e28f98db88379a55293a9d4b24
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2021 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/utils/bitmap.c
+SPDXID: SPDXRef-File-bitmap.c
+FileChecksum: SHA1: 70bc36f15e915c9583c59ead289d6a72c119b940
+FileChecksum: SHA256: 96d1ea6a5e726372e2c92ba027f05580637856335c79a02d1d275379de55bf8c
+FileChecksum: SHA512: b871296434508f280c107057fe6723c810298883831c84659180f6d6875e3f2ef0d99e93b59d5074c163e8609a21254edd266aeb399867ee96dfdde16b05c590
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+SPDX-FileCopyrightText: Copyright (c) 2026 Silicon Laboratories Inc.
+</text>
+
+FileName: ./zephyr/lib/utils/bitmask.c
+SPDXID: SPDXRef-File-bitmask.c
+FileChecksum: SHA1: a0bb2feaaa925a01107b32fc4e90f180caa7e365
+FileChecksum: SHA256: 61706e196b8ab2fd636542472e933be37720a37cf4b753593960e5db1749a430
+FileChecksum: SHA512: ed6376f3e79861757c6916cf9c08554aad71d6a5afadeb88546ead0e7f776c9cc39b93edcf63baabdd359b9e5c5c2b90aa46b5d39c9cf9ffb5e8ab0ea8f0077d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2025 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/dec.c
+SPDXID: SPDXRef-File-dec.c
+FileChecksum: SHA1: d319043c3e3063ddf8a7d731c76f3371708c7977
+FileChecksum: SHA256: b6991d4a5dd46650e0b3a85ed0adcdb87842832bc4c5108fc0918f125316ade0
+FileChecksum: SHA512: 0bdcc628e835c7b0ebd5766e2e23008437c1d117436180409aebebda7379fe54761e5e0ddd4b8cb9819fa34f4128f59b074f3f24c8da04b3270be6bc8d544c13
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Oticon A/S
+</text>
+
+FileName: ./zephyr/lib/utils/getopt/getopt.c
+SPDXID: SPDXRef-File-getopt.c
+FileChecksum: SHA1: e823736aa08627206c1deb9cfc32da871c11bf11
+FileChecksum: SHA256: 6de433d408c83aff721298b5f3a2638c3003f4c144dceb1947db7e5a20effb19
+FileChecksum: SHA512: 56e1ab99618555b602d5b6e1a060d63c95d83876f34077832435c7e9851c171184eeb3ce7235b3058d269c0c6de71b985472b82ba7092279431e71aaecf8a0ba
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+Copyright (c) 1987, 1993, 1994
+</text>
+
+FileName: ./zephyr/lib/utils/getopt/getopt_common.c
+SPDXID: SPDXRef-File-getopt-common.c
+FileChecksum: SHA1: 80c0a83f5e42876cd2ae3cf29b56b4eca82cfbc9
+FileChecksum: SHA256: b08caf78cbfe2138068bf12c2ca2802f833f7d598048bee55fb9c0a1d05c4366
+FileChecksum: SHA512: 8477f6124030ced43a60de7bf147a6265c5fe9c2bdc193004d8210e49ad727cf431b705f41ac0764bd983e51ea13dd80a6bfe1fcf9a79fa0f211eb1251e5825e
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/hex.c
+SPDXID: SPDXRef-File-hex.c
+FileChecksum: SHA1: 4e0446c2b4530dd44be488fb5df24feb2caa17e9
+FileChecksum: SHA256: 7d999d00f81e38a56bb8e11e82c691504c12e3fdbd5e1b6e02ae4f63c683b99d
+FileChecksum: SHA512: 273f34f7b6c14c89455a23fe68ccab71d6e906be05efe83ba24633eac49798bc7eb2a3ec7784271ba20e2ebbd48871d97f895f717a37b53040daeef025b35e30
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/rb.c
+SPDXID: SPDXRef-File-rb.c
+FileChecksum: SHA1: 953d8583a8adc21706526384ed0a22be10bb1912
+FileChecksum: SHA256: d6a38db44dd6f2341440157ddc0f18509a7192ce8fda1487a3eb3711c645430a
+FileChecksum: SHA512: 6094999cccb5ed77925278fc2897961ee8eebc9b2cf0e666df0e1c1d160db4f0cfbf33dcbadd39d2dbbb82125b536b1ee84199c1ae9a5fba5f7f4b75df9a4b9f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/utils/set.c
+SPDXID: SPDXRef-File-set.c
+FileChecksum: SHA1: de2f67039ad11e122f9f0d6cd0f81f2e199d42bb
+FileChecksum: SHA256: 6b683cae38d6b320433d92dc6e759332418f7b36e622f6ae16f371ddc0ea24d0
+FileChecksum: SHA512: 7bee4fbfd7e3afbe15b7f95978f907c02e6a8bd11d4bffe9e48d4bb3cf8abf7129802fcfafcd47e75310677edae5ee88a1d1e1ec38bdea0fa8adb2c745fc21a5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2025 James Roy <rruuaanng@outlook.com>
+</text>
+
+FileName: ./zephyr/lib/utils/timeutil.c
+SPDXID: SPDXRef-File-timeutil.c
+FileChecksum: SHA1: f91c43ed356facbeb832164bfb5dad8f54992248
+FileChecksum: SHA256: 40a913eeb81ed753e29a7ab3c0569e15d13ee1bacd9fbbf50b4b92e8e0debbc5
+FileChecksum: SHA512: ddada5dbc6a96dfd15301ec7a152218c2255877dc1494f8d6897d3c6671619e21879972fd8d8561670ed8ff0101ca7135b7e4b32fa584fce66719460da4608d0
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Peter Bigot Consulting, LLC
+</text>
+
+FileName: ./zephyr/misc/empty_file.c
+SPDXID: SPDXRef-File-empty-file.c
+FileChecksum: SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709
+FileChecksum: SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+FileChecksum: SHA512: cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+FileName: ./zephyr/modules/littlefs/zephyr_lfs_crc.c
+SPDXID: SPDXRef-File-zephyr-lfs-crc.c
+FileChecksum: SHA1: 45a192ff73f448d72b0e8552ddf4b27b1d6999be
+FileChecksum: SHA256: 7b7999e6fb178990f96252c6c8eb0c5aaad97820a1d0baa7093ed5e376c58d62
+FileChecksum: SHA512: 0e6e603e616602308494f0146cadc5180220c5ffc3ebbe33d282b2dd2c59890b469ff4a163458663d0006a23c09ca7c0161283f923160ca957d225330a768a7d
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+Copyright (c) 2017 Arm Limited. All rights reserved.
+</text>
+
+FileName: ./zephyr/soc/native/inf_clock/native_remap.c
+SPDXID: SPDXRef-File-native-remap.c
+FileChecksum: SHA1: 44d81afe6f863d0b55628e1053d1193b495d6316
+FileChecksum: SHA256: f188a64782ac55c26c29be5daca5adfcb58dcea240eb29a4b50e4392c3779ac9
+FileChecksum: SHA512: 6bb79a81b1a1438be331cef948f5432da3a731374aa215ef81fbd75bbccdcdf6fca042e15f70562390ea6a248c177e0bc77a76fce673cb0b146caa38884d3bcf
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2024 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/native/inf_clock/native_tasks.c
+SPDXID: SPDXRef-File-native-tasks.c
+FileChecksum: SHA1: 9e232f94b6dbdfe1715091010ab6298d9f2b1ea3
+FileChecksum: SHA256: d7e5a570cd51d9197bdbeb3d87f3f223ed8b781224b71c6ca7f18ea86c3a58b4
+FileChecksum: SHA512: b88104a4bcab59eb071f214533f261877bac8ac08ebf8384d0d1077213c25501e2854d319ac7a7f4fd1c2785ff9f08d1a288fb798f662d23217d6cb11479bd5d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2017 Oticon A/S
+</text>
+
+FileName: ./zephyr/soc/native/inf_clock/soc.c
+SPDXID: SPDXRef-File-soc.c
+FileChecksum: SHA1: 57a0a82e137f3d0415737fc3c062ade9259277e7
+FileChecksum: SHA256: d709386f053d3f1f0202c13e66341e66b77bc278b277e1c2950a0fa3c0042b82
+FileChecksum: SHA512: 014aa040fa142f6aed52d2945e9add0b790c05b92ce9b9da11affc44e2a9b838f43da43f75cff78e4e0bb5cc97193f09195e75d50d24fe1fbc81382fbdc84123
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2017 Oticon A/S
+</text>
+
+FileName: ./zephyr/subsys/fs/fs.c
+SPDXID: SPDXRef-File-fs.c
+FileChecksum: SHA1: 6498f16296db342bb522de08c4256fd5e8824eb8
+FileChecksum: SHA256: abf3f7d999142be223e4b254cca2d255b31635d57f197f05b27544b70945c848
+FileChecksum: SHA512: a8b986bebc9b012caeeb8e883d2c92f69256538320739fd6f8de9fe0c9365b505c8d141766494af336b787f45192512c34cadad66c28999d81602f536bfd1b69
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2018 Intel Corporation.
+Copyright (c) 2020 Peter Bigot Consulting, LLC
+Copyright (c) 2020-2024 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/subsys/fs/fs_impl.c
+SPDXID: SPDXRef-File-fs-impl.c
+FileChecksum: SHA1: 16d1ebbb208744f44a6384b19201a08cc1329030
+FileChecksum: SHA256: cc7e635660232cffea1e159e21a57d4b78f3a7267b55a968f6b4b766ac659226
+FileChecksum: SHA512: f31c9a480e7bb7f876aa3e69788d9197097178a6e198553b0d31d18747e6dab2cb127cdadd239c88803488b5709090d9ce79cd0be50f05ed23980f79000ef7ff
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Peter Bigot Consulting, LLC
+</text>
+
+FileName: ./zephyr/subsys/fs/littlefs_fs.c
+SPDXID: SPDXRef-File-littlefs-fs.c
+FileChecksum: SHA1: 89344d55cdc7c3a8c10de89116318f81f9cc8510
+FileChecksum: SHA256: 90cc2c6f164cbd055477de5a8a552793ff90677ab9a9dff8c84b457ced2a23c9
+FileChecksum: SHA512: 22cc27aae4dbebcc20453170bceeb9f32001900164d7ebb273ca30315f9a034cc34aef2fb8ad847eff021e8b4394c5546a904e99f24d607c8c09693af0a855fd
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Bolt Innovation Management, LLC
+Copyright (c) 2019 Peter Bigot Consulting, LLC
+</text>
+
+FileName: ./zephyr/subsys/stats/stats.c
+SPDXID: SPDXRef-File-stats.c
+FileChecksum: SHA1: 31cbf7118d19ce29e1e5bc6bd9e038a0197ad75f
+FileChecksum: SHA256: 67f8449b2440e8a0db4d356a9e8f24241799d19727f0c16acda4afb727e139c7
+FileChecksum: SHA512: f84e446c531040e1d3ab7a891c989a7aaf502261ea2d815bfe5fbf922ff049308c3719fd403997f52a30ce9c6f23fbfcc82ae9879752502d4d2c90fae7b7c517
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright Runtime.io 2018. All rights reserved.
+</text>
+
+FileName: ./zephyr/subsys/storage/flash_map/flash_map.c
+SPDXID: SPDXRef-File-flash-map.c
+FileChecksum: SHA1: 025ec7a8daff8f721ef6747d839d5d7d3a7b944b
+FileChecksum: SHA256: 612bc2cab6749ff8bb56f97455359b5a83ae69b3edc681ed58aada17378a9a7b
+FileChecksum: SHA512: ceb4ab5526eeb7c12ef8725f8943e4d0c5044038dde5f57848ac93d94fadb8a2327fd5d85867fcd14f4de3a489aeda63fbed95bdc95f39d1b80ed873cdd3811c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2015 Runtime Inc
+Copyright (c) 2017 Linaro Ltd
+Copyright (c) 2017-2021 Nordic Semiconductor ASA
+Copyright (c) 2020 Gerson Fernando Budke <nandojve@gmail.com>
+Copyright (c) 2023 Sensorfy B.V.
+</text>
+
+FileName: ./zephyr/subsys/storage/flash_map/flash_map_default.c
+SPDXID: SPDXRef-File-flash-map-default.c
+FileChecksum: SHA1: 8f1c6115b0f0d9c9a4b0b9bb9a4c4dae637b8ee5
+FileChecksum: SHA256: 93ae3be15c8ae71201e02b91fe0b6642262ed68fcf92584491885a7762cf177f
+FileChecksum: SHA512: 2b6216ddb0c6b6f982e598066905e83a75663f7dce028cfd25ab5eba5e6b03eb50b1b5218d6b0a12a5a3f44219967c9043b1dc5c7ffb21a276a481795952319a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2015 Runtime Inc
+Copyright (c) 2017-2024 Nordic Semiconductor ASA
+Copyright (c) 2023 Sensorfy B.V.
+</text>
+
+FileName: ./zephyr/subsys/storage/flash_map/flash_map_layout.c
+SPDXID: SPDXRef-File-flash-map-layout.c
+FileChecksum: SHA1: f153035e9afb2b7eb81e9a35be5c1c5e47036d0a
+FileChecksum: SHA256: 8b2f9b89cb3f436fada0b3a7809446d093afc5939680d9e5e771c46108023b5f
+FileChecksum: SHA512: 7a88b1644dbf31a3e2f7f89d23fcd6063adbf7d295b846b9ba90fb6b197d5193f4d216dad3bd7bcf68d91c2f3774a92ee88e98d8b8a55f853e4ab4153f84c116
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2015 Runtime Inc
+Copyright (c) 2017 Linaro Ltd
+Copyright (c) 2017-2021 Nordic Semiconductor ASA
+Copyright (c) 2020 Gerson Fernando Budke <nandojve@gmail.com>
+</text>
+
+FileName: ./zephyr/subsys/tracing/tracing_none.c
+SPDXID: SPDXRef-File-tracing-none.c
+FileChecksum: SHA1: f72dc0dfbbe6949b8a531096624df683d2fc07df
+FileChecksum: SHA256: f8fff3c8db0cc8d7e3fd657b055d72a4b62bd62fd218bac05535c0f35ae6b154
+FileChecksum: SHA512: 9930f3f5a80d111eca63a65323d36593a00a8cc6d007e048364ce2afe4a696f4ba623dc212e27d170aa4c6a2a8f8c979f2fc51f8a3bcea4288f0e42f3a91bdb4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+Copyright (c) 2019 Intel corporation
+</text>
+
+##### Package: littlefs-sources
+
+PackageName: littlefs-sources
+SPDXID: SPDXRef-littlefs-sources
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/littlefs@e9a8638fc228e43a3156ed3ac602229af3e3c1d5
+PackageVersion: e9a8638fc228e43a3156ed3ac602229af3e3c1d5
+PackageSupplier: Organization: The Zephyr Project
+ExternalRef: PACKAGE-MANAGER purl pkg:github/zephyrproject-rtos/littlefs@e9a8638fc228e43a3156ed3ac602229af3e3c1d5
+PackageComment: <text>Source package: this component's source tree as checked out in the west workspace. Files that were compiled into the build are listed here; a component contributing no compiled files appears with no files.</text>
+PackageLicenseInfoFromFiles: BSD-3-Clause
+FilesAnalyzed: true
+PackageVerificationCode: e988e35858051165630cbc0f70b350ad18a58562
+
+Relationship: SPDXRef-littlefs-sources VARIANT_OF DocumentRef-modules-deps:SPDXRef-littlefs-deps
+FileName: ./lfs.c
+SPDXID: SPDXRef-File-lfs.c
+FileChecksum: SHA1: 876d186ccd56e1a9ec5ce731a95334f9f71fc3a2
+FileChecksum: SHA256: e36dfc19a2e8516024d764c9713c85a2b26a80cf0f4d9cd862c4104771e170e8
+FileChecksum: SHA512: 58c92942eb52a462c137fe2452e12029209d11fa1cd01ee17ef75348e4af54ae7035d0d845a804304c7bb03fb52dd28717f0d258ee5e232139cf13cac5e521f6
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+Copyright (c) 2017 Arm Limited. All rights reserved.
+Copyright (c) 2022 The littlefs authors.
+</text>
+
+FileName: ./lfs_util.c
+SPDXID: SPDXRef-File-lfs-util.c
+FileChecksum: SHA1: eaa9a89c7bd14cdf9e2a351fd4cec0a9156afb1e
+FileChecksum: SHA256: f2fbde533670560434bd9f5a547174cc7c5a4670a02c47b4bd85180dced8b2ec
+FileChecksum: SHA512: 5a2cf1ec87889f55e4fbe49a7b2651cb67a7dc046b14dd00fda88143c9db7a993addb367db918bbc210a72126b33cab4edc3efb33d9fe79c4b6e2e6b6eadeefb
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+Copyright (c) 2017 Arm Limited. All rights reserved.
+Copyright (c) 2022 The littlefs authors.
+</text>
+
+##### Package: mbedtls-sources
+
+PackageName: mbedtls-sources
+SPDXID: SPDXRef-mbedtls-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/mbedtls@d050aa11d42a21906d099d4facbe771fadd14dcb
+PackageVersion: d050aa11d42a21906d099d4facbe771fadd14dcb
+PackageSupplier: Organization: The Zephyr Project
+ExternalRef: PACKAGE-MANAGER purl pkg:github/zephyrproject-rtos/mbedtls@d050aa11d42a21906d099d4facbe771fadd14dcb
+PackageComment: <text>Source package: this component's source tree as checked out in the west workspace. Files that were compiled into the build are listed here; a component contributing no compiled files appears with no files.</text>
+FilesAnalyzed: false
+
+Relationship: SPDXRef-mbedtls-sources VARIANT_OF DocumentRef-modules-deps:SPDXRef-mbedtls-deps

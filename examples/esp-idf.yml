@@ -1,0 +1,31 @@
+# Build an ESP-IDF firmware for every published release and attach its SBOM.
+# Copy to .github/workflows/firmware-release.yml and adjust the marked lines.
+name: Firmware release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write # to attach the SBOM files to the release
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+
+      - name: Build
+        uses: espressif/esp-idf-ci-action@e6f5c74232b1ccd4c97ed641f1e48553853f1fd5 # v1.2.0
+        with:
+          esp_idf_version: v5.4 # your ESP-IDF version
+          target: esp32c3 # your chip
+          path: firmware # your project directory
+
+      - name: SBOM
+        uses: cradlemark/sbom-action@v1
+        with:
+          build-dir: firmware/build
+          # fail-on: critical   # uncomment to block releases with critical vulnerabilities

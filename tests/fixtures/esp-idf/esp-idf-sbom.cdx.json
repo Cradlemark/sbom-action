@@ -1,0 +1,527 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:94b487cd-2447-49ae-86db-3e3b4d7bc82e",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T10:17:41Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "esp-idf-sbom",
+          "version": "1.5.0",
+          "supplier": {
+            "name": "Espressif Systems (Shanghai) CO LTD",
+            "url": [
+              "https://www.espressif.com"
+            ]
+          },
+          "purl": "pkg:pypi/esp-idf-sbom@1.5.0",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "type": "vcs",
+              "url": "https://github.com/espressif/esp-idf-sbom"
+            },
+            {
+              "type": "distribution",
+              "url": "https://pypi.org/project/esp-idf-sbom/"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "PROJECT-hello-world",
+      "name": "project-hello_world",
+      "version": "1",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause",
+          "acknowledgement": "declared"
+        }
+      ],
+      "copyright": "2006-2016 Matthew Conte"
+    }
+  },
+  "components": [
+    {
+      "type": "framework",
+      "bom-ref": "FRAMEWORK-esp-idf",
+      "name": "esp-idf",
+      "version": "6.3.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "Espressif IoT Development Framework -- the official development framework for Espressif Systems' chips.",
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "declared"
+        }
+      ],
+      "cpe": "cpe:2.3:a:espressif:esp-idf:6.3.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617"
+        }
+      ],
+      "evidence": {
+        "identity": [
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:h:espressif:esp32:-:*:*:*:*:*:*:*"
+          },
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:o:espressif:esp32_firmware:6.3.0:*:*:*:*:*:*:*"
+          },
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:o:espressif:esp32_firmware:-:*:*:*:*:*:*:*"
+          }
+        ]
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-common",
+      "name": "component-esp_common",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_common",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_common"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hw-support",
+      "name": "component-esp_hw_support",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_hw_support",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_hw_support"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-rom",
+      "name": "component-esp_rom",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_rom",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_rom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-system",
+      "name": "component-esp_system",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_system",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_system"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-timer",
+      "name": "component-esp_timer",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_timer",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_timer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-freertos",
+      "name": "component-freertos",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel",
+      "name": "freertos",
+      "version": "10.5.1",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Amazon Web Services",
+      "description": "An open-source, real-time operating system (RTOS) with additional features and patches from Espressif.",
+      "cpe": "cpe:2.3:o:amazon:freertos:10.5.1:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos/FreeRTOS-Kernel",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos/FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-heap",
+      "name": "component-heap",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/heap",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/heap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-heap-tlsf",
+      "name": "tlsf",
+      "version": "3.1",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Matthew Conte",
+      "description": "Two-Level Segregated Fit memory allocator with additional features and patches from Espressif.",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause",
+          "acknowledgement": "declared"
+        }
+      ],
+      "copyright": "2006-2016 Matthew Conte",
+      "purl": "pkg:github/espressif/tlsf@8b708646d92c05ab866d2b515ee087d87290bdbc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/tlsf.git@8b708646d92c05ab866d2b515ee087d87290bdbc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-log",
+      "name": "component-log",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/log",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-main",
+      "name": "component-main",
+      "version": "1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-spi-flash",
+      "name": "component-spi_flash",
+      "version": "bd705822",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/spi_flash",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/spi_flash"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "PROJECT-hello-world",
+      "dependsOn": [
+        "FRAMEWORK-esp-idf",
+        "COMPONENT-esp-common",
+        "COMPONENT-esp-rom",
+        "COMPONENT-esp-system",
+        "COMPONENT-freertos",
+        "COMPONENT-heap",
+        "COMPONENT-log",
+        "COMPONENT-main"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-system",
+      "dependsOn": [
+        "COMPONENT-esp-timer",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-freertos",
+      "dependsOn": [
+        "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+      ]
+    },
+    {
+      "ref": "COMPONENT-heap",
+      "dependsOn": [
+        "SUBMODULE-heap-tlsf"
+      ]
+    },
+    {
+      "ref": "COMPONENT-log",
+      "dependsOn": [
+        "COMPONENT-esp-hw-support"
+      ]
+    },
+    {
+      "ref": "COMPONENT-main",
+      "dependsOn": [
+        "COMPONENT-spi-flash"
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex-FRAMEWORK-esp-idf-CVE-2026-81507",
+      "id": "CVE-2026-81507",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81507"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Out-of-bounds read in the BlueDroid L2CAP configuration option parsing (components/bt/host/bluedroid/stack/l2cap/l2c_main.c and l2c_utils.c). Fixed in 5.2.8, 5.3.6, 5.5.5, 6.0.3 and 6.1-rc1. release/v5.4 has the fix (5731c63ece12), so the next 5.4 release, 5.4.5, has it too. The v6.1-beta1 pre-release also reports 6.1.0, but does not have the fix. https://github.com/espressif/esp-idf/security/advisories/GHSA-v335-fxwc-rc44"
+      },
+      "affects": [
+        {
+          "ref": "FRAMEWORK-esp-idf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-FRAMEWORK-esp-idf-CVE-2026-113780",
+      "id": "CVE-2026-113780",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113780"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Machine-mode out-of-bounds write in the esp_tee RISC-V trap entry (esp_tee_vectors_plic.S and esp_tee_vectors_clic.S), which saved a caller-controlled register frame through the REE-supplied stack pointer before validating it or switching to the TEE stack. Affects ESP32-C5, C6, C61 and H2 only. Fixed by validating the stack pointer at the privilege switch boundary: 5.5.6 (dabd37fae8d), 6.0.4 (b85a7b0e144, upcoming), 6.1.1 (773761abb89) and master (acb7d996b07). The esp_tee component was introduced in the 5.5 line and is absent from every release before 5.5, so NVD's open-ended \"< 5.5.6\" range wrongly flags the 5.0 through 5.4 lines, where the vulnerable code is not present. The 5.5.0 through 5.5.5 releases are genuinely affected and stay reported, as do the GA 6.0.0 through 6.0.3 and 6.1.0 releases. The fixed-onward ranges (5.5.6 to 6.0, 6.0.4 to 6.1 and 6.1.1 upward) exclude the patched releases so the branches that carry the fix are not flagged. On master the fix landed on 2026-07-23, so only master builds from before that date report 6.2.0 and fall under the 6.1.1 upward range, and no tagged release is affected because release/v6.2 has the fix."
+      },
+      "affects": [
+        {
+          "ref": "FRAMEWORK-esp-idf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-FRAMEWORK-esp-idf-CVE-2026-113781",
+      "id": "CVE-2026-113781",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113781"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Stack-based buffer overflow in the Bluedroid BLE Mesh GATT server read handler bt_mesh_bta_gatts_cb, which stored a signed attribute-read callback length in an unsigned 16-bit variable, so a negative ATT error code became a very large copy length into a small stack buffer (components/bt/esp_ble_mesh/core/bluedroid_host/adapter.c). Affects CONFIG_BT_BLUEDROID_ENABLED=y builds with BLE Mesh GATT enabled. The NimBLE host path is not affected. Fixed by commit 00adfb3cbcf (uint16_t len changed to ssize_t len) in 5.2.8, 5.3.6, 5.5.6, 6.0.3, 6.1 and master. release/v5.4 carries the backport (2fed52c7294) but has no release yet, so the next 5.4 release, 5.4.5, has it too. The v6.1-beta1 pre-release reports 6.1.0 but does not have the fix. The ranges start at each fixed patch version, so the genuinely affected earlier patches on every line stay reported."
+      },
+      "affects": [
+        {
+          "ref": "FRAMEWORK-esp-idf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-FRAMEWORK-esp-idf-CVE-2025-27840",
+      "id": "CVE-2025-27840",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27840"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "requires_environment",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "A security issue was reported concerning undocumented HCI commands in ESP32 Bluetooth controller. Espressif had earlier clarified that these vendor HCI commands are primarily used for debugging purposes and pose no real, known security threat. Technical details were shared in this https://developer.espressif.com/blog/2025/03/esp32-bluetooth-clearing-the-air/"
+      },
+      "affects": [
+        {
+          "ref": "FRAMEWORK-esp-idf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77234",
+      "id": "CVE-2026-77234",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77234"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "A timer command submitted by an unprivileged task is executed by the timer service task as a caller-supplied function call. Affects only MPU-enabled ports (GHSA-w3vr-pr75-5hc6). ESP-IDF ships the xtensa, riscv and linux ports only, none of which set portUSING_MPU_WRAPPERS, so the MPU wrappers and the privilege boundary they enforce are not built. Same reasoning as CVE-2024-28115, already excluded in the FreeRTOS-Kernel manifest."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77237",
+      "id": "CVE-2026-77237",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77237"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Missing queue-set type validation in xQueueAddToSet() leading to an out-of-bounds read in privileged kernel context. Affects only MPU-enabled ports with configUSE_QUEUE_SETS=1 (GHSA-9wvc-hqvx-5wf5). ESP-IDF ships the xtensa, riscv and linux ports only, none of which set portUSING_MPU_WRAPPERS, so there is no privileged/unprivileged split for the over-read to cross."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77235",
+      "id": "CVE-2026-77235",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77235"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Missing privilege verification in the secure context cleanup SVC handler, letting a Non-Secure task free another task's secure context (GHSA-55pf-q87x-c58c). Affects ARMv8-M ports with TrustZone and MPU only. ESP-IDF ships the xtensa, riscv and linux ports only and carries no secure_context sources, so the affected code is not present."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77236",
+      "id": "CVE-2026-77236",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77236"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Missing minimum size validation in secure context allocation, writing the stack-overflow sentinel outside the allocated Secure-world buffer (GHSA-vq2f-9qj3-jj2m). Affects ARMv8-M ports with TrustZone only. ESP-IDF ships the xtensa, riscv and linux ports only and carries no secure_context sources, so the affected code is not present."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2024-28115",
+      "id": "CVE-2024-28115",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-28115"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Affects only ARMv7-M MPU ports, and ARMv8-M ports with Memory Protected Unit (MPU) support enabled"
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    }
+  ]
+}

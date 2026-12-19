@@ -1,0 +1,476 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: build
+DocumentNamespace: http://spdx.org/spdxdocs/zephyr-4cc8246f-3a8c-4fab-8b35-63e6a8b2b9c9/build
+ExternalDocumentRef: DocumentRef-app http://spdx.org/spdxdocs/zephyr-4cc8246f-3a8c-4fab-8b35-63e6a8b2b9c9/app SHA1: 34ed96cae014d5eea2f82a34f25a8b702b50d3f4
+ExternalDocumentRef: DocumentRef-zephyr http://spdx.org/spdxdocs/zephyr-4cc8246f-3a8c-4fab-8b35-63e6a8b2b9c9/zephyr SHA1: eeb7f70cf80a524cea8f06faa2e7bdfdc0ff2141
+Creator: Organization: The Zephyr Project
+Creator: Tool: Zephyr SPDX builder-4.5.99
+Created: 2026-12-19T10:15:49Z
+
+##### Package: app
+
+PackageName: app
+SPDXID: SPDXRef-app
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: f1990bf60a07d51362ef09d92ab11372493ac130
+
+FileName: ./app/libapp.a
+SPDXID: SPDXRef-File-libapp.a
+FileChecksum: SHA1: b702b969b5dba0f3b598298cdeef6ce4efc4e4d1
+FileChecksum: SHA256: 9f171e8bf7f2941a14a49781c1173791dfb68572cfd5d8718842c150f4532082
+FileChecksum: SHA512: 587ec01147c3e096965efc0bf825c698dd902e46c8b7d9126d086e5b4f4bbe8f465d59dfe8060a9e0a21845cdb6fb3cc6d60f753ad61a0fadea6103d98198b5c
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libapp.a GENERATED_FROM DocumentRef-app:SPDXRef-File-main.c
+##### Package: arch--common
+
+PackageName: arch__common
+SPDXID: SPDXRef-arch--common
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 864f190f7a35a0b73d4ac4165b10adde697599e1
+
+FileName: ./zephyr/arch/common/libarch__common.a
+SPDXID: SPDXRef-File-libarch--common.a
+FileChecksum: SHA1: e3e0620aa9c6e39010c0f206cb317571f0488a48
+FileChecksum: SHA256: 701b7ecb3784df2ecfadf3c21f9eccc77f79b573d443f79fd44075661b016333
+FileChecksum: SHA512: 2b4b987e074f06466e1e25f04ae7b7f5d0d7692e07de4c732db3357936d8ade87d62cc2d559c382506e6c57c3917207480108eb30cbb94eb6f18344214c4c9f4
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libarch--common.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-init.c
+Relationship: SPDXRef-File-libarch--common.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-instr-mem.c
+##### Package: arch--posix--core
+
+PackageName: arch__posix__core
+SPDXID: SPDXRef-arch--posix--core
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 66538140a9261218aa51475b7020ace48018e7ef
+
+FileName: ./zephyr/arch/arch/posix/core/libarch__posix__core.a
+SPDXID: SPDXRef-File-libarch--posix--core.a
+FileChecksum: SHA1: 4927ac78eeba05f331933d9bd0fea503d4fc8634
+FileChecksum: SHA256: 9f1b3abbd0ff417b32fc2000729d8ab449a561db208a03177a4a47659b56406a
+FileChecksum: SHA512: b44a1ccb3ad2e0068497b9c997b04f670dc8196ac6df8707e47f20c25c75fe7042c936106629e623582c38011dc8a6917f87a4d58ff49575b5306f3fd96e9ff0
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libarch--posix--core.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-cpuhalt.c
+Relationship: SPDXRef-File-libarch--posix--core.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-fatal.c
+Relationship: SPDXRef-File-libarch--posix--core.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-irq.c
+Relationship: SPDXRef-File-libarch--posix--core.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-swap.c
+Relationship: SPDXRef-File-libarch--posix--core.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-thread.c
+Relationship: SPDXRef-File-libarch--posix--core.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-posix-core-nsi.c
+##### Package: boards--native--native-sim
+
+PackageName: boards__native__native_sim
+SPDXID: SPDXRef-boards--native--native-sim
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: ab65a50295dd432428913c3122a1129364a01e29
+
+FileName: ./zephyr/boards/native/native_sim/libboards__native__native_sim.a
+SPDXID: SPDXRef-File-libboards--native--native-sim.a
+FileChecksum: SHA1: 28e6ec96c74b7262bfe9ff5b50f262636e9729f6
+FileChecksum: SHA256: ac2731f0f221cb7a4823cb831f1447a5b646c16f39dbc68c50c4e8eb04d2fcf9
+FileChecksum: SHA512: 283c39791acd6d1db93ea626057ad6b030c8837f5d7bdcf154ba0512f83cdb7646cd807fca7023848af830635ec09b016b19d8439451db8eb3a1c8bb6721ef95
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libboards--native--native-sim.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-cmdline.c
+Relationship: SPDXRef-File-libboards--native--native-sim.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-cpu-wait.c
+Relationship: SPDXRef-File-libboards--native--native-sim.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-nsi-if.c
+Relationship: SPDXRef-File-libboards--native--native-sim.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-irq-handler.c
+Relationship: SPDXRef-File-libboards--native--native-sim.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-misc.c
+Relationship: SPDXRef-File-libboards--native--native-sim.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-posix-arch-if.c
+##### Package: drivers--console
+
+PackageName: drivers__console
+SPDXID: SPDXRef-drivers--console
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: fedabd8470853937e9930a9e9b0652c420d97351
+
+FileName: ./zephyr/drivers/console/libdrivers__console.a
+SPDXID: SPDXRef-File-libdrivers--console.a
+FileChecksum: SHA1: e040d8a6eb8b10a24ee24f25239873a7b4a4c532
+FileChecksum: SHA256: 6993777dfe97917423125a5fa4a803dddb00d0ec4e68aae9ab326d59d8aa05b3
+FileChecksum: SHA512: e6847387bfccfdd859338ccf0e0c1d16d30f57fc383a9527c8bbac3394afb22af1edc4c82ff6a344b989c4dcd202617cc13e24ffb9454d1ac107991e66efca19
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libdrivers--console.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-posix-arch-console.c
+##### Package: drivers--flash
+
+PackageName: drivers__flash
+SPDXID: SPDXRef-drivers--flash
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 05fce0d25f005dc121c45dc9dd11e91da1e3dc91
+
+FileName: ./zephyr/drivers/flash/libdrivers__flash.a
+SPDXID: SPDXRef-File-libdrivers--flash.a
+FileChecksum: SHA1: 422b494394df2f0b2d080d4803f75ded95a9721e
+FileChecksum: SHA256: d96a73c19ecf821b0ca81381977e381b95c6134a8f02aa293bedd4f2af4030e0
+FileChecksum: SHA512: e1f13891ab62db0a2b35da93d374430ab882d3f10ebdcb21af190212e775d18ae512fc5578f7f3bc1e62e7bbc8a368d02d0424a27ee82ef799800fb10bf52676
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libdrivers--flash.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-flash-page-layout.c
+Relationship: SPDXRef-File-libdrivers--flash.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-flash-simulator.c
+##### Package: drivers--interrupt-controller
+
+PackageName: drivers__interrupt_controller
+SPDXID: SPDXRef-drivers--interrupt-controller
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+
+##### Package: drivers--timer
+
+PackageName: drivers__timer
+SPDXID: SPDXRef-drivers--timer
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 5c9faa20237fa5af7ce7e0d909ec6db585e804d0
+
+FileName: ./zephyr/drivers/timer/libdrivers__timer.a
+SPDXID: SPDXRef-File-libdrivers--timer.a
+FileChecksum: SHA1: e5013f979bd143601711cd6b8f35a1909f91d999
+FileChecksum: SHA256: d492f032f4d8b3af629f1971eed372a0103f2145efeb13f4335138688bc81c97
+FileChecksum: SHA512: 813cd827349dc6c1f77c6d9590e2030245ba129e3fc27b369268090ffc2ef87d2e13e4bff974be2a3981771940fa5faa4c57289adf95d23a02ab70f33a3a2427
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libdrivers--timer.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-sys-clock-init.c
+Relationship: SPDXRef-File-libdrivers--timer.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-sys-lpm-hooks-stubs.c
+Relationship: SPDXRef-File-libdrivers--timer.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-native-sim-timer.c
+##### Package: heap-constants
+
+PackageName: heap_constants
+SPDXID: SPDXRef-heap-constants
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: c7dbb29b33089b0a1fb92f24d73e1bdd7df2bef7
+
+FileName: ./zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+SPDXID: SPDXRef-File-heap-constants.c.obj
+FileChecksum: SHA1: 69fc629a50d697bd744211df0af59c923815926d
+FileChecksum: SHA256: a0a41576817e7a92ad5cd84aa271a4cd15ccd208d9c69e5def065d337a6b7cf4
+FileChecksum: SHA512: 7503bce95b09ae0fae370eac299c882e1f064df8a2e3cc7d772274d2e3b384006af57b613920fb8f7d7cb353047c7147250be3723d68890468754dc9eeac41aa
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-heap-constants.c.obj GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-heap-constants.c
+##### Package: kernel
+
+PackageName: kernel
+SPDXID: SPDXRef-kernel
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 87a55e790df48383f6befed15339658a8e8b43f6
+
+FileName: ./zephyr/kernel/libkernel.a
+SPDXID: SPDXRef-File-libkernel.a
+FileChecksum: SHA1: dd1d76a38d32d4c8cc2bcc004f31a4731aab5b66
+FileChecksum: SHA256: 1e5c108600e1ce0543323abc9d67f3fbf31425a15da25eb590276c3abe8c776b
+FileChecksum: SHA512: 8d7c073c2b17b53fd17370ef029458de3b786c206834bf23f11573f25fb2dcf7ded33c67e135936863fb8e5c3458fc1924c580b3082562974036175015082f90
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-main-weak.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-busy-wait.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-device.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-fatal.c-2
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-init.c-2
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-kheap.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-mem-slab.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-float.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-version.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-idle.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-mailbox.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-msg-q.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-mutex.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-queue.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-sem.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-stack.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-system-work-q.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-work.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-condvar.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-thread.c-2
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-sched.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-sleep.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-pipe.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-scheduler.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-timeslicing.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-timeout.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-timer.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-mempool.c
+Relationship: SPDXRef-File-libkernel.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-dynamic-disabled.c
+##### Package: modules--littlefs
+
+PackageName: modules__littlefs
+SPDXID: SPDXRef-modules--littlefs
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: cdee534b52c76e9c1ada403777410855776d370b
+
+FileName: ./modules/littlefs/libmodules__littlefs.a
+SPDXID: SPDXRef-File-libmodules--littlefs.a
+FileChecksum: SHA1: 970dc2b24c28778f1e3990447f5f0c28a1a9f3cd
+FileChecksum: SHA256: 4301fbc6e7b7f1f623423c5d0522f2cf251139edf4cb83f5338065a7c09eb7a2
+FileChecksum: SHA512: 8b1c920da06abbeb428a13d8582c0b2fa80a80662b54faadface54cd78fdc7c0174637d067f028148d90ff090d402dfe64d91c37c4b7aefc783ca9d824d9ca3f
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libmodules--littlefs.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-lfs.c
+Relationship: SPDXRef-File-libmodules--littlefs.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-lfs-util.c
+Relationship: SPDXRef-File-libmodules--littlefs.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-zephyr-lfs-crc.c
+##### Package: offsets
+
+PackageName: offsets
+SPDXID: SPDXRef-offsets
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: c9baacad3d49cbdda6492a9bb63dcb4b0ee657a2
+
+FileName: ./zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+SPDXID: SPDXRef-File-offsets.c.obj
+FileChecksum: SHA1: 93a88596597eab4fe8e7ee20c6b7e19249117065
+FileChecksum: SHA256: eb48a082d01c11dba6b3dcab4e916bc0bbcf0c3a054a5f1a866098aae1764e09
+FileChecksum: SHA512: 976cb8023f65f415dc83cf5b87fc6b2edd0b9b93b444025bff1f268610ef03ff563b480e7ab345a8789822a60e56852bea32339b12b415651fbffca9cbeb600b
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-offsets.c.obj GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-offsets.c
+##### Package: soc--native--inf-clock
+
+PackageName: soc__native__inf_clock
+SPDXID: SPDXRef-soc--native--inf-clock
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 81cdc805feaeb741422b99a316feaebb187e1a58
+
+FileName: ./zephyr/soc/soc/native/libsoc__native__inf_clock.a
+SPDXID: SPDXRef-File-libsoc--native--inf-clock.a
+FileChecksum: SHA1: a89593d4df3d937d58226215c3c73c355350524f
+FileChecksum: SHA256: 4148424d20a044397fe016fce60aaeafca3f1bea45e611c46ba368b88aa1238d
+FileChecksum: SHA512: 1e79da32f92cd9d4d035193171685ae195f782dc76c2353132dbf8e6af1e9edfdded1fdbfba3075b7d4ef22d4e9d613fc58fd6f72cedf7b7583d7e211c61b430
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libsoc--native--inf-clock.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-soc.c
+Relationship: SPDXRef-File-libsoc--native--inf-clock.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-native-tasks.c
+Relationship: SPDXRef-File-libsoc--native--inf-clock.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-native-remap.c
+##### Package: subsys--fs
+
+PackageName: subsys__fs
+SPDXID: SPDXRef-subsys--fs
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: fa9e68fe08b08d7dc60ab1504aae5cefdda0e1fe
+
+FileName: ./zephyr/subsys/fs/libsubsys__fs.a
+SPDXID: SPDXRef-File-libsubsys--fs.a
+FileChecksum: SHA1: a862d794e22fd8fc41e1a0b27b1c1ca5bc3a0cb4
+FileChecksum: SHA256: 1a32ab93e5dfd4fe7cca4f68e927b86b96faf7e0325656526979651fc0859da7
+FileChecksum: SHA512: da26da959715f07ca212a6f12f47f8e985e3c7d0d2fff2339b60d411bf704635dc6f606345baf511a5f79a921268c35a8b97ad33161a0f38b64b4c5d5058865f
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libsubsys--fs.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-fs.c
+Relationship: SPDXRef-File-libsubsys--fs.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-fs-impl.c
+Relationship: SPDXRef-File-libsubsys--fs.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-littlefs-fs.c
+##### Package: zephyr
+
+PackageName: zephyr
+SPDXID: SPDXRef-zephyr
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: 8c2cf5f9b7653b9db87894d48e9e8484346455b4
+
+FileName: ./zephyr/libzephyr.a
+SPDXID: SPDXRef-File-libzephyr.a
+FileChecksum: SHA1: 23adafe5315a0dde9e92abbd6d04ceaf79f2cbff
+FileChecksum: SHA256: 2d5e56c2a57701eaa536b5774ef916a4423936812959041b77febced34759484
+FileChecksum: SHA512: 62db16c2cf0515f2f0a0e9f44dec01350e62f19648f1c6bd2521432efe87b22555fd0cc337fc95bb06c0d8775b28839047dd3f04e9f6678762815bde990c93b0
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-validate-libc.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-heap.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-boot-banner.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-cbprintf-packaged.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-clock.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-printk.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-cbprintf-complete.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-cbprintf.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-dec.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-hex.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-rb.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-set.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-timeutil.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-bitarray.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-bitmap.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-bitmask.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-getopt.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-getopt-common.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM SPDXRef-File-configs.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-stats.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-flash-map.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-flash-map-default.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-flash-map-layout.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-tracing-none.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-flash-util.c
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-sem.c-2
+Relationship: SPDXRef-File-libzephyr.a GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-thread-entry.c
+FileName: ./zephyr/misc/generated/configs.c
+SPDXID: SPDXRef-File-configs.c
+FileChecksum: SHA1: a1a811493a87fe81e7bb1cadcb365c896b2efb24
+FileChecksum: SHA256: c47e19d0bcac74363f0099f9bd30f8c9a1ed943233efeb9b96120972c135f94c
+FileChecksum: SHA512: 2679db756c69eab75a982beb6092ac9126137268a32fb149b2f03500d283b0915402f37f85e72f3104747ae0c97ce61aec1f95587b38fa464adce38767679243
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+##### Package: zephyr-pre0
+
+PackageName: zephyr_pre0
+SPDXID: SPDXRef-zephyr-pre0
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageDownloadLocation: NOASSERTION
+PackageLicenseInfoFromFiles: NOASSERTION
+FilesAnalyzed: true
+PackageVerificationCode: a43ae7c4c93facefe16aed356e11127990a1cc8c
+
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-app
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-zephyr
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-offsets
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-arch--common
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-arch--posix--core
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-soc--native--inf-clock
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-boards--native--native-sim
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-subsys--fs
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-drivers--console
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-drivers--flash
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-drivers--timer
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-modules--littlefs
+Relationship: SPDXRef-zephyr-pre0 HAS_PREREQUISITE SPDXRef-kernel
+FileName: ./zephyr/zephyr.elf
+SPDXID: SPDXRef-File-zephyr.elf
+FileChecksum: SHA1: 9aaf6687293bf14e67ed098b5710a7f392ac0a8f
+FileChecksum: SHA256: 52969dff483dbb11be8d340ef81a1a52c26b4f200761490f6632d5cd9f276317
+FileChecksum: SHA512: 07f1dfa79c2cac1afd67a18ea78e0c25a6402f1cd5f99a56c20aba8787f01e250c617de41e62a668b2d4ea4537f7c024660acc31a057e4eb450c60bb4fa1a567
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+Relationship: SPDXRef-File-zephyr.elf GENERATED_FROM DocumentRef-zephyr:SPDXRef-File-empty-file.c
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libapp.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libzephyr.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-offsets.c.obj
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libarch--common.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libarch--posix--core.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libsoc--native--inf-clock.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libboards--native--native-sim.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libsubsys--fs.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libdrivers--console.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libdrivers--flash.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libdrivers--timer.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libmodules--littlefs.a
+Relationship: SPDXRef-File-zephyr.elf STATIC_LINK SPDXRef-File-libkernel.a

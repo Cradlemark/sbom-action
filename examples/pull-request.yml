@@ -1,0 +1,28 @@
+# Check every pull request for known vulnerabilities in the firmware's components,
+# without publishing anything. Shown for ESP-IDF; for Zephyr, use the build steps
+# from zephyr.yml.
+name: Firmware check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+      - uses: espressif/esp-idf-ci-action@e6f5c74232b1ccd4c97ed641f1e48553853f1fd5 # v1.2.0
+        with:
+          esp_idf_version: v5.4
+          target: esp32c3
+          path: firmware
+      - uses: cradlemark/sbom-action@v1
+        with:
+          build-dir: firmware/build
+          attach-to-release: false
+          fail-on: high

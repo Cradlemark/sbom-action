@@ -1,0 +1,42 @@
+# Build a Zephyr firmware (west workspace application) for every published
+# release and attach its SBOM. Copy to .github/workflows/firmware-release.yml.
+#
+# The build needs CONFIG_BUILD_OUTPUT_META=y. Put it in prj.conf, or pass it on
+# the command line as below. With sysbuild, also add it to sysbuild/<image>.conf
+# for each extra image, for example sysbuild/mcuboot.conf.
+name: Firmware release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write # to attach the SBOM files to the release
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: repo
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Set up Zephyr
+        uses: zephyrproject-rtos/action-zephyr-setup@0730177bc65c3964b56af3574230381f6a783a40 # v1.0.17
+        with:
+          app-path: repo
+          toolchains: arm-zephyr-eabi
+
+      - name: Build
+        working-directory: repo
+        # your board and application directory
+        run: west build -b nrf52840dk/nrf52840 app -d build -- -DCONFIG_BUILD_OUTPUT_META=y
+
+      - name: SBOM
+        uses: cradlemark/sbom-action@v1
+        with:
+          build-dir: repo/build

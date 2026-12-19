@@ -1,0 +1,113 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: Unit tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install pytest ruff vermin spdx-tools "cyclonedx-python-lib[json-validation]"
+      - run: ruff check .
+      # The action runs in build containers with older Pythons; keep it 3.8-compatible.
+      - run: vermin --no-tips --eval-annotations -t=3.8- --violations cradlemark entrypoint.py
+      - run: pytest -q
+
+  zephyr:
+    name: Zephyr ${{ matrix.zephyr }}${{ matrix.sysbuild && ', sysbuild' || '' }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        zephyr: [v3.7-branch, main]
+        sysbuild: [false, true]
+    env:
+      ZEPHYR_TOOLCHAIN_VARIANT: host
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Set up Zephyr (no modules, host toolchain)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq device-tree-compiler
+          pip install west
+          west init -m https://github.com/zephyrproject-rtos/zephyr --mr "${{ matrix.zephyr }}" "$RUNNER_TEMP/zws"
+          cd "$RUNNER_TEMP/zws"
+          west config manifest.project-filter -- '-.*'
+          west update --narrow -o=--depth=1
+          pip install -r zephyr/scripts/requirements-base.txt
+      - name: Build without preparing for west spdx
+        run: |
+          cd "$RUNNER_TEMP/zws"
+          export ZEPHYR_BASE="$PWD/zephyr"
+          west build -b native_sim/native/64 ${{ matrix.sysbuild && '--sysbuild' || '' }} \
+            "$GITHUB_WORKSPACE/tests/apps/zephyr" -d "$GITHUB_WORKSPACE/build"
+      - id: sbom
+        uses: ./
+        with:
+          product-name: test-sensor
+          product-version: 0.1.0
+          artifact-name: sbom-zephyr-${{ matrix.zephyr }}-${{ matrix.sysbuild }}
+      - run: >-
+          python3 tests/e2e_check.py --dir sbom --version 0.1.0
+          --component zephyr --component test-sensor
+          --images ${{ matrix.sysbuild && '2' || '1' }}
+
+  esp-idf-docker:
+    name: ESP-IDF built with esp-idf-ci-action
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: espressif/esp-idf-ci-action@e6f5c74232b1ccd4c97ed641f1e48553853f1fd5 # v1.2.0
+        with:
+          esp_idf_version: v5.4
+          target: esp32
+          path: tests/apps/esp-idf
+      - id: sbom
+        uses: ./
+        with:
+          build-dir: tests/apps/esp-idf/build
+          artifact-name: sbom-esp-idf-docker
+      - run: python3 tests/e2e_check.py --dir sbom --version 0.1.0 --component esp-idf --component freertos
+
+  esp-idf-container:
+    name: ESP-IDF built in a job container
+    runs-on: ubuntu-24.04
+    container: espressif/idf:v5.4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build
+        shell: bash
+        run: |
+          . "$IDF_PATH/export.sh"
+          idf.py -C tests/apps/esp-idf build
+      - id: sbom
+        uses: ./
+        with:
+          build-dir: tests/apps/esp-idf/build
+          artifact-name: sbom-esp-idf-container
+      - run: python3 tests/e2e_check.py --dir sbom --version 0.1.0 --component esp-idf --component freertos

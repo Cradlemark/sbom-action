@@ -1,0 +1,10 @@
+default: zmulti
+build_dir: /home/runner/work/firmware/firmware/builds/zmain-multi
+domains:
+  - name: zmulti
+    build_dir: /home/runner/work/firmware/firmware/builds/zmain-multi/zmulti
+  - name: netcore
+    build_dir: /home/runner/work/firmware/firmware/builds/zmain-multi/netcore
+flash_order:
+  - zmulti
+  - netcore

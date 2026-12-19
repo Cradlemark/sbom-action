@@ -1,0 +1,155 @@
+name: Cradlemark SBOM
+description: >-
+  SBOM for every firmware release, from your ESP-IDF or Zephyr build data, in SPDX
+  and CycloneDX, with a vulnerability check.
+author: Cradlemark
+branding:
+  icon: shield
+  color: blue
+
+inputs:
+  build-dir:
+    description: >-
+      Build directory, relative to the repository root. For Zephyr with sysbuild, the
+      top-level build directory: every image in it is covered.
+    default: build
+  toolchain:
+    description: "auto, esp-idf or zephyr. auto looks at the build directory."
+    default: auto
+  product-name:
+    description: >-
+      Product name in the SBOM. Default: the ESP-IDF project name, or the repository
+      name for Zephyr.
+    default: ""
+  product-version:
+    description: >-
+      Firmware version in the SBOM. Default: the release tag (without a leading v), or
+      PROJECT_VER for ESP-IDF, or git describe.
+    default: ""
+  supplier:
+    description: "Manufacturer named in the SBOM. Default: the repository owner."
+    default: ""
+  components:
+    description: >-
+      linked: only components that contribute code to the firmware (default).
+      all: every component the build system saw.
+    default: linked
+  format:
+    description: "both, spdx or cyclonedx."
+    default: both
+  output-dir:
+    description: Directory for the SBOM files, relative to the repository root.
+    default: sbom
+  scan:
+    description: Check the SBOM for known vulnerabilities with Grype.
+    default: "true"
+  fail-on:
+    description: >-
+      Fail the job if a vulnerability at or above this severity is found: low, medium,
+      high or critical. Empty (default) never fails. The SBOM is saved either way.
+    default: ""
+  attach-to-release:
+    description: >-
+      auto: attach the SBOM files to the GitHub release for this tag, in private
+      repositories. true: also in public repositories. false: never.
+    default: auto
+  upload-artifact:
+    description: Upload the SBOM files as a workflow artifact.
+    default: "true"
+  artifact-name:
+    description: "Workflow artifact name. Default: sbom-<product>-<version>."
+    default: ""
+  github-token:
+    description: Token used to attach files to the release. Needs contents write permission.
+    default: ${{ github.token }}
+  esp-idf-image:
+    description: >-
+      ESP-IDF Docker image the build ran in, such as espressif/idf:v5.4.1. Only needed if
+      the action cannot tell on its own.
+    default: ""
+  esp-idf-sbom-version:
+    description: Version of Espressif's esp-idf-sbom tool to use.
+    default: "1.5.0"
+  grype-version:
+    description: Version of Grype to use for the vulnerability check.
+    default: "0.124.0"
+
+outputs:
+  spdx-file:
+    description: Path of the SPDX JSON file.
+    value: ${{ steps.run.outputs.spdx-file }}
+  cyclonedx-file:
+    description: Path of the CycloneDX JSON file.
+    value: ${{ steps.run.outputs.cyclonedx-file }}
+  vulnerability-report:
+    description: Path of the Grype JSON report.
+    value: ${{ steps.run.outputs.vulnerability-report }}
+  output-dir:
+    description: Directory that holds all files.
+    value: ${{ steps.run.outputs.output-dir }}
+  toolchain:
+    description: esp-idf or zephyr.
+    value: ${{ steps.run.outputs.toolchain }}
+  product-version:
+    description: Firmware version recorded in the SBOM.
+    value: ${{ steps.run.outputs.product-version }}
+  component-count:
+    description: Number of components in the SBOM.
+    value: ${{ steps.run.outputs.component-count }}
+  vulnerability-count:
+    description: Vulnerabilities matched (not counting ones the supplier marked not affected). Empty if not checked.
+    value: ${{ steps.run.outputs.vulnerability-count }}
+  critical-count:
+    description: Critical vulnerabilities matched. Empty if not checked.
+    value: ${{ steps.run.outputs.critical-count }}
+  high-count:
+    description: High vulnerabilities matched. Empty if not checked.
+    value: ${{ steps.run.outputs.high-count }}
+  release-assets:
+    description: Comma-separated names of the files attached to the release.
+    value: ${{ steps.release.outputs.release-assets }}
+
+runs:
+  using: composite
+  steps:
+    - id: run
+      shell: bash
+      env:
+        INPUT_BUILD_DIR: ${{ inputs.build-dir }}
+        INPUT_TOOLCHAIN: ${{ inputs.toolchain }}
+        INPUT_PRODUCT_NAME: ${{ inputs.product-name }}
+        INPUT_PRODUCT_VERSION: ${{ inputs.product-version }}
+        INPUT_SUPPLIER: ${{ inputs.supplier }}
+        INPUT_COMPONENTS: ${{ inputs.components }}
+        INPUT_FORMAT: ${{ inputs.format }}
+        INPUT_OUTPUT_DIR: ${{ inputs.output-dir }}
+        INPUT_SCAN: ${{ inputs.scan }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_ARTIFACT_NAME: ${{ inputs.artifact-name }}
+        INPUT_ESP_IDF_IMAGE: ${{ inputs.esp-idf-image }}
+        INPUT_ESP_IDF_SBOM_VERSION: ${{ inputs.esp-idf-sbom-version }}
+        INPUT_GRYPE_VERSION: ${{ inputs.grype-version }}
+      run: python3 "$GITHUB_ACTION_PATH/entrypoint.py" run
+
+    - if: inputs.upload-artifact == 'true'
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: ${{ steps.run.outputs.artifact-name }}
+        path: ${{ steps.run.outputs.output-dir }}
+        if-no-files-found: error
+
+    - id: release
+      if: inputs.attach-to-release != 'false'
+      shell: bash
+      env:
+        INPUT_ATTACH_TO_RELEASE: ${{ inputs.attach-to-release }}
+        INPUT_GITHUB_TOKEN: ${{ inputs.github-token }}
+        CRADLEMARK_STATE: ${{ steps.run.outputs.state }}
+      run: python3 "$GITHUB_ACTION_PATH/entrypoint.py" release
+
+    - if: inputs.fail-on != ''
+      shell: bash
+      env:
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        CRADLEMARK_STATE: ${{ steps.run.outputs.state }}
+      run: python3 "$GITHUB_ACTION_PATH/entrypoint.py" gate

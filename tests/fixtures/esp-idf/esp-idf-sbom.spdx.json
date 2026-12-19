@@ -1,0 +1,423 @@
+{
+  "spdxVersion": "SPDX-2.2",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "hello_world",
+  "documentNamespace": "https://spdx.org/spdxdocs/hello-world-36411c22-d620-4cc4-8dcd-afc57b507661",
+  "creationInfo": {
+    "creators": [
+      "Tool: esp-idf-sbom-1.5.0"
+    ],
+    "created": "2026-12-19T10:17:40Z",
+    "comment": "ESP-IDF SBOM document in SPDX format"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-PROJECT-hello-world",
+      "name": "project-hello_world",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "2006-2016 Matthew Conte",
+      "versionInfo": "1"
+    },
+    {
+      "SPDXID": "SPDXRef-FRAMEWORK-esp-idf",
+      "name": "esp-idf",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "summary": "Espressif IoT Development Framework -- the official development framework for Espressif Systems' chips.",
+      "versionInfo": "6.3.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:espressif:esp-idf:6.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:h:espressif:esp32:-:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:o:espressif:esp32_firmware:6.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:o:espressif:esp32_firmware:-:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617"
+        }
+      ],
+      "comment": "# The cve-exclude-list list contains CVEs, which were already evaluated and the package is not vulnerable.\ncve-exclude-list:\n-   cve: CVE-2026-81507\n    justification: vulnerable_code_not_present\n    reason: Out-of-bounds read in the BlueDroid L2CAP configuration option parsing\n        (components/bt/host/bluedroid/stack/l2cap/l2c_main.c and l2c_utils.c). Fixed\n        in 5.2.8, 5.3.6, 5.5.5, 6.0.3 and 6.1-rc1. release/v5.4 has the fix (5731c63ece12),\n        so the next 5.4 release, 5.4.5, has it too. The v6.1-beta1 pre-release also\n        reports 6.1.0, but does not have the fix. https://github.com/espressif/esp-idf/security/advisories/GHSA-v335-fxwc-rc44\n-   cve: CVE-2026-113780\n    justification: vulnerable_code_not_present\n    reason: 'Machine-mode out-of-bounds write in the esp_tee RISC-V trap entry (esp_tee_vectors_plic.S\n        and esp_tee_vectors_clic.S), which saved a caller-controlled register frame\n        through the REE-supplied stack pointer before validating it or switching to\n        the TEE stack. Affects ESP32-C5, C6, C61 and H2 only. Fixed by validating\n        the stack pointer at the privilege switch boundary: 5.5.6 (dabd37fae8d), 6.0.4\n        (b85a7b0e144, upcoming), 6.1.1 (773761abb89) and master (acb7d996b07). The\n        esp_tee component was introduced in the 5.5 line and is absent from every\n        release before 5.5, so NVD''s open-ended \"< 5.5.6\" range wrongly flags the\n        5.0 through 5.4 lines, where the vulnerable code is not present. The 5.5.0\n        through 5.5.5 releases are genuinely affected and stay reported, as do the\n        GA 6.0.0 through 6.0.3 and 6.1.0 releases. The fixed-onward ranges (5.5.6\n        to 6.0, 6.0.4 to 6.1 and 6.1.1 upward) exclude the patched releases so the\n        branches that carry the fix are not flagged. On master the fix landed on 2026-07-23,\n        so only master builds from before that date report 6.2.0 and fall under the\n        6.1.1 upward range, and no tagged release is affected because release/v6.2\n        has the fix.'\n-   cve: CVE-2026-113781\n    justification: vulnerable_code_not_present\n    reason: Stack-based buffer overflow in the Bluedroid BLE Mesh GATT server read\n        handler bt_mesh_bta_gatts_cb, which stored a signed attribute-read callback\n        length in an unsigned 16-bit variable, so a negative ATT error code became\n        a very large copy length into a small stack buffer (components/bt/esp_ble_mesh/core/bluedroid_host/adapter.c).\n        Affects CONFIG_BT_BLUEDROID_ENABLED=y builds with BLE Mesh GATT enabled. The\n        NimBLE host path is not affected. Fixed by commit 00adfb3cbcf (uint16_t len\n        changed to ssize_t len) in 5.2.8, 5.3.6, 5.5.6, 6.0.3, 6.1 and master. release/v5.4\n        carries the backport (2fed52c7294) but has no release yet, so the next 5.4\n        release, 5.4.5, has it too. The v6.1-beta1 pre-release reports 6.1.0 but does\n        not have the fix. The ranges start at each fixed patch version, so the genuinely\n        affected earlier patches on every line stay reported.\n-   cve: CVE-2025-27840\n    justification: requires_environment\n    reason: A security issue was reported concerning undocumented HCI commands in\n        ESP32 Bluetooth controller. Espressif had earlier clarified that these vendor\n        HCI commands are primarily used for debugging purposes and pose no real, known\n        security threat. Technical details were shared in this https://developer.espressif.com/blog/2025/03/esp32-bluetooth-clearing-the-air/\n"
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-esp-common",
+      "name": "component-esp_common",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_common"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_common"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-esp-hw-support",
+      "name": "component-esp_hw_support",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_hw_support"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_hw_support"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-esp-rom",
+      "name": "component-esp_rom",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_rom"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_rom"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-esp-system",
+      "name": "component-esp_system",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_system"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_system"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-esp-timer",
+      "name": "component-esp_timer",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_timer"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/esp_timer"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-freertos",
+      "name": "component-freertos",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-SUBPACKAGE-freertos-FreeRTOS-Kernel",
+      "name": "freertos",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "summary": "An open-source, real-time operating system (RTOS) with additional features and patches from Espressif.",
+      "versionInfo": "10.5.1",
+      "originator": "Organization: Amazon Web Services",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos/FreeRTOS-Kernel"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:o:amazon:freertos:10.5.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/freertos/FreeRTOS-Kernel"
+        }
+      ],
+      "comment": "# The cve-exclude-list list contains CVEs, which were already evaluated and the package is not vulnerable.\ncve-exclude-list:\n-   cve: CVE-2026-77234\n    justification: vulnerable_code_not_present\n    reason: A timer command submitted by an unprivileged task is executed by the timer\n        service task as a caller-supplied function call. Affects only MPU-enabled\n        ports (GHSA-w3vr-pr75-5hc6). ESP-IDF ships the xtensa, riscv and linux ports\n        only, none of which set portUSING_MPU_WRAPPERS, so the MPU wrappers and the\n        privilege boundary they enforce are not built. Same reasoning as CVE-2024-28115,\n        already excluded in the FreeRTOS-Kernel manifest.\n-   cve: CVE-2026-77237\n    justification: vulnerable_code_not_present\n    reason: Missing queue-set type validation in xQueueAddToSet() leading to an out-of-bounds\n        read in privileged kernel context. Affects only MPU-enabled ports with configUSE_QUEUE_SETS=1\n        (GHSA-9wvc-hqvx-5wf5). ESP-IDF ships the xtensa, riscv and linux ports only,\n        none of which set portUSING_MPU_WRAPPERS, so there is no privileged/unprivileged\n        split for the over-read to cross.\n-   cve: CVE-2026-77235\n    justification: vulnerable_code_not_present\n    reason: Missing privilege verification in the secure context cleanup SVC handler,\n        letting a Non-Secure task free another task's secure context (GHSA-55pf-q87x-c58c).\n        Affects ARMv8-M ports with TrustZone and MPU only. ESP-IDF ships the xtensa,\n        riscv and linux ports only and carries no secure_context sources, so the affected\n        code is not present.\n-   cve: CVE-2026-77236\n    justification: vulnerable_code_not_present\n    reason: Missing minimum size validation in secure context allocation, writing\n        the stack-overflow sentinel outside the allocated Secure-world buffer (GHSA-vq2f-9qj3-jj2m).\n        Affects ARMv8-M ports with TrustZone only. ESP-IDF ships the xtensa, riscv\n        and linux ports only and carries no secure_context sources, so the affected\n        code is not present.\n-   cve: CVE-2024-28115\n    reason: Affects only ARMv7-M MPU ports, and ARMv8-M ports with Memory Protected\n        Unit (MPU) support enabled\n"
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-heap",
+      "name": "component-heap",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/heap"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/heap"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-SUBMODULE-heap-tlsf",
+      "name": "tlsf",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "2006-2016 Matthew Conte",
+      "summary": "Two-Level Segregated Fit memory allocator with additional features and patches from Espressif.",
+      "versionInfo": "3.1",
+      "originator": "Person: Matthew Conte",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/tlsf.git@8b708646d92c05ab866d2b515ee087d87290bdbc"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/tlsf@8b708646d92c05ab866d2b515ee087d87290bdbc"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-log",
+      "name": "component-log",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/log"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/log"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-main",
+      "name": "component-main",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1"
+    },
+    {
+      "SPDXID": "SPDXRef-COMPONENT-spi-flash",
+      "name": "component-spi_flash",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Espressif Systems (Shanghai) CO LTD",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "bd705822",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "repository",
+          "referenceLocator": "https://github.com/espressif/esp-idf.git@bd705822bf0032c862422c999a8ef7d89bdff617#components/spi_flash"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/espressif/esp-idf@bd705822bf0032c862422c999a8ef7d89bdff617#components/spi_flash"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-PROJECT-hello-world"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-FRAMEWORK-esp-idf"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-esp-common"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-esp-rom"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-esp-system"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-freertos"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-heap"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-log"
+    },
+    {
+      "spdxElementId": "SPDXRef-PROJECT-hello-world",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-main"
+    },
+    {
+      "spdxElementId": "SPDXRef-COMPONENT-esp-system",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-esp-timer"
+    },
+    {
+      "spdxElementId": "SPDXRef-COMPONENT-esp-system",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-spi-flash"
+    },
+    {
+      "spdxElementId": "SPDXRef-COMPONENT-freertos",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-SUBPACKAGE-freertos-FreeRTOS-Kernel"
+    },
+    {
+      "spdxElementId": "SPDXRef-COMPONENT-heap",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-SUBMODULE-heap-tlsf"
+    },
+    {
+      "spdxElementId": "SPDXRef-COMPONENT-log",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-esp-hw-support"
+    },
+    {
+      "spdxElementId": "SPDXRef-COMPONENT-main",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-COMPONENT-spi-flash"
+    }
+  ]
+}
