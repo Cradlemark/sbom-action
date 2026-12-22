@@ -85,6 +85,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Git environment (diagnostics)
+        run: |
+          which -a git; git --version
+          env | grep -iE '^(git_|curl|https?_proxy|no_proxy|ssl_|requests_ca|path=)' || true
+          git config --list --show-origin || true
+          for g in git /usr/bin/git; do
+            echo "== $g ls-remote"
+            GIT_TRACE_CURL=1 GIT_TRACE_CURL_NO_DATA=1 "$g" ls-remote https://github.com/nrfconnect/sdk-nrf HEAD 2>&1 \
+              | grep -E "Send header: (GET|User-Agent|Authorization)|Recv header: (HTTP|x-github|content-type)|^[0-9a-f]{40}|fatal" | head -20 || true
+          done
       - name: Set up the nRF Connect SDK (without Matter, which the test doesn't use)
         run: |
           west init -m https://github.com/nrfconnect/sdk-nrf --mr v3.4.3 "$RUNNER_TEMP/ncs"
