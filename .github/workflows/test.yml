@@ -73,6 +73,39 @@ jobs:
           --component zephyr --component test-sensor
           --images ${{ matrix.sysbuild && '2' || '1' }}
 
+  ncs:
+    name: nRF Connect SDK v3.4.3, nrf52840dk with MCUboot
+    runs-on: ubuntu-24.04
+    # Nordic's toolchain image; its BASH_ENV sets up the toolchain for every bash step.
+    container: ghcr.io/nrfconnect/sdk-nrf-toolchain:v3.4.3
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up the nRF Connect SDK (without Matter, which the test doesn't use)
+        run: |
+          west init -m https://github.com/nrfconnect/sdk-nrf --mr v3.4.3 "$RUNNER_TEMP/ncs"
+          cd "$RUNNER_TEMP/ncs"
+          west config manifest.project-filter -- '-matter'
+          west update --narrow -o=--depth=1
+      - name: Build without preparing for west spdx
+        run: |
+          cd "$RUNNER_TEMP/ncs"
+          west build -b nrf52840dk/nrf52840 --sysbuild "$GITHUB_WORKSPACE/tests/apps/ncs" -d "$GITHUB_WORKSPACE/build"
+      - id: sbom
+        uses: ./
+        with:
+          product-name: test-sensor
+          product-version: 0.1.0
+          artifact-name: sbom-ncs
+      - run: >-
+          python3 tests/e2e_check.py --dir sbom --version 0.1.0
+          --component zephyr --component nrf --component test-sensor
+          --expect zephyr=4.4.2 --expect nrf=3.4.3 --images 2
+
   esp-idf-docker:
     name: ESP-IDF built with esp-idf-ci-action
     runs-on: ubuntu-24.04

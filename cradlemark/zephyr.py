@@ -268,21 +268,28 @@ def run_west_spdx(image: ZephyrImage, cache: Dict[str, str], out_dir: str) -> Li
 # Versions and identifiers
 # --------------------------------------------------------------------------
 
+def read_version_file(directory: str) -> str:
+    """The version in a Zephyr-style VERSION file (Zephyr, nRF Connect SDK), or ""."""
+    version_file = os.path.join(directory, "VERSION") if directory else ""
+    if not (version_file and os.path.isfile(version_file)):
+        return ""
+    fields: Dict[str, str] = {}
+    for line in util.read_text(version_file).splitlines():
+        key, sep, value = line.partition("=")
+        if sep:
+            fields[key.strip()] = value.strip()
+    try:
+        version = f"{int(fields['VERSION_MAJOR'])}.{int(fields['VERSION_MINOR'])}.{int(fields['PATCHLEVEL'])}"
+    except (KeyError, ValueError):
+        return ""
+    extra = fields.get("EXTRAVERSION", "")
+    return f"{version}-{extra}" if extra else version
+
+
 def read_zephyr_version(zephyr_base: str, build_dir: str = "") -> str:
-    version_file = os.path.join(zephyr_base, "VERSION") if zephyr_base else ""
-    if version_file and os.path.isfile(version_file):
-        fields: Dict[str, str] = {}
-        for line in util.read_text(version_file).splitlines():
-            key, sep, value = line.partition("=")
-            if sep:
-                fields[key.strip()] = value.strip()
-        try:
-            version = f"{int(fields['VERSION_MAJOR'])}.{int(fields['VERSION_MINOR'])}.{int(fields['PATCHLEVEL'])}"
-        except (KeyError, ValueError):
-            version = ""
-        if version:
-            extra = fields.get("EXTRAVERSION", "")
-            return f"{version}-{extra}" if extra else version
+    version = read_version_file(zephyr_base)
+    if version or not build_dir:
+        return version
     for header in (
         os.path.join(build_dir, "zephyr", "include", "generated", "zephyr", "version.h"),
         os.path.join(build_dir, "zephyr", "include", "generated", "version.h"),
@@ -301,12 +308,38 @@ def zephyr_cpe(version: str) -> str:
     return f"{ZEPHYR_CPE_PREFIX}:{release}:{update or '-'}:*:*:*:*:*:*"
 
 
-_SHA_RE = re.compile(r"^[0-9a-f]{7,40}$")
+# Zephyr's module script appends "-dirty" (uncommitted changes) and "-off" (the
+# checkout differs from the manifest, or the git remote is ambiguous) to the commit.
+_SHA_RE = re.compile(r"^[0-9a-f]{7,40}(?:-dirty)?(?:-off)?$")
 _REPO_RE = re.compile(r"^(?:git\+)?https?://(?P<host>[^/]+)/(?P<owner>[^/]+)/(?P<repo>[^/@#]+?)(?:\.git)?(?:@(?P<rev>[^#]+))?$")
 
 
 def looks_like_commit(version: str) -> bool:
     return bool(_SHA_RE.match(version or ""))
+
+
+def drop_off_marker(version: str) -> str:
+    """Remove west's "-off" workspace marker from a commit version: it isn't part of the version."""
+    if looks_like_commit(version) and version.endswith("-off"):
+        return version[: -len("-off")]
+    return version
+
+
+def module_dirs(build_dir: str) -> Dict[str, str]:
+    """Module name -> source directory, from the image's zephyr_modules.txt."""
+    path = os.path.join(build_dir, "zephyr_modules.txt")
+    dirs: Dict[str, str] = {}
+    if os.path.isfile(path):
+        for line in util.read_text(path).splitlines():
+            fields = re.findall(r'"([^"]*)"', line)
+            if len(fields) >= 2:
+                dirs[fields[0]] = fields[1]
+    return dirs
+
+
+# Modules that carry a release version in a Zephyr-style VERSION file, used when
+# west spdx only gives a commit. "nrf" is the nRF Connect SDK itself.
+VERSIONED_MODULES = ("nrf",)
 
 
 def repo_from_location(location: str) -> Optional[dict]:
@@ -359,6 +392,7 @@ def components_from_documents(
     product: Product,
     zephyr_version: str,
     include_unused: bool,
+    module_versions: Optional[Dict[str, str]] = None,
 ) -> Tuple[List[Component], List[str]]:
     """Turn the documents of one image into components; return (components, excluded names)."""
     groups: Dict[str, Dict[str, SpdxPackage]] = {}
@@ -383,7 +417,7 @@ def components_from_documents(
             purls += package.purls
             cpes += package.cpes
         location = _first(*(p.download_location for p in packages))
-        version = _first(*(p.version for p in packages))
+        version = drop_off_marker(_first(*(p.version for p in packages)))
         supplier = _first(*(p.supplier for p in packages))
         license_ = _first(sources.license_concluded if sources else "", other.license_concluded if other else "")
 
@@ -425,6 +459,11 @@ def components_from_documents(
             if not component.cpes and component.version and not looks_like_commit(component.version):
                 component.cpes.append(zephyr_cpe(component.version))
                 component.enriched.append("CPE")
+        elif module_versions and module_versions.get(base) and (
+            not component.version or looks_like_commit(component.version)
+        ):
+            component.version = module_versions[base]
+            component.enriched.append("version")
         if not component.supplier and location:
             component.supplier = supplier_from_location(location)
             if component.supplier:
@@ -481,7 +520,11 @@ def generate(build_dir: str, product: Product, raw_dir: str, include_unused: boo
             version = read_zephyr_version(cache.get("ZEPHYR_BASE", ""), image.build_dir)
             if image.default and version:
                 product.toolchain_version = version
-            components, excluded = components_from_documents(docs, image, product, version, include_unused)
+            dirs = module_dirs(image.build_dir)
+            module_versions = {name: read_version_file(dirs[name]) for name in VERSIONED_MODULES if name in dirs}
+            components, excluded = components_from_documents(
+                docs, image, product, version, include_unused, module_versions
+            )
             entry = Image(name=image.name, default=image.default, files=image_outputs(image.build_dir),
                           board=cache.get("BOARD", ""))
             for component in components:

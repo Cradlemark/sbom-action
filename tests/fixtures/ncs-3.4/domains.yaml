@@ -1,0 +1,10 @@
+default: ncs-app
+build_dir: /home/runner/work/app/build
+domains:
+  - name: ncs-app
+    build_dir: /home/runner/work/app/build/ncs-app
+  - name: mcuboot
+    build_dir: /home/runner/work/app/build/mcuboot
+flash_order:
+  - mcuboot
+  - ncs-app

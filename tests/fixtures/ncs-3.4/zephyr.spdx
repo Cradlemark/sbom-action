@@ -1,0 +1,1997 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: zephyr-sources
+DocumentNamespace: http://spdx.org/spdxdocs/zephyr-5ef02c19-3246-4575-b3b7-fc710cb15236/zephyr
+Creator: Tool: Zephyr SPDX builder
+Created: 2026-12-22T21:26:55Z
+
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-zephyr-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-nrf-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-mcuboot-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-qcbor-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-t-cose-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-mbedtls-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-oberon-psa-crypto-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-trusted-firmware-m-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-psa-arch-tests-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-cjson-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-azure-sdk-for-c-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-cirrus-logic-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-openthread-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-nrf-wifi-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-hal-nordic-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-memfault-firmware-sdk-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-coremark-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-hostap-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-canopennode-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-chre-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-cmsis-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-cmsis-dsp-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-cmsis-nn-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-cmsis-6-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-dhara-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-fatfs-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-hal-st-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-hal-tdk-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-hal-wurthelektronik-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-liblc3-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-libmetal-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-libsbc-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-littlefs-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-loramac-node-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-lvgl-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-mipi-sys-t-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-nanopb-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-open-amp-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-percepio-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-picolibc-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-segger-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-tf-m-tests-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-tf-psa-crypto-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-uoscore-uedhoc-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-zcbor-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-nrfxlib-sources
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-nrf-hw-models-sources
+
+##### Package: zephyr-sources
+
+PackageName: zephyr-sources
+SPDXID: SPDXRef-zephyr-sources
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-zephyr@d3802faa1ae4b60a4434cd87329bd100164d8a91
+PackageVersion: d3802faa1ae4b60a4434cd87329bd100164d8a91
+PackageLicenseInfoFromFiles: Apache-2.0
+PackageLicenseInfoFromFiles: BSD-3-Clause
+FilesAnalyzed: true
+PackageVerificationCode: 8b7e4de9532dcc92a7e40d18480aed5cffe4524c
+
+FileName: ./zephyr/arch/arm/core/cortex_m/__aeabi_read_tp.S
+SPDXID: SPDXRef-File---aeabi-read-tp.S
+FileChecksum: SHA1: 30a27a1250f071006e4a9252eca37de2d47d6854
+FileChecksum: SHA256: acb12fa8e365173c12d6a227bde7604d042ba1ab6423f59888d45ea7384619d4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Intel Corporation
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/cpu_idle.c
+SPDXID: SPDXRef-File-cpu-idle.c
+FileChecksum: SHA1: b8ca96e10ea16898043863354064b864297d915a
+FileChecksum: SHA256: 1c578ba319af2a7d14221297644f31eb079bdd7e11541ac73470c4ddd3966c15
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright (c) 2023 Arm Limited
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/exc_exit.c
+SPDXID: SPDXRef-File-exc-exit.c
+FileChecksum: SHA1: 6aad2636e9f8606877f59f8fed4a73be3d8b8a59
+FileChecksum: SHA256: 48cf48662b76320596ecbc79bd790c30f40adbd445d7c0c345723cfafea75736
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright (c) 2023 Arm Limited
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/fault.c
+SPDXID: SPDXRef-File-fault.c
+FileChecksum: SHA1: 963dec01b5d34de0469cfeea6b8a13a558e7d37f
+FileChecksum: SHA256: 6392954eec9152a3b8e39b8b62a98806f9fbf46ec5425a3e8137fb6ae8f7a2db
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright 2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * Copyright (c) 2020 Nordic Semiconductor ASA.
+ * Copyright (c) 2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/fault_s.S
+SPDXID: SPDXRef-File-fault-s.S
+FileChecksum: SHA1: 10542014dd4112a7d910b4d311213118b473cbdb
+FileChecksum: SHA256: 9d6b3f6455faa52b8320200d00cc9418aec8cecffcee08a37f3a3d750b764f24
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright (c) 2017-2019 Nordic Semiconductor ASA.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/fpu.c
+SPDXID: SPDXRef-File-fpu.c
+FileChecksum: SHA1: fc7b355cc92922919c3202ca1e53e4dbd37867cd
+FileChecksum: SHA256: f99d1b636cf51c65208d4c5bc237d6169322740368c82c41a59a99d42d29a93b
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019,2020 Linaro Limited
+ * Copyright (c) 2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/irq_init.c
+SPDXID: SPDXRef-File-irq-init.c
+FileChecksum: SHA1: ec277f6e7f8ee433bc5f312334f9c70c7706f7e4
+FileChecksum: SHA256: feb7840f9e141f967a40c7772819442101ff58b96e286a293893b4989bf2329f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/irq_manage.c
+SPDXID: SPDXRef-File-irq-manage.c
+FileChecksum: SHA1: 7016f2afc86d2db1e9827929831449681c576bfb
+FileChecksum: SHA256: 608b69006b96850fe9ee83207c951a3bd8cd8526e06f7667d82fea37039331ea
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/isr_wrapper.c
+SPDXID: SPDXRef-File-isr-wrapper.c
+FileChecksum: SHA1: 787c5c8c7c86cd74b37ffbe00567745d664b16b2
+FileChecksum: SHA256: 19b29b88232fd0a3b1369631035e56e6110e38bd70fa882c81910746ffe663fe
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright (c) 2020 Stephanos Ioannidis <root@stephanos.io>
+ * Copyright (c) 2023 Arm Limited
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/prep_c.c
+SPDXID: SPDXRef-File-prep-c.c
+FileChecksum: SHA1: 4952a2df506c55f2e6fb5f1e0594c73515a09877
+FileChecksum: SHA256: 909191f7153954540869808a30928a85e4e9cfe46eefc5a606fd6c2237c875e7
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/reset.S
+SPDXID: SPDXRef-File-reset.S
+FileChecksum: SHA1: 1f4ff92118f34e081e3cc8fb97131fa95ab35ad5
+FileChecksum: SHA256: 47938e87db6c4bb3e1d32b2361bbd34794ed44a8cfc113c687353599fc23faac
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/scb.c
+SPDXID: SPDXRef-File-scb.c
+FileChecksum: SHA1: fc1cd5769d2d8fdf71e1c63b9ec695bb2f4c9767
+FileChecksum: SHA256: 1eaba4d27835e89e62f030f91f6a3eb923c23dce8c29767edd9250d69b7aec7d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright (c) 2025 STMicroelectronics
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/svc.S
+SPDXID: SPDXRef-File-svc.S
+FileChecksum: SHA1: 96003ba69ad4e5d2ecdfe5b3ebb4a2b3bf6aba59
+FileChecksum: SHA256: db515816457d6cbc1a52aba8c24b85463870a122ba5abed75cdfa632d0246ae2
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright 2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * Copyright (c) 2020 Stephanos Ioannidis <root@stephanos.io>
+ * Copyright (c) 2017-2019 Nordic Semiconductor ASA.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/swap_helper.S
+SPDXID: SPDXRef-File-swap-helper.S
+FileChecksum: SHA1: d7048533794bfd7b5fa876449d41c1948e22cfd9
+FileChecksum: SHA256: e6a044adaa6e5a778eb3d5c8e26fa7b2ace6431ab539ff5d1d860fc62912e3f2
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * Copyright (c) 2020 Stephanos Ioannidis <root@stephanos.io>
+ * Copyright (c) 2017-2019 Nordic Semiconductor ASA.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/thread.c
+SPDXID: SPDXRef-File-thread.c
+FileChecksum: SHA1: a0847f02c819828156e4fa2e2d500a99f6d47b67
+FileChecksum: SHA256: 0c72945ea3f09ff5a294b3c5494c916ec18942c3869f80f636e59ab5a9001789
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+ * Copyright (c) 2023, 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * Copyright (c) 2021 Lexmark International, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/thread_abort.c
+SPDXID: SPDXRef-File-thread-abort.c
+FileChecksum: SHA1: 6a80d08cb1618a9dfb8fd5268b0cba307b38f163
+FileChecksum: SHA256: 09da0fce1729d57f3d576eea1ff1927df4d220350e4662e99e832f1d0ed95b8d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/cortex_m/vector_table.S
+SPDXID: SPDXRef-File-vector-table.S
+FileChecksum: SHA1: 40df4a4922539e29db8e6ce969e8597b1c2c10be
+FileChecksum: SHA256: b32bbc29ec965efa978920b293fa264ae7a3ac78bbf73f2d10568db60f3c060f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2015 Wind River Systems, Inc.
+ * Copyright (c) 2020 Nordic Semiconductor ASA.
+</text>
+
+FileName: ./zephyr/arch/arm/core/fatal.c
+SPDXID: SPDXRef-File-fatal.c
+FileChecksum: SHA1: a130eb7f92d4229ea9844b9addeb7d79a163261e
+FileChecksum: SHA256: 4033ab9c0b26b64bb0ff2cc0a732ee9a3f476892164f6875bf5670b806a847dd
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/mpu/arm_core_mpu.c
+SPDXID: SPDXRef-File-arm-core-mpu.c
+FileChecksum: SHA1: 232db6e34316636858cc5d3e91d8efd2128e01fd
+FileChecksum: SHA256: 7b4e5c8f88fd2d30e08c09e3296c460f67089086ce89c8812ed7774558ce3b7d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * Copyright (c) 2017 Linaro Limited.
+</text>
+
+FileName: ./zephyr/arch/arm/core/mpu/arm_mpu.c
+SPDXID: SPDXRef-File-arm-mpu.c
+FileChecksum: SHA1: b54fdc112093079b62d1c254b07502cecaae004e
+FileChecksum: SHA256: 543ed1a6e03b4c4a49bcadd9a242e148bd30add8a6d27a894ab4c8c864211da8
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * Copyright (c) 2017 Linaro Limited.
+</text>
+
+FileName: ./zephyr/arch/arm/core/mpu/arm_mpu_regions.c
+SPDXID: SPDXRef-File-arm-mpu-regions.c
+FileChecksum: SHA1: cd19220c0af027f3b986d13cc88404c11d3f6437
+FileChecksum: SHA256: 668306eb365c20d2ca130c4137ffac74bed3f65dd6670906123c925929704678
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2017 Linaro Limited.
+</text>
+
+FileName: ./zephyr/arch/arm/core/nmi.c
+SPDXID: SPDXRef-File-nmi.c
+FileChecksum: SHA1: 9a7a6069ad8b670b5ffaf2b8ad78fcff3c0cb154
+FileChecksum: SHA256: 1040c563d990239fabbff96e9052c665c5ec109759e3e78690620ce030211440
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/nmi_on_reset.S
+SPDXID: SPDXRef-File-nmi-on-reset.S
+FileChecksum: SHA1: 6dd289a9b98faf2d49ba22feac3245543ad2dc69
+FileChecksum: SHA256: 8634e18bb3d11a8ad8721fe891191a7e9abaef738ba5a1126fca462affd7cc7c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2013-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/arch/arm/core/offsets/offsets.c
+SPDXID: SPDXRef-File-offsets.c
+FileChecksum: SHA1: 177f696ca0e4a0ea3493d513a04f4980ebfc00fe
+FileChecksum: SHA256: 187ae52b0c651f4030463161d50b55af702112c9199c4f1c901384dfe5f115d9
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Carlo Caione <ccaione@baylibre.com>
+</text>
+
+FileName: ./zephyr/arch/arm/core/tls.c
+SPDXID: SPDXRef-File-tls.c
+FileChecksum: SHA1: ee8bf1b36f0cabdc96499f9bbd5a8ada1efe067f
+FileChecksum: SHA256: d893b89922a45e3c8f79c817c25faddf4a9fe87f1c9af086bb3c26ac1029137a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Intel Corporation
+</text>
+
+FileName: ./zephyr/arch/common/init.c
+SPDXID: SPDXRef-File-init.c
+FileChecksum: SHA1: dfe55eea35d1e94bde9861ea11550e872b1edc0d
+FileChecksum: SHA256: 6fb2603e7dda134debf05d0d46fc160c77ebd9a5000b2af6ef9c7a223840f4ae
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright The Zephyr Project Contributors
+</text>
+
+FileName: ./zephyr/arch/common/isr_tables.c
+SPDXID: SPDXRef-File-isr-tables.c
+FileChecksum: SHA1: b09deeb52fbe540c645ddba07859003e054e22e2
+FileChecksum: SHA256: cc4dc3f4a7884ca4b9941913a7bec34126f8e3756aa478966458f8992617c883
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2017 Intel Corporation.
+</text>
+
+FileName: ./zephyr/arch/common/sw_isr_common.c
+SPDXID: SPDXRef-File-sw-isr-common.c
+FileChecksum: SHA1: 9239293083d32f4c5ded3a453d0512872c355f6a
+FileChecksum: SHA256: e19826a72f066b8f6a5523fd74630b73df7108544b88cdd60fe6d1758b5fa2e1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation.
+</text>
+
+FileName: ./zephyr/arch/common/xip.c
+SPDXID: SPDXRef-File-xip.c
+FileChecksum: SHA1: 06f1e7a0584bf0965c0f8854ed32221941495f65
+FileChecksum: SHA256: 687868ecec68464bff7ef44044cbfb94dfeff31b92ee852e6d62c8b1d159b1b0
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Intel Corporation
+ * Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/drivers/clock_control/clock_control_nrf.c
+SPDXID: SPDXRef-File-clock-control-nrf.c
+FileChecksum: SHA1: 157cf242b1629d5d00272f6283ca9f0f9d8a5875
+FileChecksum: SHA256: cdcc4921ed7f142d2f8a6addd90667df11dbf1204dedef23963038aff2f71ec4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016-2020 Nordic Semiconductor ASA
+ * Copyright (c) 2016 Vinayak Kariappa Chettimada
+</text>
+
+FileName: ./zephyr/drivers/console/uart_console.c
+SPDXID: SPDXRef-File-uart-console.c
+FileChecksum: SHA1: d5b99093c6257af0f142d8689773f246df51a27c
+FileChecksum: SHA256: 31699b75ab3f7873e929b75c49bbbb1381e150a966232dcb701d300cdfbdab8e
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2011-2012, 2014-2015 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/drivers/gpio/gpio_nrfx.c
+SPDXID: SPDXRef-File-gpio-nrfx.c
+FileChecksum: SHA1: 9b1bfd175549d5657876f08d65544cb331b21ae5
+FileChecksum: SHA256: 4ce14e067c58f6b384975dda7f18806d10d0c08a9085e9b01d2ff2ae2fc7d7e7
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021, Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/pinctrl/common.c
+SPDXID: SPDXRef-File-common.c
+FileChecksum: SHA1: bc62c004ab58655c910483a84b3f8c1b0650334a
+FileChecksum: SHA256: 8a3ba727dcac3f5ca7b6a103473f29b3b46479bf6f4f78fea95560487c194326
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/pinctrl/pinctrl_nrf.c
+SPDXID: SPDXRef-File-pinctrl-nrf.c
+FileChecksum: SHA1: de379ee3f2a609b9dd5e65c0b247d8295986b857
+FileChecksum: SHA256: 2802d6c916e3864b7148ffcfa05d6f6cc8dd7ed1eac44c8a178bf2c33259fc7c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/serial/uart_nrfx_uarte.c
+SPDXID: SPDXRef-File-uart-nrfx-uarte.c
+FileChecksum: SHA1: 3b2d1e8084cf23eafc6ef100f753ce3482c75ab6
+FileChecksum: SHA256: d68f45fbef9da8077efe6c9f94c609393fc3485bd1d486e4f710288f6d808bd3
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018-2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/timer/nrf_rtc_timer.c
+SPDXID: SPDXRef-File-nrf-rtc-timer.c
+FileChecksum: SHA1: f3fa3cc4e08999825927f048ae6c8acafa4828cb
+FileChecksum: SHA256: c4a98137fb8d7e1592a10a7aa616526d99db59a7f36f9761eda148df5115f2f7
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+ * Copyright (c) 2016-2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/drivers/timer/sys_clock_init.c
+SPDXID: SPDXRef-File-sys-clock-init.c
+FileChecksum: SHA1: 8555c132c4b3041445b86be053184cbb5cade22a
+FileChecksum: SHA256: 426a9d15a2a26d8f250dbd44057f5a56a73efddf9184d2664faec796d578354c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2015 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/banner.c
+SPDXID: SPDXRef-File-banner.c
+FileChecksum: SHA1: a112e978eb3b897b7b730311c54b0eb009e331ff
+FileChecksum: SHA256: 2319b404a9dce5e3d26d692aab552f24a84429e3d2e6ae45365e5d391c9ab19a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/busy_wait.c
+SPDXID: SPDXRef-File-busy-wait.c
+FileChecksum: SHA1: 65753d08e09d1c75ac30e05a4f3517d4cbc74380
+FileChecksum: SHA256: a9108a9265f7a6e6af6f81feddcca66c59df327d8f31b54e5d960a81cfc347a5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/condvar.c
+SPDXID: SPDXRef-File-condvar.c
+FileChecksum: SHA1: f0a6303607b8934a9a0f38ebdefc3bd86d614a4b
+FileChecksum: SHA256: b4fe48078c12686ec7b6897fd40463ba5439b3935b299c45892b9e47f8f65681
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Intel Corporation.
+</text>
+
+FileName: ./zephyr/kernel/device.c
+SPDXID: SPDXRef-File-device.c
+FileChecksum: SHA1: ea4cdfe3ebcbecb3dd4ac68059354bd6626b94ea
+FileChecksum: SHA256: 4518fb6892e8a089b2a2e87694f47363c5fa1d057b938b172a755b7636c2c591
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2015-2016 Intel Corporation.
+</text>
+
+FileName: ./zephyr/kernel/dynamic_disabled.c
+SPDXID: SPDXRef-File-dynamic-disabled.c
+FileChecksum: SHA1: f665bfe773ac72e972ad41fdd9e163dbbf41f28e
+FileChecksum: SHA256: 2c674863a689aa7ec318b18bf6e99551116cbc82af184c2db10eaf94f8df6f67
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2022, Meta
+</text>
+
+FileName: ./zephyr/kernel/errno.c
+SPDXID: SPDXRef-File-errno.c
+FileChecksum: SHA1: 43f96f87071d1be282defc98ce67f2ac28bbc607
+FileChecksum: SHA256: 79083970578e3c46fa4eb83c35858dccc9048db3a3df82d87e7fbbbd92bcff55
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2015 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/fatal.c
+SPDXID: SPDXRef-File-fatal.c-2
+FileChecksum: SHA1: 4980cf15bc7a13c72c1b36a37df6e267f8ae4436
+FileChecksum: SHA256: 63a403ccdf73d0961e7a8d3b586e8a06908b1352ce226073434cdef5298fc30f
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Intel Corporation.
+</text>
+
+FileName: ./zephyr/kernel/float.c
+SPDXID: SPDXRef-File-float.c
+FileChecksum: SHA1: e879f53dbe0b5bc9e1412e5d0078c85110e1e8d9
+FileChecksum: SHA256: 81d352f3d5b6231ee66301375cb8ac38b77cb4638f0592212151ede00f58b51a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2024 Intel Corporation
+ * Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/idle.c
+SPDXID: SPDXRef-File-idle.c
+FileChecksum: SHA1: db84335fb541756113c198b6a0c3ec88c6090adf
+FileChecksum: SHA256: 5825a70175c55694c36810442eea20fe4a00cb6d0a3cb3a35a98baeb948ef21a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/init.c
+SPDXID: SPDXRef-File-init.c-2
+FileChecksum: SHA1: 243767b2ff84c22d607e327144643fb151b0ea12
+FileChecksum: SHA256: 3bac71d1819fd8479848964cc7950edc59dd025135d8f445bbf2fd4fd19ca439
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/kheap.c
+SPDXID: SPDXRef-File-kheap.c
+FileChecksum: SHA1: 711760968b2e53f06d34753b06c888159f8ee0fe
+FileChecksum: SHA256: 5261708bdc7ff4b836b62ca0b2a9920f860e2455b897f271dd96a8b37af4bb1a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/mailbox.c
+SPDXID: SPDXRef-File-mailbox.c
+FileChecksum: SHA1: e9823cd4f02a1c9d6291bd92c823bd30b204238d
+FileChecksum: SHA256: 48f9f420c6c774ae8d1fe1a93820b1f575376e1c951ca2520c13fff7ce2e5114
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/main_weak.c
+SPDXID: SPDXRef-File-main-weak.c
+FileChecksum: SHA1: be7604e0fd0a8168af9a8e89b7e29a666d00e9f7
+FileChecksum: SHA256: 42fbf6062eaaf4e3787134f71327eb48ca5b263dda8e32e3e264d625595e91ae
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021 Nordic Semiconductor ASA
+ * Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/mem_slab.c
+SPDXID: SPDXRef-File-mem-slab.c
+FileChecksum: SHA1: 031c918d9fe02a90e19388f61bd2409418d47326
+FileChecksum: SHA256: 032f1afb5d6dd93d63fd48618fd10052a5e55a89278b29a0ce9fdfa765b60475
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/mempool.c
+SPDXID: SPDXRef-File-mempool.c
+FileChecksum: SHA1: 4cb5df06515028ad592bd3d4dd60141f349fa806
+FileChecksum: SHA256: 30ddaec9aa51ffddedc7a08ab3aab728d8a23de29bcd42e37bb423e246dbb98e
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2017 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/msg_q.c
+SPDXID: SPDXRef-File-msg-q.c
+FileChecksum: SHA1: 76136586f68c63c1842f2edb0f7dd51a45e4939b
+FileChecksum: SHA256: a0f362dae87d40a90256dc5657acbe75b2d5b3dc5eaceab208f50f2e9b615703
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/mutex.c
+SPDXID: SPDXRef-File-mutex.c
+FileChecksum: SHA1: 653642f1c25190d560536932992cff12a2ca6f3f
+FileChecksum: SHA256: 4c6f7562566d33566c0aef92c1b94194a15c936441a112b1e57cf0e2be977a63
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/pipe.c
+SPDXID: SPDXRef-File-pipe.c
+FileChecksum: SHA1: 81e7d8075b2551746e722b6065fa77b5f443eccb
+FileChecksum: SHA256: ae6b353461a745e42c510b1950aaa5bdf383d508610dbf2ed8a7b658de200094
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2024 Måns Ansgariusson <mansgariusson@gmail.com>
+</text>
+
+FileName: ./zephyr/kernel/queue.c
+SPDXID: SPDXRef-File-queue.c
+FileChecksum: SHA1: 14b8818d372aa18928975b0e869b4381fbdf0704
+FileChecksum: SHA256: e33814a2e2496ba7b6003372c299c113de409b6a4da95904f5535284d5639409
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2010-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/sched.c
+SPDXID: SPDXRef-File-sched.c
+FileChecksum: SHA1: 257b9d0f916c0143f7f11552c096f67ebd6c563f
+FileChecksum: SHA256: 9d6a3ad6f82a320bc6042f051a114b4cd31a6c88d4ba0c8c3c831ab2207c609a
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/sem.c
+SPDXID: SPDXRef-File-sem.c
+FileChecksum: SHA1: fc054653b740136f459feee094a4d29d15705ac6
+FileChecksum: SHA256: 1581e7d7085ed3aad9ff94e6a1995d837634a86fc8e81112232c49b016918c0e
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2010-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/stack.c
+SPDXID: SPDXRef-File-stack.c
+FileChecksum: SHA1: 7ce6ca997f5fff31e104fc320e2aea5a46985de9
+FileChecksum: SHA256: b7ef05f456f7ea69d78ba8fb0dc8d33d98ef85eb3e22f6f2826d03974278ff06
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2010-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/system_work_q.c
+SPDXID: SPDXRef-File-system-work-q.c
+FileChecksum: SHA1: 9177a7003ebdc362fd133e66c509efce3123b7c1
+FileChecksum: SHA256: 8291501c534a56fe1e1a6df3eadb53407c38396fc7f6581ad7dcee9b8e55cc63
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Wind River Systems, Inc.
+ * Copyright (c) 2016 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/thread.c
+SPDXID: SPDXRef-File-thread.c-2
+FileChecksum: SHA1: 9451c7cfaa0ef57a2866d4db879480b1923168ba
+FileChecksum: SHA256: c6f030d23eb2b74276f6cb5add9d90c03104f77011a07f337c582d729e8a03c4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2010-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/timeout.c
+SPDXID: SPDXRef-File-timeout.c
+FileChecksum: SHA1: 7f800ab8d503b37002020ea80ef607a14ce008c8
+FileChecksum: SHA256: 34e12417098c935e30d84420a8a67bad70f789a8158cc158d282cfd9903a63b3
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/timer.c
+SPDXID: SPDXRef-File-timer.c
+FileChecksum: SHA1: 96fee36765eb48618d03995a2de1b1c3d47cde24
+FileChecksum: SHA256: 9c98c095e338fbd7836d4b8a70ae6ff6612ecdf026d100a38a68bd1521c4e3b9
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 1997-2016 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/timeslicing.c
+SPDXID: SPDXRef-File-timeslicing.c
+FileChecksum: SHA1: 9bf9001ed289fc08c9769f7effc808e62a957b49
+FileChecksum: SHA256: 187a3efd48ef4d3df81aa8677631c4e8bf27a068761bbff4e004df8705be7017
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018, 2024 Intel Corporation
+</text>
+
+FileName: ./zephyr/kernel/version.c
+SPDXID: SPDXRef-File-version.c
+FileChecksum: SHA1: 480e7aba3070de62c5681192a2a31e385074d12c
+FileChecksum: SHA256: c03c0e0b32c550cd044490a6efa1ef0fc6b5b550cbdb191fc024a7a2c3cb0314
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 1997-2010, 2012-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/kernel/work.c
+SPDXID: SPDXRef-File-work.c
+FileChecksum: SHA1: b0c81457a1771778e816566cb210eded11376d82
+FileChecksum: SHA256: c985e2b28df78b397b7fe013133ca49a5957817e6f7055ef5be657b26817979c
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/heap/heap.c
+SPDXID: SPDXRef-File-heap.c
+FileChecksum: SHA1: 7c16241982180c307262bbdad96bf271de5444d5
+FileChecksum: SHA256: 55db5bce2fa1fc4f30f6489adc8981ee53cb382ea3a24f059d74afd4c57222a7
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/heap/heap_constants.c
+SPDXID: SPDXRef-File-heap-constants.c
+FileChecksum: SHA1: 81ad35b3ff8546a47e3dfc2e41dd816839cee132
+FileChecksum: SHA256: 8e5e203ee568eff470f71a1050c98b1f7bd66c5436eff0a98272a16fbf77cb93
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2026 BayLibre SAS
+</text>
+
+FileName: ./zephyr/lib/libc/common/source/stdlib/abort.c
+SPDXID: SPDXRef-File-abort.c
+FileChecksum: SHA1: f0f1e835a9bef08b3093115887951d49ae154083
+FileChecksum: SHA256: 1bdf701115a6779f79ad94284c2e4aed4d3949164d3bdff07fd30e65da5745f2
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Linaro Limited
+</text>
+
+FileName: ./zephyr/lib/libc/common/source/stdlib/malloc.c
+SPDXID: SPDXRef-File-malloc.c
+FileChecksum: SHA1: c3cc376e6e42b40ac21fb8095065d45c7b93042e
+FileChecksum: SHA256: 375826c2e698ac9285638eedaf846a827693b35e20a287c09b99a924228067ad
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/libc/common/source/time/time.c
+SPDXID: SPDXRef-File-time.c
+FileChecksum: SHA1: 4a6c1370cce7804479f69d0230f9572c1ff9e0a1
+FileChecksum: SHA256: 87b97a2f0aa0c29cd2d083241f957ef51522750f7b38386b8d551498098e6866
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Tenstorrent AI ULC
+ * Copyright (c) 2021 Golioth, Inc.
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/assert.c
+SPDXID: SPDXRef-File-assert.c
+FileChecksum: SHA1: 4fb31eb36704b072f6d1b9dfb2008a291d932d8d
+FileChecksum: SHA256: d1fd4cbd6cac5c9a8fadf6791d7ccf7d98329ef393b7561a6575a65535e2c8ed
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/cbprintf.c
+SPDXID: SPDXRef-File-cbprintf.c
+FileChecksum: SHA1: 67ee235120a4e7c675ac29c9a04e245701c86ea0
+FileChecksum: SHA256: 9ccd095d5159b94585f7b70fe9ff07218a561920587f96ef86decb8180ebd8c1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/chk_fail.c
+SPDXID: SPDXRef-File-chk-fail.c
+FileChecksum: SHA1: 41535f3b76dcf1cbaf4b3390e9480a6fec5ded94
+FileChecksum: SHA256: 705fc796458995926f9eb208f4a92a3084da8377ec8307dc5a69dd9e40303c58
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/errno_wrap.c
+SPDXID: SPDXRef-File-errno-wrap.c
+FileChecksum: SHA1: 9af2660b105b2b9ca01c64d00b78add5791e6bf1
+FileChecksum: SHA256: 3ab1673e88c424788fcd093527058d727b776a12677e9996b434083d553f5940
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/exit.c
+SPDXID: SPDXRef-File-exit.c
+FileChecksum: SHA1: 8292d0478f30bc09cdd1afb24f4b87eb62bbbfbb
+FileChecksum: SHA256: d6c02e06cace94d70c9ea241dba2e9d46dc5d446ec8f8aa745d9ce1064c6d074
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/locks.c
+SPDXID: SPDXRef-File-locks.c
+FileChecksum: SHA1: 6a00b4b9ff6e01abb041fd4122d47561efcc39e7
+FileChecksum: SHA256: 134dff8e0cdf6a159cf4d7db1e920245a48c63f283da6e2835a0218796038d48
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/picolibc/stdio.c
+SPDXID: SPDXRef-File-stdio.c
+FileChecksum: SHA1: 2a76934620512fede49531326bf9e6734fe5c197
+FileChecksum: SHA256: 164e7af711517c219af88560d5a7c9d3517c6364339182be50bb1150f7eb55db
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2021, Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/libc/validate_libc.c
+SPDXID: SPDXRef-File-validate-libc.c
+FileChecksum: SHA1: ccb2103191ed5ae8dfea21ab107936c48a4534a2
+FileChecksum: SHA256: 6bc651f7181d4906d48531af5904dd305fe69fc13d1bf021bb6a6f068224e2b9
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright © 2025 Keith Packard <keithp@keithp.com>
+</text>
+
+FileName: ./zephyr/lib/os/assert.c
+SPDXID: SPDXRef-File-assert.c-2
+FileChecksum: SHA1: 724d7bd67a61612845e360d316c8c3f3119df2f2
+FileChecksum: SHA256: 6a5ed7e790b9860c1fd29089c67437e272822eb830a30835ddce1835c8072bf1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/os/cbprintf_complete.c
+SPDXID: SPDXRef-File-cbprintf-complete.c
+FileChecksum: SHA1: 7431255c9ea156c65931faaa91b2895f8f2bbaa0
+FileChecksum: SHA256: fec901818471d5db5b067d554734e5b7bb4412c1d4e99f594d9c916206163be3
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 1997-2010, 2012-2015 Wind River Systems, Inc.
+ * Copyright (c) 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/os/cbprintf_packaged.c
+SPDXID: SPDXRef-File-cbprintf-packaged.c
+FileChecksum: SHA1: 22d397b28a89d1d26357c6b9d00a9e7d99dca006
+FileChecksum: SHA256: 44cd5100ee7419d9dba3174742eaca222de86f06c2cf2b8d2277e209383942fb
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021 BayLibre, SAS
+</text>
+
+FileName: ./zephyr/lib/os/clock.c
+SPDXID: SPDXRef-File-clock.c
+FileChecksum: SHA1: e4f2933144ddcc74563938d468188cecff813ffb
+FileChecksum: SHA256: 7d04d0e77b6576a65efa1c8b32468805c83e3716efaeb28cd0156d445a895d66
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Tenstorrent AI ULC
+ * Copyright (c) 2018 Intel Corporation
+ * Copyright (c) 2018 Friedt Professional Engineering Services, Inc
+</text>
+
+FileName: ./zephyr/lib/os/printk.c
+SPDXID: SPDXRef-File-printk.c
+FileChecksum: SHA1: e2aedc03961b10a7b93defcc816f430022a22e28
+FileChecksum: SHA256: 9af2794fdb26230f9cc35d044ebd21fcd851f200c52e05cfd81b51387f3d7d48
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2010, 2013-2014 Wind River Systems, Inc.
+</text>
+
+FileName: ./zephyr/lib/os/sem.c
+SPDXID: SPDXRef-File-sem.c-2
+FileChecksum: SHA1: e456d36a24bade411536ee49936a579998c38999
+FileChecksum: SHA256: ebf54b1f8ce07c21ffc7120dac844062228d850c68d4c4f0bb98976d9f9d2493
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/os/thread_entry.c
+SPDXID: SPDXRef-File-thread-entry.c
+FileChecksum: SHA1: 6d133fcdb4ec94b9018f874d2f676970b2111ef0
+FileChecksum: SHA256: 804bac4ee4318aefd5e1b57b677383366108cd24c2625688fc43309385b4fff2
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/posix/c_lib_ext/fnmatch.c
+SPDXID: SPDXRef-File-fnmatch.c
+FileChecksum: SHA1: 7674b0099211dc170c40d56afc9eb07c36ea02c0
+FileChecksum: SHA256: 6eb71389917dc01bb5b4cd8a7931e13fb19938f7da7418a176c2408e63316771
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 1989, 1993, 1994
+ * Copyright (c) 2011 The FreeBSD Foundation
+</text>
+
+FileName: ./zephyr/lib/posix/c_lib_ext/getentropy.c
+SPDXID: SPDXRef-File-getentropy.c
+FileChecksum: SHA1: 15852315e734e55e220d1742d846f75f3bee53d7
+FileChecksum: SHA256: bcb824c2fbf67db6c4fa6557eef8366961fc3ae22981360fbb1689b17b0541a4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2024 Google LLC
+</text>
+
+FileName: ./zephyr/lib/posix/c_lib_ext/getopt_shim.c
+SPDXID: SPDXRef-File-getopt-shim.c
+FileChecksum: SHA1: 4bc3c62675858e1005a218065d4bf261611d4217
+FileChecksum: SHA256: 1d93002bb25482de006a88af3e52f2343dba260501a741293b86d878cc081dd5
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/bitarray.c
+SPDXID: SPDXRef-File-bitarray.c
+FileChecksum: SHA1: 544276c379bc144b0d1bb832c7b19be8670f8030
+FileChecksum: SHA256: 9ef876c65835e0344d956d96e164e982c01ec31284ba44f07e87b46cca9b5239
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/utils/bitmask.c
+SPDXID: SPDXRef-File-bitmask.c
+FileChecksum: SHA1: dd82760a283009478b34bec21f851c946cc027b4
+FileChecksum: SHA256: 264a17d6646b7eac0cbdf3aa5cff388aa8fa576cf67fa73f31656df8110311ca
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/dec.c
+SPDXID: SPDXRef-File-dec.c
+FileChecksum: SHA1: d319043c3e3063ddf8a7d731c76f3371708c7977
+FileChecksum: SHA256: b6991d4a5dd46650e0b3a85ed0adcdb87842832bc4c5108fc0918f125316ade0
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Oticon A/S
+</text>
+
+FileName: ./zephyr/lib/utils/getopt/getopt.c
+SPDXID: SPDXRef-File-getopt.c
+FileChecksum: SHA1: 25747564c0cf959baa49a34eb2c3e3ad9ed2e854
+FileChecksum: SHA256: c0bafb860b2fcc627aacaedac509360ebacac0cab8da169c7785ddaa4ed6b51f
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 1987, 1993, 1994
+</text>
+
+FileName: ./zephyr/lib/utils/getopt/getopt_common.c
+SPDXID: SPDXRef-File-getopt-common.c
+FileChecksum: SHA1: 80c0a83f5e42876cd2ae3cf29b56b4eca82cfbc9
+FileChecksum: SHA256: b08caf78cbfe2138068bf12c2ca2802f833f7d598048bee55fb9c0a1d05c4366
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2021 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/hex.c
+SPDXID: SPDXRef-File-hex.c
+FileChecksum: SHA1: 4e0446c2b4530dd44be488fb5df24feb2caa17e9
+FileChecksum: SHA256: 7d999d00f81e38a56bb8e11e82c691504c12e3fdbd5e1b6e02ae4f63c683b99d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/last_section_id.c
+SPDXID: SPDXRef-File-last-section-id.c
+FileChecksum: SHA1: 70325b8820b4b82239394b85ff52e9c29ddbb393
+FileChecksum: SHA256: e45c01dca52130f43b1c1dc2422762ea4d7dbde468085dc3534bfef3c5ef600d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (C) 2025, Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/lib/utils/notify.c
+SPDXID: SPDXRef-File-notify.c
+FileChecksum: SHA1: 463bdc856288a3789fc5fa0314cb84c1362c620f
+FileChecksum: SHA256: 878e02b64f185cc5669bf87f5a3b8d502a4bcf8c05fe8ebdd25cce76a64c33dc
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Nordic Semiconductor ASA
+ * Copyright (c) 2019 Peter Bigot Consulting, LLC
+</text>
+
+FileName: ./zephyr/lib/utils/onoff.c
+SPDXID: SPDXRef-File-onoff.c
+FileChecksum: SHA1: cf10fdd790a4c2f736c3b6a2b82927f13c74b1f6
+FileChecksum: SHA256: c856b683caaacc42c85a82b55da84f44d73ee1ec5088f204d3c3d2bdc1dd2446
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Nordic Semiconductor ASA
+ * Copyright (c) 2019 Peter Bigot Consulting, LLC
+</text>
+
+FileName: ./zephyr/lib/utils/rb.c
+SPDXID: SPDXRef-File-rb.c
+FileChecksum: SHA1: e3e2adb9ab8c66113dfdbc8ece457ed19e2f9ef1
+FileChecksum: SHA256: 9ffd8e4d737a2a7f060f0c3a412895ddf5d093f41adbca6af301564ec319b961
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/utils/ring_buffer.c
+SPDXID: SPDXRef-File-ring-buffer.c
+FileChecksum: SHA1: 1092990eb11e378011c6ebf461e501639d04ccb3
+FileChecksum: SHA256: f9b6ce0d0aed74e80164beb61671b144fe6bc1b1093922145c3372cad7ff0fa1
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2015 Intel Corporation
+</text>
+
+FileName: ./zephyr/lib/utils/set.c
+SPDXID: SPDXRef-File-set.c
+FileChecksum: SHA1: de2f67039ad11e122f9f0d6cd0f81f2e199d42bb
+FileChecksum: SHA256: 6b683cae38d6b320433d92dc6e759332418f7b36e622f6ae16f371ddc0ea24d0
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 James Roy <rruuaanng@outlook.com>
+</text>
+
+FileName: ./zephyr/lib/utils/timeutil.c
+SPDXID: SPDXRef-File-timeutil.c
+FileChecksum: SHA1: 96599d83db0fe67d8b5720f6ede9e90dab8c0611
+FileChecksum: SHA256: 56a6f900dafc999d8bd34ceba5c915d40d7bf4888fb3d5919812a80a4cd3de59
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Peter Bigot Consulting, LLC
+</text>
+
+FileName: ./zephyr/misc/empty_file.c
+SPDXID: SPDXRef-File-empty-file.c
+FileChecksum: SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709
+FileChecksum: SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+LicenseConcluded: NOASSERTION
+LicenseInfoInFile: NONE
+FileCopyrightText: NOASSERTION
+
+FileName: ./zephyr/modules/hal_nordic/nrfx/nrfx_glue.c
+SPDXID: SPDXRef-File-nrfx-glue.c
+FileChecksum: SHA1: f224ab1e82d04de6d1b4ce1e83745c79df418523
+FileChecksum: SHA256: dc8cf5c37db565f2d10123ac81940ac06c64c3c21766b3492675ef930af6949d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2018, Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/common/gpiote_nrfx.c
+SPDXID: SPDXRef-File-gpiote-nrfx.c
+FileChecksum: SHA1: f08b079d946f385941400d4c79d7b443c8720a66
+FileChecksum: SHA256: be76952ff8e1932cd5d465cee0a6e2921e081de1df1fcb439e257a6e55591925
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/common/gppi_init.c
+SPDXID: SPDXRef-File-gppi-init.c
+FileChecksum: SHA1: 38e3806f8e75e4d392ed979727b89af891ec79e9
+FileChecksum: SHA256: 626367d8a62f902462b96f566172435ebf79521b7c18ba2c810b1b33e2d7e8e4
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/common/reboot.c
+SPDXID: SPDXRef-File-reboot.c
+FileChecksum: SHA1: 26ba687d29d1f96d0f401a9029c8518f53946d34
+FileChecksum: SHA256: 87b2b405ca1ad6fc4a53e30a526e920ba70e40bb90a3191131ac0e699340c2bb
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2025 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/nrf52/soc.c
+SPDXID: SPDXRef-File-soc.c
+FileChecksum: SHA1: 6df245f80092b1d45ae3f94b1f18c086733bbb0a
+FileChecksum: SHA256: 30727e7ed5b044abd9e4fbe591a68ecb5cb6dfbd42ded538261a80fd17dc5a4b
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2016 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/validate_base_addresses.c
+SPDXID: SPDXRef-File-validate-base-addresses.c
+FileChecksum: SHA1: fc79bd5988223fb3f10e7659abb386834fe2c879
+FileChecksum: SHA256: 542650549f04e321dac306927628a50372ca97873ab24a6b5123324434201d9b
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019, 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/validate_binding_headers.c
+SPDXID: SPDXRef-File-validate-binding-headers.c
+FileChecksum: SHA1: 5d9279a8ddfa9cb7d6ace1b0494def1c87be7b0b
+FileChecksum: SHA256: ce50cf31906382ec3004a4211ffbf50f0220accdfebfb7612ff929f26e556714
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2024 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/soc/nordic/validate_enabled_instances.c
+SPDXID: SPDXRef-File-validate-enabled-instances.c
+FileChecksum: SHA1: ed86a3679036bcadb89151062e4671a8510e3e15
+FileChecksum: SHA256: 4f7737e02e12a2f386d5e02db4d63e9680042652aa7e7c9ffb2b9a357143a147
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./zephyr/subsys/mem_mgmt/mem_attr.c
+SPDXID: SPDXRef-File-mem-attr.c
+FileChecksum: SHA1: 857e0589ae4ab88c67f100c2d3786fd08cba6bb8
+FileChecksum: SHA256: 9530ee0c032812b263a32d4f95f57e449550aad3d7b1bf31f611f76efe6eb3cf
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2023 Carlo Caione, <ccaione@baylibre.com>
+</text>
+
+FileName: ./zephyr/subsys/tracing/tracing_none.c
+SPDXID: SPDXRef-File-tracing-none.c
+FileChecksum: SHA1: bbff5c838a8591db381fb3fdd3dd27a7dc3137f5
+FileChecksum: SHA256: f8105978be522f4d6e6d90403d808af633e4781a327d04121c0519ebe205b78d
+LicenseConcluded: Apache-2.0
+LicenseInfoInFile: Apache-2.0
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Intel corporation
+</text>
+
+##### Package: nrf-sources
+
+PackageName: nrf-sources
+SPDXID: SPDXRef-nrf-sources
+PackageLicenseConcluded: LicenseRef-Nordic-5-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-nrf@6df3695c42f7e3d0ae1d1a2632b3754c49e934f8
+PackageVersion: 6df3695c42f7e3d0ae1d1a2632b3754c49e934f8
+PackageLicenseInfoFromFiles: LicenseRef-Nordic-5-Clause
+FilesAnalyzed: true
+PackageVerificationCode: edb8e9b76acb637beaf5fd6dbca980307bfa6f65
+
+FileName: ./drivers/hw_cc3xx/hw_cc3xx.c
+SPDXID: SPDXRef-File-hw-cc3xx.c
+FileChecksum: SHA1: 7cb049828c709aaef71af6adaf63acd88759ed0e
+FileChecksum: SHA256: 45b2833d9a46c93380ef03084f98004c6aca1d60eeecde0d06b1a65c37b400df
+LicenseConcluded: LicenseRef-Nordic-5-Clause
+LicenseInfoInFile: LicenseRef-Nordic-5-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2019-2020 Nordic Semiconductor ASA
+</text>
+
+FileName: ./lib/boot_banner/banner.c
+SPDXID: SPDXRef-File-banner.c-2
+FileChecksum: SHA1: a5a1ae1585cb784bbbea0319a3541179774380cd
+FileChecksum: SHA256: 5dc44c5076a0040447f139230e8320a67b902de1da7e139972e9176ddf4ba2c4
+LicenseConcluded: LicenseRef-Nordic-5-Clause
+LicenseInfoInFile: LicenseRef-Nordic-5-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2024 Nordic Semiconductor ASA
+</text>
+
+##### Package: mcuboot-sources
+
+PackageName: mcuboot-sources
+SPDXID: SPDXRef-mcuboot-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-mcuboot@780d3ec41357a71dd804c9c43e2208d66af21add
+PackageVersion: 780d3ec41357a71dd804c9c43e2208d66af21add
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: qcbor-sources
+
+PackageName: qcbor-sources
+SPDXID: SPDXRef-qcbor-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-qcbor@bfe7b348dda29783c960d7a9cac05abecc4a22ed
+PackageVersion: bfe7b348dda29783c960d7a9cac05abecc4a22ed
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: t-cose-sources
+
+PackageName: t-cose-sources
+SPDXID: SPDXRef-t-cose-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-t_cose@024c4298f84a82409e0ac0e1d5c2e8ee22cca901
+PackageVersion: 024c4298f84a82409e0ac0e1d5c2e8ee22cca901
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: mbedtls-sources
+
+PackageName: mbedtls-sources
+SPDXID: SPDXRef-mbedtls-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-mbedtls@fb89e478302ba0191e18cb966cede813e6d89cad
+PackageVersion: fb89e478302ba0191e18cb966cede813e6d89cad
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: oberon-psa-crypto-sources
+
+PackageName: oberon-psa-crypto-sources
+SPDXID: SPDXRef-oberon-psa-crypto-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-oberon-psa-crypto@e8db62ed0fba5028e7ae0eba7b1fb63436ae6416
+PackageVersion: e8db62ed0fba5028e7ae0eba7b1fb63436ae6416
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: trusted-firmware-m-sources
+
+PackageName: trusted-firmware-m-sources
+SPDXID: SPDXRef-trusted-firmware-m-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-trusted-firmware-m@c8e4fc8d79d2b6f2a4bbd2080a8dc3dc7c53d4ff
+PackageVersion: c8e4fc8d79d2b6f2a4bbd2080a8dc3dc7c53d4ff
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: psa-arch-tests-sources
+
+PackageName: psa-arch-tests-sources
+SPDXID: SPDXRef-psa-arch-tests-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-psa-arch-tests@2caaea3f7ccd87fad4644bf6e07d197f77257aa7
+PackageVersion: 2caaea3f7ccd87fad4644bf6e07d197f77257aa7
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: cjson-sources
+
+PackageName: cjson-sources
+SPDXID: SPDXRef-cjson-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-cjson@c6af068b7f05207b28d68880740e4b9ec1e4b50a
+PackageVersion: c6af068b7f05207b28d68880740e4b9ec1e4b50a
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: azure-sdk-for-c-sources
+
+PackageName: azure-sdk-for-c-sources
+SPDXID: SPDXRef-azure-sdk-for-c-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/azure-sdk-for-c@308c171cb4b5eed266649012a68406487ec81fb2
+PackageVersion: 308c171cb4b5eed266649012a68406487ec81fb2
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: cirrus-logic-sources
+
+PackageName: cirrus-logic-sources
+SPDXID: SPDXRef-cirrus-logic-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-mcu-drivers@1c837bcc27de9ccc06b020b9500e1547e559a1df
+PackageVersion: 1c837bcc27de9ccc06b020b9500e1547e559a1df
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: openthread-sources
+
+PackageName: openthread-sources
+SPDXID: SPDXRef-openthread-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-openthread@0fe68ff23527e8bb9a9821ca96a255fccfbb44a7
+PackageVersion: 0fe68ff23527e8bb9a9821ca96a255fccfbb44a7
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: nrf-wifi-sources
+
+PackageName: nrf_wifi-sources
+SPDXID: SPDXRef-nrf-wifi-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/nrf_wifi@5046744cb4c9640eb8b11cb92f1ea0b9554c20cf
+PackageVersion: 5046744cb4c9640eb8b11cb92f1ea0b9554c20cf
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: hal-nordic-sources
+
+PackageName: hal_nordic-sources
+SPDXID: SPDXRef-hal-nordic-sources
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-hal_nordic@971c04e887fccbeabab23037f5ba238bef789adc
+PackageVersion: 971c04e887fccbeabab23037f5ba238bef789adc
+PackageLicenseInfoFromFiles: BSD-3-Clause
+FilesAnalyzed: true
+PackageVerificationCode: 5f49782741c314c509fb1338ea6ed98402e6ebd3
+
+FileName: ./nrfx/bsp/stable/mdk/system_nrf52840.c
+SPDXID: SPDXRef-File-system-nrf52840.c
+FileChecksum: SHA1: d71d6f345fdf69c3ebad0723bfdb611bdcbf1b39
+FileChecksum: SHA256: fb055b7e28357934d85618663baefc9fa6b817abd9236cc8c3bcb93860e27ac8
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+Copyright (c) 2010 - 2026, Nordic Semiconductor ASA All rights reserved.
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock.c
+SPDXID: SPDXRef-File-nrfx-clock.c
+FileChecksum: SHA1: a7c879980471e7d04989224026cade583cda15b5
+FileChecksum: SHA256: 676168c04ad1687cabf26ce6344c31cb3e29c5eb38a6aa6a50c61ae8351adb65
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2016 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock_hfclk.c
+SPDXID: SPDXRef-File-nrfx-clock-hfclk.c
+FileChecksum: SHA1: a229d5815e95b385ec20dc05d3bdc195095b04f7
+FileChecksum: SHA256: 334b49236c0687714dba92ce9babd3f14c7823004f3386bee1306e5429ffb982
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2025 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock_hfclk192m.c
+SPDXID: SPDXRef-File-nrfx-clock-hfclk192m.c
+FileChecksum: SHA1: bf71b57137bfe14d6f7c6f30a09b1c7654d6d21c
+FileChecksum: SHA256: 853e7fe922ddcbb2c22692c7c5817851e7135aec956ad29aa6819d2ee7e65871
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2016 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock_hfclkaudio.c
+SPDXID: SPDXRef-File-nrfx-clock-hfclkaudio.c
+FileChecksum: SHA1: 812a2a5d6415bf788e509f4d9dd3dc9e02b8f9ac
+FileChecksum: SHA256: fe68119c2bbb964918d7127b1aa5adf0191d72a89c261f2a3342f1205ee15b06
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2025 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock_lfclk.c
+SPDXID: SPDXRef-File-nrfx-clock-lfclk.c
+FileChecksum: SHA1: 94b158d81a9f0b1b084db797ff6cff2e70f17336
+FileChecksum: SHA256: 21cb9c76f7f3cdf7b430b41463b49a8bfa6ac85630d183ae9dd07b8307941c40
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2025 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock_xo.c
+SPDXID: SPDXRef-File-nrfx-clock-xo.c
+FileChecksum: SHA1: 00089edfa199f5d7059afcf9263feeb00151644f
+FileChecksum: SHA256: 785cfa894ac8ca90aafe434c40c8f04e5ff50892f11c1543d206f0aea5b4a271
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2025 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_clock_xo24m.c
+SPDXID: SPDXRef-File-nrfx-clock-xo24m.c
+FileChecksum: SHA1: b9b4f416b6d42ee951c07e4988f30d10ecac7a30
+FileChecksum: SHA256: 9650b2181cd45368d6583224502ccf428ec292d5e0ed9cba03824fec7757565d
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2025 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/drivers/src/nrfx_gpiote.c
+SPDXID: SPDXRef-File-nrfx-gpiote.c
+FileChecksum: SHA1: 61670ae9b6cd2bd134208509fcaa8788fdfd6490
+FileChecksum: SHA256: 817d1241a91ab1a17d0bf46eae93a4be6db8effccba82d06ab0dd344200b0845
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2015 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/helpers/nrfx_flag32_allocator.c
+SPDXID: SPDXRef-File-nrfx-flag32-allocator.c
+FileChecksum: SHA1: b1e8a650011f4fc9ce38784751e414bd2f060efe
+FileChecksum: SHA256: ee581983f8e52b6ab2f05796d65891b85810a3434b58b50ecd11aed6a85ffd23
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2021 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/helpers/nrfx_gppi_ppi.c
+SPDXID: SPDXRef-File-nrfx-gppi-ppi.c
+FileChecksum: SHA1: ffcc1095e89f887119992f4fff6401a8354d8913
+FileChecksum: SHA256: 642d022671cc7b91db923d5f11f25c8d5c7e5bb94f3660fd72f4df774226a731
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2025 - 2026, Nordic Semiconductor ASA
+</text>
+
+FileName: ./nrfx/helpers/nrfx_ram_ctrl.c
+SPDXID: SPDXRef-File-nrfx-ram-ctrl.c
+FileChecksum: SHA1: 68e985c8755e8e55e73aaf1c841355d26df64b44
+FileChecksum: SHA256: 68384ac96990767f48b28c92af444792424456d0dda0c568d56f154da68e872b
+LicenseConcluded: BSD-3-Clause
+LicenseInfoInFile: BSD-3-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2023 - 2026, Nordic Semiconductor ASA
+</text>
+
+##### Package: memfault-firmware-sdk-sources
+
+PackageName: memfault-firmware-sdk-sources
+SPDXID: SPDXRef-memfault-firmware-sdk-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/memfault/memfault-firmware-sdk@9664d4755c652c6aca84140cc50a4a71991a5875
+PackageVersion: 9664d4755c652c6aca84140cc50a4a71991a5875
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: coremark-sources
+
+PackageName: coremark-sources
+SPDXID: SPDXRef-coremark-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/eembc/coremark@d5fad6bd094899101a4e5fd53af7298160ced6ab
+PackageVersion: d5fad6bd094899101a4e5fd53af7298160ced6ab
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: hostap-sources
+
+PackageName: hostap-sources
+SPDXID: SPDXRef-hostap-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-hostap@dc22e8cf8dd03c8ff2bdde68002a4496525f6eb2
+PackageVersion: dc22e8cf8dd03c8ff2bdde68002a4496525f6eb2
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: canopennode-sources
+
+PackageName: canopennode-sources
+SPDXID: SPDXRef-canopennode-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/canopennode@dec12fa3f0d790cafa8414a4c2930ea71ab72ffd
+PackageVersion: dec12fa3f0d790cafa8414a4c2930ea71ab72ffd
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: chre-sources
+
+PackageName: chre-sources
+SPDXID: SPDXRef-chre-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/chre@c4c2f49fdcaa2fed49eb1db027696a5734a010d2
+PackageVersion: c4c2f49fdcaa2fed49eb1db027696a5734a010d2
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: cmsis-sources
+
+PackageName: cmsis-sources
+SPDXID: SPDXRef-cmsis-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/cmsis@512cc7e895e8491696b61f7ba8066b4a182569b8
+PackageVersion: 512cc7e895e8491696b61f7ba8066b4a182569b8
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: cmsis-dsp-sources
+
+PackageName: cmsis-dsp-sources
+SPDXID: SPDXRef-cmsis-dsp-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/cmsis-dsp@97512610ec92058f0119450b9e743eeb7e95b5c8
+PackageVersion: 97512610ec92058f0119450b9e743eeb7e95b5c8
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: cmsis-nn-sources
+
+PackageName: cmsis-nn-sources
+SPDXID: SPDXRef-cmsis-nn-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/cmsis-nn@d20117c9e88cf9018d6fa06744dddac700c3e3a1
+PackageVersion: d20117c9e88cf9018d6fa06744dddac700c3e3a1
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: cmsis-6-sources
+
+PackageName: cmsis_6-sources
+SPDXID: SPDXRef-cmsis-6-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/CMSIS_6@30a859f44ef8ab4dc8f84b03ed586fd16ccf9d74
+PackageVersion: 30a859f44ef8ab4dc8f84b03ed586fd16ccf9d74
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: dhara-sources
+
+PackageName: dhara-sources
+SPDXID: SPDXRef-dhara-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/dhara@6f163ca05e174b168b4d148160b50eeaeeb561fc
+PackageVersion: 6f163ca05e174b168b4d148160b50eeaeeb561fc
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: fatfs-sources
+
+PackageName: fatfs-sources
+SPDXID: SPDXRef-fatfs-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/fatfs@f4ead3bf4a6dab3a07d7b5f5315795c073db568d
+PackageVersion: f4ead3bf4a6dab3a07d7b5f5315795c073db568d
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: hal-st-sources
+
+PackageName: hal_st-sources
+SPDXID: SPDXRef-hal-st-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/hal_st@7a792882847223c72944791e0c48eed6101e6569
+PackageVersion: 7a792882847223c72944791e0c48eed6101e6569
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: hal-tdk-sources
+
+PackageName: hal_tdk-sources
+SPDXID: SPDXRef-hal-tdk-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/hal_tdk@fa54cb65535b0ed69564423c9e0bf4e7ee47dcb1
+PackageVersion: fa54cb65535b0ed69564423c9e0bf4e7ee47dcb1
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: hal-wurthelektronik-sources
+
+PackageName: hal_wurthelektronik-sources
+SPDXID: SPDXRef-hal-wurthelektronik-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/hal_wurthelektronik@7c1297ea071d03289112eb24e789c89c7095c0a2
+PackageVersion: 7c1297ea071d03289112eb24e789c89c7095c0a2
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: liblc3-sources
+
+PackageName: liblc3-sources
+SPDXID: SPDXRef-liblc3-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/liblc3@48bbd3eacd36e99a57317a0a4867002e0b09e183
+PackageVersion: 48bbd3eacd36e99a57317a0a4867002e0b09e183
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: libmetal-sources
+
+PackageName: libmetal-sources
+SPDXID: SPDXRef-libmetal-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/libmetal@66e084293b2a7ced5a73fbd247deddba8915883a
+PackageVersion: 66e084293b2a7ced5a73fbd247deddba8915883a
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: libsbc-sources
+
+PackageName: libsbc-sources
+SPDXID: SPDXRef-libsbc-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/libsbc@8e1beda02acb8972e29e6edbb423f7cafe16e445
+PackageVersion: 8e1beda02acb8972e29e6edbb423f7cafe16e445
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: littlefs-sources
+
+PackageName: littlefs-sources
+SPDXID: SPDXRef-littlefs-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/littlefs@8f5ca347843363882619d8f96c00d8dbd88a8e79
+PackageVersion: 8f5ca347843363882619d8f96c00d8dbd88a8e79
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: loramac-node-sources
+
+PackageName: loramac-node-sources
+SPDXID: SPDXRef-loramac-node-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/loramac-node@fb00b383072518c918e2258b0916c996f2d4eebe
+PackageVersion: fb00b383072518c918e2258b0916c996f2d4eebe
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: lvgl-sources
+
+PackageName: lvgl-sources
+SPDXID: SPDXRef-lvgl-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/lvgl@85aa60d18b3d5e5588d7b247abf90198f07c8a63
+PackageVersion: 85aa60d18b3d5e5588d7b247abf90198f07c8a63
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: mipi-sys-t-sources
+
+PackageName: mipi-sys-t-sources
+SPDXID: SPDXRef-mipi-sys-t-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/mipi-sys-t@5a9d6055b62edc54566d6d0034d9daec91749b98
+PackageVersion: 5a9d6055b62edc54566d6d0034d9daec91749b98
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: nanopb-sources
+
+PackageName: nanopb-sources
+SPDXID: SPDXRef-nanopb-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/nanopb@5499fd4c9a478f8139eeb07a82c3b4468d6067f7
+PackageVersion: 5499fd4c9a478f8139eeb07a82c3b4468d6067f7
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: open-amp-sources
+
+PackageName: open-amp-sources
+SPDXID: SPDXRef-open-amp-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/open-amp@5efe7974f9546582e99f5a842a816ea4b65f5227
+PackageVersion: 5efe7974f9546582e99f5a842a816ea4b65f5227
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: percepio-sources
+
+PackageName: percepio-sources
+SPDXID: SPDXRef-percepio-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/percepio@f9159fe3c79578e8d90c8593e83f9862d9b8962c
+PackageVersion: f9159fe3c79578e8d90c8593e83f9862d9b8962c
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: picolibc-sources
+
+PackageName: picolibc-sources
+SPDXID: SPDXRef-picolibc-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/picolibc@01254932e8e81085817ed61fd858648584ffe37c
+PackageVersion: 01254932e8e81085817ed61fd858648584ffe37c
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: segger-sources
+
+PackageName: segger-sources
+SPDXID: SPDXRef-segger-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/segger@50892fdbcf2f570e67baa72b8894a66b16946f72
+PackageVersion: 50892fdbcf2f570e67baa72b8894a66b16946f72
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: tf-m-tests-sources
+
+PackageName: tf-m-tests-sources
+SPDXID: SPDXRef-tf-m-tests-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/tf-m-tests@46b82fabd35eced75d6efbd219ccb26f1818b4d3
+PackageVersion: 46b82fabd35eced75d6efbd219ccb26f1818b4d3
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: tf-psa-crypto-sources
+
+PackageName: tf-psa-crypto-sources
+SPDXID: SPDXRef-tf-psa-crypto-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/tf-psa-crypto@2fe4a69cb578123ec919f7a102ef417a6ef1cbd8
+PackageVersion: 2fe4a69cb578123ec919f7a102ef417a6ef1cbd8
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: uoscore-uedhoc-sources
+
+PackageName: uoscore-uedhoc-sources
+SPDXID: SPDXRef-uoscore-uedhoc-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/uoscore-uedhoc@dc0ab6345450668de3f9597320a48c5a2d409bb6
+PackageVersion: dc0ab6345450668de3f9597320a48c5a2d409bb6
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: zcbor-sources
+
+PackageName: zcbor-sources
+SPDXID: SPDXRef-zcbor-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/zcbor@9164bd18dcd88ff9d9ef98279501fc1093571017
+PackageVersion: 9164bd18dcd88ff9d9ef98279501fc1093571017
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+##### Package: nrfxlib-sources
+
+PackageName: nrfxlib-sources
+SPDXID: SPDXRef-nrfxlib-sources
+PackageLicenseConcluded: LicenseRef-Nordic-5-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/nrfconnect/sdk-nrfxlib@0269b8df45c99a883221976a2854ec850b8c4dc4
+PackageVersion: 0269b8df45c99a883221976a2854ec850b8c4dc4
+PackageLicenseInfoFromFiles: LicenseRef-Nordic-5-Clause
+FilesAnalyzed: true
+PackageVerificationCode: 1ebb7f02bfa0168aae36d7a1ca04c07a5c52608e
+
+FileName: ./crypto/nrf_cc310_platform/src/nrf_cc3xx_platform_abort_zephyr.c
+SPDXID: SPDXRef-File-nrf-cc3xx-platform-abort-zephyr.c
+FileChecksum: SHA1: 38879a388bb8b87609eb81c4a3e7b2f5d89c3f37
+FileChecksum: SHA256: fcbb3b524e8c6ca3a4ec03032dde310d2f0355bc04aa35ceca65a513cca9e0bf
+LicenseConcluded: LicenseRef-Nordic-5-Clause
+LicenseInfoInFile: LicenseRef-Nordic-5-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Nordic Semiconductor ASA
+</text>
+
+FileName: ./crypto/nrf_cc310_platform/src/nrf_cc3xx_platform_mutex_zephyr.c
+SPDXID: SPDXRef-File-nrf-cc3xx-platform-mutex-zephyr.c
+FileChecksum: SHA1: 3fae1b8efd157ed59e855d610c978bfbf38aceb7
+FileChecksum: SHA256: 18b6a1a3e40689ecfef3aba0b349781289cd2747cba1022e85f1192100d212a2
+LicenseConcluded: LicenseRef-Nordic-5-Clause
+LicenseInfoInFile: LicenseRef-Nordic-5-Clause
+FileCopyrightText: <text>
+ * Copyright (c) 2019 Nordic Semiconductor ASA
+</text>
+
+##### Package: nrf-hw-models-sources
+
+PackageName: nrf_hw_models-sources
+SPDXID: SPDXRef-nrf-hw-models-sources
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: SOURCE
+PackageDownloadLocation: git+https://github.com/zephyrproject-rtos/nrf_hw_models@158b9710d6e10c57b2c623f8f4178f0bbc85c23f
+PackageVersion: 158b9710d6e10c57b2c623f8f4178f0bbc85c23f
+FilesAnalyzed: false
+PackageComment: Utility target; no files
+
+LicenseID: LicenseRef-Nordic-5-Clause
+ExtractedText: LicenseRef-Nordic-5-Clause
+LicenseName: LicenseRef-Nordic-5-Clause
+LicenseComment: Corresponds to the license ID `LicenseRef-Nordic-5-Clause` detected in an SPDX-License-Identifier: tag.

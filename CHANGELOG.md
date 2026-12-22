@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- nRF Connect SDK: tested with v3.4.3 (nrf52840dk, MCUboot, sysbuild), now
+  also in CI. The SDK component (`nrf`) gets its release version from the
+  SDK's `VERSION` file when `west spdx` gives only a commit.
+- SPDX: licence references outside the SPDX list, such as
+  `LicenseRef-Nordic-5-Clause`, are declared in `hasExtractedLicensingInfos`.
+  Without this, SBOMs of nRF Connect SDK builds failed SPDX validation.
+- Zephyr: commits that `west spdx` marks with `-off` (a workspace whose git
+  remotes don't match the manifest, such as some partial clones) are no longer
+  taken for versions. Before, the Zephyr CPE could be built from the commit.
+
 ## 1.0.0
 
 First version.
