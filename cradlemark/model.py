@@ -11,6 +11,7 @@ The action writes the same product as SPDX 2.3 JSON and CycloneDX 1.6 JSON.
 from __future__ import annotations
 
 import json
+import re
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -234,7 +235,7 @@ def to_spdx(product: Product, timestamp: Optional[str] = None) -> dict:
                 )
 
     namespace_slug = "".join(ch if ch.isalnum() or ch in ".-_" else "-" for ch in f"{product.name}-{product.version}")
-    return {
+    document = {
         "spdxVersion": "SPDX-2.3",
         "dataLicense": "CC0-1.0",
         "SPDXID": "SPDXRef-DOCUMENT",
@@ -253,6 +254,40 @@ def to_spdx(product: Product, timestamp: Optional[str] = None) -> dict:
         "packages": packages,
         "relationships": relationships,
     }
+    extracted = _extracted_licenses(packages)
+    if extracted:
+        document["hasExtractedLicensingInfos"] = extracted
+    return document
+
+
+_LICENSE_REF_RE = re.compile(r"\bLicenseRef-[A-Za-z0-9.\-]+")
+
+
+def _extracted_licenses(packages: List[dict]) -> List[dict]:
+    """Declare every LicenseRef- the packages use, as SPDX 2.3 requires.
+
+    Toolchains name licences outside the SPDX list this way (nRF Connect SDK code
+    is under LicenseRef-Nordic-5-Clause). Their documents don't carry the licence
+    text either, so the declaration points at the component's source.
+    """
+    refs: List[str] = []
+    for package in packages:
+        for key in ("licenseConcluded", "licenseDeclared"):
+            for ref in _LICENSE_REF_RE.findall(package.get(key, "")):
+                if ref not in refs:
+                    refs.append(ref)
+    return [
+        {
+            "licenseId": ref,
+            "name": ref[len("LicenseRef-"):],
+            "extractedText": (
+                f"{ref} is named in SPDX-License-Identifier tags in the component's source files. "
+                "Its full text is in the component's source."
+            ),
+            "comment": "Declared by the Cradlemark SBOM action, which copies licence expressions from the toolchain's documents.",
+        }
+        for ref in sorted(refs)
+    ]
 
 
 # --------------------------------------------------------------------------

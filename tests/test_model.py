@@ -82,3 +82,23 @@ def test_documents_validate_against_the_specifications(tmp_path):
     assert validator.validate_full_spdx_document(spdx_tools.parse_file(str(spdx_path))) == []
     cdx = json.dumps(model.to_cyclonedx(product))
     assert cdx_validation.JsonStrictValidator(SchemaVersion.V1_6).validate_str(cdx) is None
+
+
+def test_license_refs_are_declared_so_the_spdx_document_validates(tmp_path):
+    # nRF Connect SDK code is under LicenseRef-Nordic-5-Clause, outside the SPDX list.
+    spdx_tools = pytest.importorskip("spdx_tools.spdx.parser.parse_anything")
+    validator = pytest.importorskip("spdx_tools.spdx.validation.document_validator")
+    product = sample_product()
+    stored = product.add_component(
+        Component(key="module:nrfxlib", name="nrfxlib", version="0269b8df",
+                  license="Apache-2.0 AND LicenseRef-Nordic-5-Clause"), "app")
+    product.images[0].components.append(stored.key)
+    document = model.to_spdx(product)
+    assert [e["licenseId"] for e in document["hasExtractedLicensingInfos"]] == ["LicenseRef-Nordic-5-Clause"]
+    spdx_path = tmp_path / "p.spdx.json"
+    model.write_json(document, str(spdx_path))
+    assert validator.validate_full_spdx_document(spdx_tools.parse_file(str(spdx_path))) == []
+
+
+def test_no_extracted_licenses_without_license_refs():
+    assert "hasExtractedLicensingInfos" not in model.to_spdx(sample_product())

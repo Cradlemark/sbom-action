@@ -1,4 +1,6 @@
 import glob
+import os
+import re
 
 import pytest
 from conftest import fixture
@@ -155,3 +157,66 @@ def test_image_outputs_are_hashed_most_specific_first(tmp_path):
     files = zephyr.image_outputs(str(build))
     assert [f.name for f in files] == ["zephyr.signed.bin", "zephyr.elf"]
     assert files[0].sha256 == util.sha256_file(str(build / "zephyr" / "zephyr.signed.bin"))
+
+
+# nRF Connect SDK v3.4.3 (Zephyr 4.4.2), nrf52840dk/nrf52840 with MCUboot: the
+# application image's west spdx output, paths replaced.
+NCS_ZEPHYR_COMMIT = "d3802faa1ae4b60a4434cd87329bd100164d8a91"
+
+
+def test_ncs_components_name_nordic_forks_and_sdk_version():
+    image = zephyr.ZephyrImage(name="ncs-app", build_dir="/b", default=True)
+    components, _ = zephyr.components_from_documents(
+        docs("ncs-3.4"), image, product(), "4.4.2", False, {"nrf": "3.4.3"}
+    )
+    by_name = {c.name: c for c in components}
+    kernel = by_name["zephyr"]
+    assert kernel.version == "4.4.2"
+    assert kernel.cpes == ["cpe:2.3:o:zephyrproject:zephyr:4.4.2:-:*:*:*:*:*:*"]
+    assert kernel.purls == [f"pkg:github/nrfconnect/sdk-zephyr@{NCS_ZEPHYR_COMMIT}"]
+    assert kernel.supplier == "Organization: nrfconnect"
+    sdk = by_name["nrf"]
+    assert sdk.version == "3.4.3" and "version" in sdk.enriched
+    assert sdk.purls[0].startswith("pkg:github/nrfconnect/sdk-nrf@")
+    assert by_name["hal_nordic"].purls[0].startswith("pkg:github/nrfconnect/sdk-hal_nordic@")
+
+
+def test_off_marker_is_dropped_and_never_becomes_a_cpe(tmp_path):
+    # A workspace cloned with a partial-clone filter has a second git remote; Zephyr's
+    # module script then marks every commit "-off" and gives no download location.
+    for path in glob.glob(fixture("ncs-3.4", "*.spdx")):
+        text = open(path).read()
+        text = re.sub(r"^(PackageVersion: [0-9a-f]{40})$", r"\1-off", text, flags=re.M)
+        text = re.sub(r"^PackageDownloadLocation: git\+\S+$", "PackageDownloadLocation: NOASSERTION", text, flags=re.M)
+        (tmp_path / os.path.basename(path)).write_text(text)
+    off_docs = [load_spdx_file(str(p)) for p in sorted(tmp_path.glob("*.spdx"))]
+    image = zephyr.ZephyrImage(name="ncs-app", build_dir="/b", default=True)
+    components, _ = zephyr.components_from_documents(off_docs, image, product(), "4.4.2", False)
+    by_name = {c.name: c for c in components}
+    assert by_name["zephyr"].version == "4.4.2"
+    assert by_name["zephyr"].cpes == ["cpe:2.3:o:zephyrproject:zephyr:4.4.2:-:*:*:*:*:*:*"]
+    assert not by_name["hal_nordic"].version.endswith("-off")
+    assert zephyr.looks_like_commit(by_name["hal_nordic"].version)
+
+
+def test_commit_markers():
+    assert zephyr.looks_like_commit("971c04e887fccbeabab23037f5ba238bef789adc-dirty-off")
+    assert zephyr.drop_off_marker("971c04e8-off") == "971c04e8"
+    assert zephyr.drop_off_marker("971c04e8-dirty") == "971c04e8-dirty"
+    assert zephyr.drop_off_marker("4.4.2") == "4.4.2"
+    assert not zephyr.looks_like_commit("4.4.2")
+
+
+def test_sdk_version_from_module_directory(tmp_path):
+    nrf = tmp_path / "nrf"
+    nrf.mkdir()
+    (nrf / "VERSION").write_text(
+        "VERSION_MAJOR = 3\nVERSION_MINOR = 4\nPATCHLEVEL = 3\nVERSION_TWEAK = 0\nEXTRAVERSION =\nVERSION_METADATA = lts\n"
+    )
+    (tmp_path / "zephyr_modules.txt").write_text(
+        f'"nrf":"{nrf}":"{nrf}"\n"nrfxlib":"/ncs/nrfxlib":"${{ZEPHYR_NRFXLIB_CMAKE_DIR}}"\n'
+    )
+    dirs = zephyr.module_dirs(str(tmp_path))
+    assert dirs == {"nrf": str(nrf), "nrfxlib": "/ncs/nrfxlib"}
+    assert zephyr.read_version_file(dirs["nrf"]) == "3.4.3"
+    assert zephyr.read_version_file(str(tmp_path)) == ""

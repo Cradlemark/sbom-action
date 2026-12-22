@@ -67,6 +67,11 @@ traps; the action deals with them.
 - Every module in the west workspace appears in Zephyr's documents, used or not.
   The product SBOM keeps only modules that contributed code, and lists the rest
   in the summary.
+- nRF Connect SDK: the SDK itself (`nrf`) is recorded with its release version
+  from its `VERSION` file, not only a commit. Zephyr, MCUboot and the other
+  modules are Nordic's forks; their purls point at those forks and the commit
+  the build used. Nordic's own licence (`LicenseRef-Nordic-5-Clause`) is
+  declared in the SPDX document, as SPDX requires.
 
 ## Setup
 
@@ -171,9 +176,9 @@ Your SBOM is only ever uploaded to your own repository.
 - Linux runners, x86-64 and arm64. macOS runners should work, except for the
   Docker-based ESP-IDF path, but are untested.
 - ESP-IDF release branches that esp-idf-sbom supports.
-- Zephyr: tested with 3.7 LTS and main, with and without sysbuild. nRF Connect
-  SDK uses Zephyr's `west spdx` and should work the same way, but has not been
-  tested yet.
+- Zephyr: tested with 3.7 LTS and main, with and without sysbuild.
+- nRF Connect SDK: tested with v3.4.3 (Zephyr 4.4.2) in Nordic's toolchain
+  image, nrf52840dk with MCUboot under sysbuild.
 - Python 3.8 or newer in the job (it is in the ESP-IDF and Zephyr images). The
   action uses only the Python standard library.
 
