@@ -1,4 +1,4 @@
-"""Entry point for the action's steps: run, release, gate."""
+"""Entry point for the action's steps: run, release, upload, gate; and the daily check."""
 
 from __future__ import annotations
 
@@ -283,6 +283,8 @@ def command_run() -> None:
 
 
 def product_state(product: model.Product) -> dict:
+    # The rows only say which kinds of identifier a component has.
+    exact = {(c.name, c.version): [*c.cpes, *c.purls] for c in product.components.values()}
     return {
         "name": product.name,
         "version": product.version,
@@ -297,6 +299,7 @@ def product_state(product: model.Product) -> dict:
                 "version": version,
                 "supplier": supplier,
                 "identifiers": identifiers,
+                "cpes_and_purls": exact.get((name, version), []),
                 "enriched": next((c.enriched for c in product.components.values() if c.name == name), []),
             }
             for name, version, supplier, identifiers in model.component_rows(product)
@@ -407,7 +410,25 @@ def command_gate() -> None:
     util.info(f"No vulnerabilities at or above {fail_on}.")
 
 
-COMMANDS = {"run": command_run, "release": command_release, "gate": command_gate}
+def command_upload() -> None:
+    from . import app
+
+    app.command_upload()
+
+
+def command_check() -> None:
+    from . import app
+
+    app.command_check()
+
+
+COMMANDS = {
+    "run": command_run,
+    "release": command_release,
+    "upload": command_upload,
+    "gate": command_gate,
+    "check": command_check,
+}
 
 
 def main(argv: Optional[List[str]] = None) -> int:

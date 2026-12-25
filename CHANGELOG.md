@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Optional: `cradlemark-product` records each release in the Cradlemark app, and
+  the new `cradlemark/sbom-action/check` action checks the recorded releases
+  against current vulnerability data. Without the input, nothing is sent, as
+  before.
+
 ## 1.1.0
 
 - nRF Connect SDK: tested with v3.4.3 (nrf52840dk, MCUboot, sysbuild), now

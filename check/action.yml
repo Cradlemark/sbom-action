@@ -1,0 +1,22 @@
+name: Cradlemark daily check
+description: >-
+  Checks the releases recorded in the Cradlemark app against today's vulnerability data,
+  with Grype, in your own workflow.
+author: Cradlemark
+
+inputs:
+  cradlemark-product:
+    description: Product id from the Cradlemark app. The job needs the permission id-token write.
+    required: true
+  grype-version:
+    description: Version of Grype to use.
+    default: "0.124.0"
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        INPUT_CRADLEMARK_PRODUCT: ${{ inputs.cradlemark-product }}
+        INPUT_GRYPE_VERSION: ${{ inputs.grype-version }}
+      run: python3 "$GITHUB_ACTION_PATH/../entrypoint.py" check

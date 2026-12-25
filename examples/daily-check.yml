@@ -1,0 +1,21 @@
+# Checks every release recorded in the Cradlemark app against today's
+# vulnerability data. Copy it from the app's Connect page, which fills in your
+# product id. In a public repository, GitHub pauses scheduled workflows after 60
+# days without activity.
+name: Cradlemark daily check
+
+on:
+  schedule:
+    - cron: "20 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: cradlemark/sbom-action/check@v1
+        with:
+          cradlemark-product: prd_your_product_id
