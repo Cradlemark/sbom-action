@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
 
 - Optional: `cradlemark-product` records each release in the Cradlemark app, and
   the new `cradlemark/sbom-action/check` action checks the recorded releases
