@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
 - nRF Connect SDK: tested with v3.4.3 (nrf52840dk, MCUboot, sysbuild), now
   also in CI. The SDK component (`nrf`) gets its release version from the
@@ -11,6 +11,9 @@
 - Zephyr: commits that `west spdx` marks with `-off` (a workspace whose git
   remotes don't match the manifest, such as some partial clones) are no longer
   taken for versions. Before, the Zephyr CPE could be built from the commit.
+- README: the vulnerability check section now says what Grype can't match
+  yet: CVEs that NVD hasn't analysed, which in 2026 are most new ones,
+  including most of the Zephyr Project's own and every MCUboot CVE.
 
 ## 1.0.0
 

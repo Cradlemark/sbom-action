@@ -158,6 +158,10 @@ NVD and GitHub advisories. Keep in mind:
   daily, so a release that is clean today may not be next month.
 - Matching depends on identifiers. A component without a CPE, such as a module
   pinned only to a git commit, can't be matched reliably. The summary lists these.
+- Matching also depends on NVD. NVD hasn't yet analysed most CVEs published
+  in 2026, including most of those the Zephyr Project reports for itself and
+  every MCUboot CVE, so they have no CPE for Grype to match. A clean result
+  isn't a guarantee: follow your components' own security advisories too.
 - A match is a lead, not a verdict. Whether a vulnerability affects your product
   depends on how you use the component.
 
