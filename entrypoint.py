@@ -1,4 +1,4 @@
-"""Run one step of the Cradlemark SBOM action: python3 entrypoint.py {run,release,gate}."""
+"""Run one step of the Cradlemark SBOM action: python3 entrypoint.py {run,release,upload,gate,check}."""
 
 import sys
 

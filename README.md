@@ -125,6 +125,7 @@ line to `sysbuild/<image>.conf` for each extra image, for example
 | `attach-to-release` | `auto` | `auto`: attach in private repositories. `true`: always. `false`: never. |
 | `upload-artifact` | `true` | Upload the files as a workflow artifact. |
 | `artifact-name` | `sbom-<product>-<version>` | Set this when the action runs more than once in a workflow. |
+| `cradlemark-product` | empty | Product id from the Cradlemark app. Empty sends nothing. See [Cradlemark app](#cradlemark-app-optional). |
 | `github-token` | `github.token` | Needs `contents: write` to attach release assets. |
 | `esp-idf-image` | detected | The ESP-IDF image the build ran in, if the action can't tell (for example a custom image). |
 | `esp-idf-sbom-version` | `1.5.0` | Version of Espressif's tool. |
@@ -134,7 +135,7 @@ line to `sysbuild/<image>.conf` for each extra image, for example
 
 `spdx-file`, `cyclonedx-file`, `vulnerability-report`, `output-dir`,
 `toolchain`, `product-version`, `component-count`, `vulnerability-count`,
-`critical-count`, `high-count` and `release-assets`.
+`critical-count`, `high-count`, `release-assets` and `cradlemark-release`.
 
 If your release is created later in the job, pass the files to it:
 
@@ -168,12 +169,46 @@ NVD and GitHub advisories. Keep in mind:
 The vulnerability report is kept in the workflow artifact and is never attached
 to releases.
 
+## Cradlemark app (optional)
+
+The [Cradlemark app](https://app.cradlemark.com), in early access, keeps a
+record of each release: its SBOM, daily vulnerability checks, your decisions and
+your CRA reports. The action works fully without it.
+
+To record releases, set the product id from the app's Connect page and let the
+job identify itself. GitHub proves which repository is calling, so there is no
+secret to store.
+
+```yaml
+permissions:
+  contents: write
+  id-token: write
+
+steps:
+  # after your build step
+  - uses: cradlemark/sbom-action@v1
+    with:
+      build-dir: build
+      cradlemark-product: prd_...
+```
+
+Only runs for a release or tag are sent. For the daily check, add the workflow in
+[`examples/daily-check.yml`](examples/daily-check.yml): it downloads the SBOM of
+each monitored release from the app, runs Grype in your workflow and sends back
+the result.
+
 ## Data
 
-The action runs entirely in your workflow. It sends nothing to Cradlemark. It
-downloads esp-idf-sbom from PyPI (ESP-IDF only), Grype from its GitHub releases
+The action runs entirely in your workflow. It sends nothing to Cradlemark unless
+you set `cradlemark-product`. Then it sends, for releases and tags: the SPDX and
+CycloneDX files, the component list, the vulnerabilities found, the version, tag
+and toolchain, and GitHub's token naming the repository, commit and run. Never
+your source code or firmware.
+
+It downloads esp-idf-sbom from PyPI (ESP-IDF only), Grype from its GitHub releases
 (checked against the published checksums), and Grype's vulnerability database.
-Your SBOM is only ever uploaded to your own repository.
+Without `cradlemark-product`, your SBOM is only ever uploaded to your own
+repository.
 
 ## Supported
 

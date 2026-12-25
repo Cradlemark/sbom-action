@@ -59,6 +59,12 @@ inputs:
   artifact-name:
     description: "Workflow artifact name. Default: sbom-<product>-<version>."
     default: ""
+  cradlemark-product:
+    description: >-
+      Product id from the Cradlemark app (app.cradlemark.com). On a release or tag, the SBOM
+      files, the component list and the vulnerability results are sent there. Needs the
+      permission id-token write. Empty (default) sends nothing.
+    default: ""
   github-token:
     description: Token used to attach files to the release. Needs contents write permission.
     default: ${{ github.token }}
@@ -108,6 +114,9 @@ outputs:
   release-assets:
     description: Comma-separated names of the files attached to the release.
     value: ${{ steps.release.outputs.release-assets }}
+  cradlemark-release:
+    description: Address of the release in the Cradlemark app. Empty if nothing was sent.
+    value: ${{ steps.upload.outputs.cradlemark-release }}
 
 runs:
   using: composite
@@ -146,6 +155,14 @@ runs:
         INPUT_GITHUB_TOKEN: ${{ inputs.github-token }}
         CRADLEMARK_STATE: ${{ steps.run.outputs.state }}
       run: python3 "$GITHUB_ACTION_PATH/entrypoint.py" release
+
+    - id: upload
+      if: inputs.cradlemark-product != ''
+      shell: bash
+      env:
+        INPUT_CRADLEMARK_PRODUCT: ${{ inputs.cradlemark-product }}
+        CRADLEMARK_STATE: ${{ steps.run.outputs.state }}
+      run: python3 "$GITHUB_ACTION_PATH/entrypoint.py" upload
 
     - if: inputs.fail-on != ''
       shell: bash
