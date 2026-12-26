@@ -12,7 +12,7 @@ from urllib.parse import parse_qs, urlsplit
 import pytest
 from conftest import ROOT, fixture
 
-from cradlemark import cli, model
+from cradlemark import app, cli, model
 
 SBOM = b'{"bomFormat": "CycloneDX", "specVersion": "1.6", "components": []}'
 
@@ -158,7 +158,14 @@ def test_check_scans_each_release(server, capsys):
     assert findings[0] == {
         "vuln_id": "CVE-2099-1001", "severity": "Critical", "package": "esp-idf", "version": "6.3.0", "fixed_in": "6.3.1",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2099-1001", "exploited": True, "epss": 0.41, "supplier_note": "",
+        "description": "A crafted frame can crash the device.",
     }
+
+
+def test_long_descriptions_are_cut_at_a_word():
+    short = app.shorten("word " * 200, 600)
+    assert len(short) <= 600 and short.endswith("word\u2026")
+    assert app.shorten("short", 600) == "short"
 
 
 def test_check_applies_supplier_statements(server):

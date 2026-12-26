@@ -85,6 +85,11 @@ def call(method: str, path: str, body: Optional[dict] = None) -> bytes:
 # What is sent
 # --------------------------------------------------------------------------
 
+def shorten(text: str, limit: int) -> str:
+    """Cut at a word, with an ellipsis."""
+    return text if len(text) <= limit else text[: limit - 1].rsplit(" ", 1)[0] + "\u2026"
+
+
 def finding_payload(finding: scan.Finding) -> Dict[str, object]:
     return {
         "vuln_id": finding.vuln_id,
@@ -96,6 +101,7 @@ def finding_payload(finding: scan.Finding) -> Dict[str, object]:
         "exploited": finding.known_exploited,
         "epss": finding.epss,
         "supplier_note": finding.suppressed_by[:300],
+        "description": shorten(finding.description, 600),
     }
 
 

@@ -40,6 +40,7 @@ class Finding:
     aliases: List[str] = field(default_factory=list)
     purl: str = ""
     suppressed_by: str = ""
+    description: str = ""
 
     @property
     def rank(self) -> int:
@@ -153,6 +154,7 @@ def parse_report(data: dict) -> List[Finding]:
             epss=max(epss_values) if epss_values else None,
             aliases=[a for a in aliases if a != vuln.get("id")],
             purl=artifact.get("purl", ""),
+            description=" ".join((vuln.get("description") or "").split()),
         )
         key = (finding.vuln_id, finding.package, finding.version)
         existing = findings.get(key)

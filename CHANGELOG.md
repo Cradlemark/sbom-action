@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Cradlemark app: each vulnerability is sent with its public description, so you
+  can judge it without leaving the app. Nothing changes if you don't use the app.
+
 ## 1.2.0
 
 - Optional: `cradlemark-product` records each release in the Cradlemark app, and
